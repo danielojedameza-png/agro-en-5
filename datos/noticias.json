@@ -1,17 +1,45 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-11-30T00:01:47.309901+00:00",
-  "edicion": "2026-11-29",
+  "generado": "2026-11-30T21:18:12.247532+00:00",
+  "edicion": "2026-11-30",
   "noticias": [
     {
-      "categoria": "Sanidad",
-      "titulo": "🔴🔵Nuestros hermanos de Piura y todo el norte del país enfrentan una emergencia sanitaria por el dengue, y un gesto tuyo puede salvar vidas. Te invitamos a sumarte a la campaña solidaria de Exitosa y dona repelentes contra los mosquitos que ponen en riesgo la salud de una gran cantidad de personas. Trae tu donación a nuestra sede de Ica localizada en Calle Tacna N° 150. Asimismo, si ves una unidad móvil de Exitosa en las calles, acércate y entrégale un repelente. Nosotros nos encargamos de llevar tu ayuda directamente al norte. ¡Hoy todos somos Piura! ¡Exitosa, la voz que integra al Perú! #Exitosa #Sinpicaduranohaydengue #CampañaSolidaria 📻 95.5 FM 📡 6.1 señal digital abierta 📺 Movistar: 34 SD - 734 HD 🌐 http://exitosanoticias.pe",
-      "resumen": "🔴🔵Nuestros hermanos de Piura y todo el norte del país enfrentan una emergencia sanitaria por el dengue, y un gesto tuyo puede salvar vidas. Te invitamos a sumarte a la campaña soli",
-      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
-      "fuente": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR2lmaXpPSkVxaFJENEtYTDlLVEEyUjhiNUtqbk9iVjVhalA1NWFKeTNrQUJXamNKb1Z0TXBsUVJUMjVZZ0RoQnZlUGt5RFhUQkxlVFRicVVtZWJFTHJPMTktcUY2dlZKYm9iWENzREFpSXR4LUJtMXowMjdkNE1XdVhoNnd2XzFmZXJpT2M4UUpDeVFLNWlJYXNZZ1hNa2dVaDlqSk04Q1IyQmpSRDJLWXR0cy1sQkVtTWVLcDJnbkFiX0JrN1RBaXFxYkg3SmZMWHZzV0prVzVmNlJTTnV0WTV6T3gzZw?oc=5",
-      "fecha": "2026-11-29T22:53:37+00:00",
-      "puntaje": 11.68,
+      "categoria": "Clima",
+      "titulo": "Hay alerta roja en 20 municipios del Atlántico por riesgo de incendios forestales: Ideam",
+      "resumen": "Hay alerta roja en 20 municipios del Atlántico por riesgo de incendios forestales: Ideam",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "La FM",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPai1hcmFmd0pwTWRMTGVKczcwdXh4ZmJsbmhXWkVFQ0tXQ0NRUGFRNnc4VUZjTlI3bGZBNTZzMlB5U0JIOGNBWWczZUl2WGZwRVlDa0VUOGlQRmxTcHNrWDhkMW5yWFZQUXNWdXJOMUVqZVhZWXRRSWNQaTBSakZVaDl3TW16OFZuX2QzcmVDazFXdmFCNkExTU1NZEJwSURLV2Q3S0EzX1ctWk9fMk5lTVZSTmR1ekJINTZTdTU5VdIBvwFBVV95cUxNbGZvV000UHRNSFg1VWRFaHBfaDI2RUVzT1JraktkQXNweUxveTlORlEwMWxOVEFlcWhPZWJtTzlNaVZnWXBEeXU1UXJTTWkyRTNud3JMcTNYN0d6bjgtSGNzcGdQTml4NXVOZjZqTTlqWkZDLTlJU09lWmJCUjgzVzZNS2ZJRm80SXFVYmJPQ0pDY0dQSHdwYko2dVdvdzF4aVhuRWh0TFZwZ2tzXzV3SVVnY1NzX3FLcmRPb2puSQ?oc=5",
+      "fecha": "2026-11-30T15:31:25+00:00",
+      "puntaje": 15.39,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "Ideam pronostica lluvias en varias regiones del país y mantiene alertas en 322 municipios por incendios",
+      "resumen": "Ideam pronostica lluvias en varias regiones del país y mantiene alertas en 322 municipios por incendios",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Agronegocios",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVE8wMW9jaHBrVkFGVFV2TTNYVkxnMzlIclVBZWtjdnNqaWFfOFBpWXhtR0kyam55bUJDVDhOVC1kWGdWWmtpbzZPZnNyYWdpR3JIRTI5OFp4UVZ6U0dqWDdXQ0J0STdnRWxVNXJNS0ZCNktyUHRVMVF1cjRkTXZMZEZ4OG41LXlYV3BNdnlZcE11MVNVUTgxUlRhSjVMai03Xy03NkphWXpiMmQ4NDhJbnBzdUdJd3F6MWpldU43MHNKQ3UzcURrTk9Rai1GTk1UY2NOaG42RUtVR0JIdlHSAd4BQVVfeXFMTXdaZ3J4cWdKTm9KQ0pqNndjM3ZSeklOTnZ0RHNBb0hHSlRjaXFBTW1BcHdUcWtQQVJyYnBOdUNZNU5SdGlZZnRIakQzYnVUamdOazRZZVh5LVZFU01yUG13ZlNadnlpeXFfWGFXdDBZT3ZuSFppNmdXLTFNVHJ3OVRTb1JJUFg5ckdFT3hzN0Y3LU9EMkZjVzlnY184RTl6ODFtcndTbC1SbGQ3dDRWam5saC1hMjhPSjVLdFFQclpnY00tZlVrV0w4YTYtaERqclk0SFI4YzJwdlppSkd3?oc=5",
+      "fecha": "2026-11-30T13:11:45+00:00",
+      "puntaje": 14.75,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Mercados y precios",
+      "titulo": "Precio del ganado gordo subió 3,2% en Colombia durante la última semana de noviembre",
+      "resumen": "Precio del ganado gordo subió 3,2% en Colombia durante la última semana de noviembre",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "Agronegocios",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWW4xVVBBeGVLNUhFSVBfVjJjcXdFN2JHTlRsTWRVdkVGUzF1VXFMMUpCeVcwQlZaV204a2hmQlR5am5NUlBPeF9pU1BvckdZWm9vT3RTYTJ1SGJicUM4M2pDeEdYTV9sVTVTSUhlRG4zclZLQ3RWYzl2ZEhJQ1J5WjVWdjcyRmlHQXFuOEp1dV9FWlotMlJXUDdVRW5DeUp4Wm1JZ2huNUV1LUlteV9vQXpFeXVaNkFRQjZXOGlUVFZlWG_SAcMBQVVfeXFMUDZjWW9WcHpiSWhINzhYNEtxNWZxNEhzMVc5NXVwc05rd1RtbngyR01BZ2FYRk9VbEVUenVMOUtRMU82UGFjVGZZQUtrOGI1VWpiNmRkak1kZHNoeFdUb0FieG1VZjdhOGVmR2tuV2V2U1d4Z0F5eHNzMFhnNzVsdnpubUpiSGhPQ1EwQm5iOTNOdHRfdmc1aXRfQ29iamhncjRqaTlrYk1NNTVlelpVMVJqZmsxVFY1SkVFd285QWQ5eTNF?oc=5",
+      "fecha": "2026-11-30T14:18:38+00:00",
+      "puntaje": 13.06,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -19,13 +47,13 @@
     },
     {
       "categoria": "Agro general",
-      "titulo": "ANT propone cambios para agilizar la entrega de tierras a campesinos en Colombia",
-      "resumen": "ANT propone cambios para agilizar la entrega de tierras a campesinos en Colombia",
+      "titulo": "El empleo agropecuario cayó 13,1% anual en octubre y completó seis meses consecutivos de contracción en Colombia",
+      "resumen": "El empleo agropecuario cayó 13,1% anual en octubre y completó seis meses consecutivos de contracción en Colombia",
       "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Caracol Radio",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa2ZIYTVSMnJyUE43TmNsdW1NR291QkswaW5nTVJoOXQtOGxIT2JOS2hDcG9qaFV3cFBKdFNrZGs4UUkzRnN0V1V6UGlEdGFvZm1NZkpwWFU1VThJUmtwaU0wMVRZTkFVbTdUckxrcFllM255cGJQTG5NSXJ6akJ4V2RWbjdBNGRtbDM0cWlFMkhoUzlFVnJVNTA4M2JBcHRTWUY4V3liRF9DUk9KN0hMZ0VScTNOZ9IBygFBVV95cUxNQ281V0JnWU40aFRNdUtrUmF1X2Q5cE9xdVVKX2pJYWVYV09Bc3hvM3g5QW92R3VUN3BjeGJUSi15UlRqWmxhaFYySWRSSkhBSFVGckxxWnJsUmdOd1NYQzZKTGhjT2hybkJVZXZfcWR1SVZPVC1yZXZKY2JYdUUyZGc2cndYbmdIMlFJM2hWSGZNN0pfSVp0YzJkNTUtUFhhZ01wN3prak5CSzJvX3BBemJ1aExRRE03N28tcnBVYmxYdjZkbzdmcUpB?oc=5",
-      "fecha": "2026-11-29T19:57:11+00:00",
-      "puntaje": 8.87,
+      "fuente": "Portafolio.co",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdExwWjlqYW9KMjlKVEJMcDI1RmFRSlAtMFpIalM0Q3hUbGltZ1VSclpWT1pvNTZLX2NtOFliZUNtRlRZRkV3NVFfZWI1MDBtUEdvVEJtbXBiX28wVlVDbmtnZDZScEg4VF9ObnRFaDB2a0owZkQ0TmpxRWRoVEQ0cEU0MXN0S01jTTlfSVRldVRqOGV0c0V4T19Zc1RRVGFQcTJOanRnMEVlYXJ5SEFPeUVTbktoMzZLR3djRWd6Szh2WnNZX0pLWVVUSURJYjZuRE1EaS1JZURYd2lNUndBNXhlSC1QNGRX0gHuAUFVX3lxTE1OY0d0WkJBZnM2YlNtWHc1OWxpVWtfYm83YWREb1E5VXZOMmhkcnlDbVF3LVVDR2ppM2k0TGNyVEpFaEYzQUhJWFl6c1B0QktYNHRfWXlLOHpJT0hDSmU4REJYNndsQUI4WkpjazU2ZnhDYWV5RWswYmJYZW1CTE8tZ0FzZ25QUy1qT0JWdVVhUGgzUWZGSmV0NWpISFdPWTRzYkM4Z0l3aHEyeEUwTDlYR2s1aGpZa3VucWw4VENuSkkzU0cwZ25GLVlVZlNRcHd5dWdXVlRrblF3S0VUbDQ3dUQ2VkoyLVRkSTc3LWc?oc=5",
+      "fecha": "2026-11-30T20:35:23+00:00",
+      "puntaje": 11.8,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -33,27 +61,13 @@
     },
     {
       "categoria": "Crédito y convocatorias",
-      "titulo": "Gobernación de Caldas y Banco Agrario renuevan convenio de crédito a productores afectados por sismo",
-      "resumen": "Gobernación de Caldas y Banco Agrario renuevan convenio de crédito a productores afectados por sismo",
+      "titulo": "Créditos y controles al contrabando: las nuevas medidas para el arroz colombiano",
+      "resumen": "Créditos y controles al contrabando: las nuevas medidas para el arroz colombiano",
       "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "Caracol Radio",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTnRWZFJLOWZVSVhIemtBQUNyeUNQUHMyYUR6VEZYWEx4dGZvUTF0dFhDNjVfQTh6aTJ2SUcyRGFSc01YVFgyUnVmWU9wZzJma0RTc3g4U1ZVRF9kbm9oTmtFWktpT3ZPNm8wU0wzUW5GN1BSZlJQWkRJWHh4Znp3c0pwLVJjbXFGS2d1U0RxYTlwOHFhNmxhRkF0RUYxRXd1OW1hUld0NDRZSXhFM3JGMGM0UUhPMVdyNjRONVFRN2hwYTNKM2JLS0ZsaE44WTMy0gHkAUFVX3lxTFBmLTVrbUlnMVdyQUIyWU1Cbzh3ZE5iVVFBMHNZTzhtOVY5WGFyanlNU0hIeHlVak1vbTdpcEFLa3FfRDlZVGxyVzJ3clhZaU9sVDZqbDM3UHNtVHU4SEt4dHgzLWpVYnZQb0EzaG05RC1rYzBWN0RpVkVkd1RlemlDVUNReFVHNHJXN2ZhRlJtNDNWcmdyWXlCRTliaFJMTXpnWnZTbTh5MS1vb1NrVlJDSk95WHhhUTZ5d2dzREw3UkRqSE1ROXNhMnZzWmQ1NXpEVnJoWk1hNDd2Z1YtZEZYODVhNQ?oc=5",
-      "fecha": "2026-11-28T18:13:56+00:00",
-      "puntaje": 4.72,
-      "herramienta": {
-        "texto": "Haz el diagnóstico gratuito de tu proyecto",
-        "url": "https://www.agrodasin.org.co/diagnostico/"
-      }
-    },
-    {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "Banco Agrario tiene nuevo presidente: quién es Andrés Puyo Mesa y cuál es su trayectoria",
-      "resumen": "Banco Agrario tiene nuevo presidente: quién es Andrés Puyo Mesa y cuál es su trayectoria",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "RADIO HOY",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc1JIV09KNTdPSHB6VWFwT3FDUzFvMHJfdE1ualJiUnhXbTZRbVBHWnhDVXlKVnoydHBxV1NmMTg5YWRrTUJCQUZhcDZ5enRDazk4TkZicE9yS3FDVDZMWWxMQ2dyemUyVHNyazctLXhjeHd3bVRYZHFLaHcxNGk0WGdPakNMUENzeFdWTGs5MEFkMENxQ3lxWDNXU1JzUkpvdlFsMU81VWlMWlpFSVhoSUw0NmM3MzNaZ01pa0J0WjRDTjR2XzFaVjZKTQ?oc=5",
-      "fecha": "2026-11-28T13:41:42+00:00",
-      "puntaje": 0.46,
+      "fuente": "AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGl0b1JnNHhva043d29nTEhVRFJDbGt1cUNHMndJX3phTjBacjBwN3ZNOWU1bWlKdnYxQ1psQ3NDeW1vTkJ6QnJ1RmZ2TkR6V0EzdnBzVWRWQkt4bURScmc1d0I5UUlhWVd2TGJaZENkbERCTERqVzRodm8wYVdlTmNoOXhTaXhObzdiVkw2SHV1YkNldVF1bVkzUDVHYUZ1RGhtR2w2LUZRcUM5MHotZnhiaWxfd1hJZVp6U2JhUlRGRWxIZC1FWXN3?oc=5",
+      "fecha": "2026-11-30T15:53:21+00:00",
+      "puntaje": 11.5,
       "herramienta": {
         "texto": "Haz el diagnóstico gratuito de tu proyecto",
         "url": "https://www.agrodasin.org.co/diagnostico/"
