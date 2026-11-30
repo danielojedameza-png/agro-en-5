@@ -1,8 +1,22 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-11-30T21:18:12.247532+00:00",
+  "generado": "2026-11-30T23:28:33.465621+00:00",
   "edicion": "2026-11-30",
   "noticias": [
+    {
+      "categoria": "Mercados y precios",
+      "titulo": "Empresa colombiana busca reducir los costos de los agricultores tras un alza del 50% en el precio de fertilizantes",
+      "resumen": "Empresa colombiana busca reducir los costos de los agricultores tras un alza del 50% en el precio de fertilizantes",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "Portafolio.co",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMENwTlBSOW4ycEFkUktrbXlvNExGNkdDZUJfZDR2aHRGODB5cnl5N0dJRTFSb3lqakswYVZiUzZuMUhSVi1Kc2d5S292M0M4RWVleG9RSkxQSXFlVm9VRDBOOE45NzcyVWY0WDZ0a055bWFjVlJ1Tks3MmpHOEY1OU9EcUZwVm56ZGkxbXp3TGZWLVdON3pjMEw1SEYtenNOYmoxZmRZc29jWUc3SUJTdl9qLVR6Ukt6TVlmUVVrQlg1OHNmSXFPNU9Cdm1NdDEwdGxVZGtrek5JU2VteTNNN2ZwVVVJNmhnMVJ3QU5RM0luNWRLTXZR0gH3AUFVX3lxTFAwQ3BOUFI5bjJwQWRSS2tteW80TEY2R0NlQl9kNHZodEY4MHlyeXk3R0lFMVJveWpqSzBhVmJTNm4xSFJWLUpzZ3lLb3YzQzhFZWV4b1FKTFBJcWVWb1VEME44Tjk3NzJVZjRYNnRrTnltYWNWUnVOSzcyakc4RjU5T0RxRnBWbnpkaTFtendMZlYtV043emMwTDVIRi16c05iajFmZFlzb2NZRzdJQlN2X2otVHpSS3pNWWZRVWtCWDU4c2ZJcU81T0J2bU10MTB0bFVka2t6TklTZW15M003ZnBVVUk2aGcxUndBTlEzSW41ZEtNdlE?oc=5",
+      "fecha": "2026-11-30T19:55:01+00:00",
+      "puntaje": 16.01,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
     {
       "categoria": "Clima",
       "titulo": "Hay alerta roja en 20 municipios del Atlántico por riesgo de incendios forestales: Ideam",
@@ -11,7 +25,7 @@
       "fuente": "La FM",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPai1hcmFmd0pwTWRMTGVKczcwdXh4ZmJsbmhXWkVFQ0tXQ0NRUGFRNnc4VUZjTlI3bGZBNTZzMlB5U0JIOGNBWWczZUl2WGZwRVlDa0VUOGlQRmxTcHNrWDhkMW5yWFZQUXNWdXJOMUVqZVhZWXRRSWNQaTBSakZVaDl3TW16OFZuX2QzcmVDazFXdmFCNkExTU1NZEJwSURLV2Q3S0EzX1ctWk9fMk5lTVZSTmR1ekJINTZTdTU5VdIBvwFBVV95cUxNbGZvV000UHRNSFg1VWRFaHBfaDI2RUVzT1JraktkQXNweUxveTlORlEwMWxOVEFlcWhPZWJtTzlNaVZnWXBEeXU1UXJTTWkyRTNud3JMcTNYN0d6bjgtSGNzcGdQTml4NXVOZjZqTTlqWkZDLTlJU09lWmJCUjgzVzZNS2ZJRm80SXFVYmJPQ0pDY0dQSHdwYko2dVdvdzF4aVhuRWh0TFZwZ2tzXzV3SVVnY1NzX3FLcmRPb2puSQ?oc=5",
       "fecha": "2026-11-30T15:31:25+00:00",
-      "puntaje": 15.39,
+      "puntaje": 14.79,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -19,13 +33,13 @@
     },
     {
       "categoria": "Clima",
-      "titulo": "Ideam pronostica lluvias en varias regiones del país y mantiene alertas en 322 municipios por incendios",
-      "resumen": "Ideam pronostica lluvias en varias regiones del país y mantiene alertas en 322 municipios por incendios",
+      "titulo": "Ideam mantiene alertas por incendios en 322 municipios mientras se proyecta un fuerte fenómeno de El Niño",
+      "resumen": "Ideam mantiene alertas por incendios en 322 municipios mientras se proyecta un fuerte fenómeno de El Niño",
       "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "Agronegocios",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVE8wMW9jaHBrVkFGVFV2TTNYVkxnMzlIclVBZWtjdnNqaWFfOFBpWXhtR0kyam55bUJDVDhOVC1kWGdWWmtpbzZPZnNyYWdpR3JIRTI5OFp4UVZ6U0dqWDdXQ0J0STdnRWxVNXJNS0ZCNktyUHRVMVF1cjRkTXZMZEZ4OG41LXlYV3BNdnlZcE11MVNVUTgxUlRhSjVMai03Xy03NkphWXpiMmQ4NDhJbnBzdUdJd3F6MWpldU43MHNKQ3UzcURrTk9Rai1GTk1UY2NOaG42RUtVR0JIdlHSAd4BQVVfeXFMTXdaZ3J4cWdKTm9KQ0pqNndjM3ZSeklOTnZ0RHNBb0hHSlRjaXFBTW1BcHdUcWtQQVJyYnBOdUNZNU5SdGlZZnRIakQzYnVUamdOazRZZVh5LVZFU01yUG13ZlNadnlpeXFfWGFXdDBZT3ZuSFppNmdXLTFNVHJ3OVRTb1JJUFg5ckdFT3hzN0Y3LU9EMkZjVzlnY184RTl6ODFtcndTbC1SbGQ3dDRWam5saC1hMjhPSjVLdFFQclpnY00tZlVrV0w4YTYtaERqclk0SFI4YzJwdlppSkd3?oc=5",
-      "fecha": "2026-11-30T13:11:45+00:00",
-      "puntaje": 14.75,
+      "fuente": "La FM",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQS1KNlBCYTBjVTZCejhqX3ZBVk5nQlg0MUhtU083TEswSHZycnVLbHF2TVA1aUNzd1U4cGV3TVZnQmExT2FaRF9UYTZQdF9YZjZjMDBhME9MOXRKRWloR3NmTFc4WjN2cm9MMmx6aVQ4MU9MVmhMalI2X0dTa3Uxem5OQktvU1JzVUtwanBkTy1jUlZZcndaSjdFZ0hYWFFqMExHLXcwd2xCbTDSAasBQVVfeXFMUE9UTU8yTEtsRzhHR1BfYVZneHhpSHZMYmJEMkFsaHQtdXpKLXV3bnVZb1B5Q3JIdXJsMWRsdHBlU1hzZktab19PZGpLUXNLR1FyRmRoZEVYS0xrdXJCZEoyTW5lYmhIWlppRXdBT0hwSnNpUVZzX1NVUlZEVUVmcmU0MWE5T21ac1l0Q0hjN0ZIcG9vRElRa1czTy1BWVBvcERBcDlndVQ0Znlz?oc=5",
+      "fecha": "2026-11-30T17:01:34+00:00",
+      "puntaje": 14.21,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -39,7 +53,7 @@
       "fuente": "Agronegocios",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWW4xVVBBeGVLNUhFSVBfVjJjcXdFN2JHTlRsTWRVdkVGUzF1VXFMMUpCeVcwQlZaV204a2hmQlR5am5NUlBPeF9pU1BvckdZWm9vT3RTYTJ1SGJicUM4M2pDeEdYTV9sVTVTSUhlRG4zclZLQ3RWYzl2ZEhJQ1J5WjVWdjcyRmlHQXFuOEp1dV9FWlotMlJXUDdVRW5DeUp4Wm1JZ2huNUV1LUlteV9vQXpFeXVaNkFRQjZXOGlUVFZlWG_SAcMBQVVfeXFMUDZjWW9WcHpiSWhINzhYNEtxNWZxNEhzMVc5NXVwc05rd1RtbngyR01BZ2FYRk9VbEVUenVMOUtRMU82UGFjVGZZQUtrOGI1VWpiNmRkak1kZHNoeFdUb0FieG1VZjdhOGVmR2tuV2V2U1d4Z0F5eHNzMFhnNzVsdnpubUpiSGhPQ1EwQm5iOTNOdHRfdmc1aXRfQ29iamhncjRqaTlrYk1NNTVlelpVMVJqZmsxVFY1SkVFd285QWQ5eTNF?oc=5",
       "fecha": "2026-11-30T14:18:38+00:00",
-      "puntaje": 13.06,
+      "puntaje": 12.45,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -47,30 +61,16 @@
     },
     {
       "categoria": "Agro general",
-      "titulo": "El empleo agropecuario cayó 13,1% anual en octubre y completó seis meses consecutivos de contracción en Colombia",
-      "resumen": "El empleo agropecuario cayó 13,1% anual en octubre y completó seis meses consecutivos de contracción en Colombia",
+      "titulo": "Agro colombiano tendrá Laboratorio de Innovación Rural en 2027",
+      "resumen": "Agro colombiano tendrá Laboratorio de Innovación Rural en 2027",
       "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Portafolio.co",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdExwWjlqYW9KMjlKVEJMcDI1RmFRSlAtMFpIalM0Q3hUbGltZ1VSclpWT1pvNTZLX2NtOFliZUNtRlRZRkV3NVFfZWI1MDBtUEdvVEJtbXBiX28wVlVDbmtnZDZScEg4VF9ObnRFaDB2a0owZkQ0TmpxRWRoVEQ0cEU0MXN0S01jTTlfSVRldVRqOGV0c0V4T19Zc1RRVGFQcTJOanRnMEVlYXJ5SEFPeUVTbktoMzZLR3djRWd6Szh2WnNZX0pLWVVUSURJYjZuRE1EaS1JZURYd2lNUndBNXhlSC1QNGRX0gHuAUFVX3lxTE1OY0d0WkJBZnM2YlNtWHc1OWxpVWtfYm83YWREb1E5VXZOMmhkcnlDbVF3LVVDR2ppM2k0TGNyVEpFaEYzQUhJWFl6c1B0QktYNHRfWXlLOHpJT0hDSmU4REJYNndsQUI4WkpjazU2ZnhDYWV5RWswYmJYZW1CTE8tZ0FzZ25QUy1qT0JWdVVhUGgzUWZGSmV0NWpISFdPWTRzYkM4Z0l3aHEyeEUwTDlYR2s1aGpZa3VucWw4VENuSkkzU0cwZ25GLVlVZlNRcHd5dWdXVlRrblF3S0VUbDQ3dUQ2VkoyLVRkSTc3LWc?oc=5",
-      "fecha": "2026-11-30T20:35:23+00:00",
-      "puntaje": 11.8,
+      "fuente": "CONtexto ganadero",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdm9xcENHTjdWOE9sRkM2aGF2ZU80YVFnWnJDRGtnV2haV0pLeDRGdEZIOTlwWnctSzNuSndrMldMMUR2WDZETzNjOFFRV0p4TEJVNmVoUTFpQlh6RkdDWjdxWWU5cERlcVFCdGo0STFNZlhrUk1KSWxZVFZHZDJfMU96aFY5NjJzNFZkYlRXMG1RNmF4anh6Mmc2aXVIQ21GSmZKc3Fwdw?oc=5",
+      "fecha": "2026-11-30T22:29:03+00:00",
+      "puntaje": 11.72,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "Créditos y controles al contrabando: las nuevas medidas para el arroz colombiano",
-      "resumen": "Créditos y controles al contrabando: las nuevas medidas para el arroz colombiano",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGl0b1JnNHhva043d29nTEhVRFJDbGt1cUNHMndJX3phTjBacjBwN3ZNOWU1bWlKdnYxQ1psQ3NDeW1vTkJ6QnJ1RmZ2TkR6V0EzdnBzVWRWQkt4bURScmc1d0I5UUlhWVd2TGJaZENkbERCTERqVzRodm8wYVdlTmNoOXhTaXhObzdiVkw2SHV1YkNldVF1bVkzUDVHYUZ1RGhtR2w2LUZRcUM5MHotZnhiaWxfd1hJZVp6U2JhUlRGRWxIZC1FWXN3?oc=5",
-      "fecha": "2026-11-30T15:53:21+00:00",
-      "puntaje": 11.5,
-      "herramienta": {
-        "texto": "Haz el diagnóstico gratuito de tu proyecto",
-        "url": "https://www.agrodasin.org.co/diagnostico/"
       }
     }
   ]
