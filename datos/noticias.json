@@ -1,45 +1,31 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-01T10:46:30.290774+00:00",
-  "edicion": "2026-12-01",
+  "generado": "2026-12-02T08:04:56.803259+00:00",
+  "edicion": "2026-12-02",
   "noticias": [
     {
-      "categoria": "Mercados y precios",
-      "titulo": "Empresa colombiana busca reducir los costos de los agricultores tras un alza del 50% en el precio de fertilizantes",
-      "resumen": "Empresa colombiana busca reducir los costos de los agricultores tras un alza del 50% en el precio de fertilizantes",
-      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "Portafolio.co",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQMENwTlBSOW4ycEFkUktrbXlvNExGNkdDZUJfZDR2aHRGODB5cnl5N0dJRTFSb3lqakswYVZiUzZuMUhSVi1Kc2d5S292M0M4RWVleG9RSkxQSXFlVm9VRDBOOE45NzcyVWY0WDZ0a055bWFjVlJ1Tks3MmpHOEY1OU9EcUZwVm56ZGkxbXp3TGZWLVdON3pjMEw1SEYtenNOYmoxZmRZc29jWUc3SUJTdl9qLVR6Ukt6TVlmUVVrQlg1OHNmSXFPNU9Cdm1NdDEwdGxVZGtrek5JU2VteTNNN2ZwVVVJNmhnMVJ3QU5RM0luNWRLTXZR0gH3AUFVX3lxTFAwQ3BOUFI5bjJwQWRSS2tteW80TEY2R0NlQl9kNHZodEY4MHlyeXk3R0lFMVJveWpqSzBhVmJTNm4xSFJWLUpzZ3lLb3YzQzhFZWV4b1FKTFBJcWVWb1VEME44Tjk3NzJVZjRYNnRrTnltYWNWUnVOSzcyakc4RjU5T0RxRnBWbnpkaTFtendMZlYtV043emMwTDVIRi16c05iajFmZFlzb2NZRzdJQlN2X2otVHpSS3pNWWZRVWtCWDU4c2ZJcU81T0J2bU10MTB0bFVka2t6TklTZW15M003ZnBVVUk2aGcxUndBTlEzSW41ZEtNdlE?oc=5",
-      "fecha": "2026-11-30T19:55:01+00:00",
-      "puntaje": 12.87,
+      "categoria": "Clima",
+      "titulo": "Clima en Colombia del 1 al 4 de diciembre: Ideam advierte sobre lluvias fuertes, temperaturas de hasta 41 °C y alertas en varias regiones",
+      "resumen": "Clima en Colombia del 1 al 4 de diciembre: Ideam advierte sobre lluvias fuertes, temperaturas de hasta 41 °C y alertas en varias regiones",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "El Tiempo",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOLTlpYXpKeWhmRUNWM2ZnOUZHUlVqRGlfRXgwdW1jQXpEVHVBbU9SWURLR2tYRWF6SXJ6Z2JKdnZoX0ViejdJOWpzLTVLZFBIV3hEUVVYOUFnaFg4R010R0xfSFFIRWg5Y1Bib2RQMk5zemNjTk5DTGpRLXoxWjdNcGY2MWxsdEFUOXFlWkp0RG1aQWpvZ2hmS2R3TW1ZbzRldU9IUU1MZ2E5dVRHNDdtM1JjMDgyUkZyaUJhX2taQktBWXBHbFlaTk5xeGsxaTVRZTFBZnNtMXhGaEcwaHBpdlZYcVhpYWl6aWFVNjBqNzZGS243dU51cGRLQzdhZnBES3FoWG0tMFRTWHVaVVpqTW94dXZFODRqN1l30gGbAkFVX3lxTE4tOWlhekp5aGZFQ1YzZmc5RkdSVWpEaV9FeDB1bWNBekRUdUFtT1JZREtHa1hFYXpJcnpnYkp2dmhfRWJ6N0k5anMtNUtkUEhXeERRVVg5QWdoWDhHTXRHTF9IUUhFaDljUGJvZFAyTnN6Y2NOTkNMalEtejFaN01wZjYxbGx0QVQ5cWVaSnREbVpBam9naGZLZHdNbVlvNGV1T0hRTUxnYTl1VEc0N20zUmMwODJSRnJpQmFfa1pCS0FZcEdsWVpOTnF4azFpNVFlMUFmc20xeEZoRzBocGl2VlhxWGlhaXppYVU2MGo3NkZLbjd1TnVwZEtDN2FmcERLcWhYbS0wVFNYdVpVWmpNb3h1dkU4NGo3WXc?oc=5",
+      "fecha": "2026-12-02T02:34:29+00:00",
+      "puntaje": 14.47,
       "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
       "categoria": "Clima",
-      "titulo": "Hay alerta roja en 20 municipios del Atlántico por riesgo de incendios forestales: Ideam",
-      "resumen": "Hay alerta roja en 20 municipios del Atlántico por riesgo de incendios forestales: Ideam",
+      "titulo": "Altas temperaturas en Colombia: alerta del Ideam y lluvias",
+      "resumen": "Altas temperaturas en Colombia: alerta del Ideam y lluvias",
       "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "La FM",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPai1hcmFmd0pwTWRMTGVKczcwdXh4ZmJsbmhXWkVFQ0tXQ0NRUGFRNnc4VUZjTlI3bGZBNTZzMlB5U0JIOGNBWWczZUl2WGZwRVlDa0VUOGlQRmxTcHNrWDhkMW5yWFZQUXNWdXJOMUVqZVhZWXRRSWNQaTBSakZVaDl3TW16OFZuX2QzcmVDazFXdmFCNkExTU1NZEJwSURLV2Q3S0EzX1ctWk9fMk5lTVZSTmR1ekJINTZTdTU5VdIBvwFBVV95cUxNbGZvV000UHRNSFg1VWRFaHBfaDI2RUVzT1JraktkQXNweUxveTlORlEwMWxOVEFlcWhPZWJtTzlNaVZnWXBEeXU1UXJTTWkyRTNud3JMcTNYN0d6bjgtSGNzcGdQTml4NXVOZjZqTTlqWkZDLTlJU09lWmJCUjgzVzZNS2ZJRm80SXFVYmJPQ0pDY0dQSHdwYko2dVdvdzF4aVhuRWh0TFZwZ2tzXzV3SVVnY1NzX3FLcmRPb2puSQ?oc=5",
-      "fecha": "2026-11-30T15:31:25+00:00",
-      "puntaje": 11.65,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "Ideam mantiene alertas por incendios en 322 municipios mientras se proyecta un fuerte fenómeno de El Niño",
-      "resumen": "Ideam mantiene alertas por incendios en 322 municipios mientras se proyecta un fuerte fenómeno de El Niño",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "La FM",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQS1KNlBCYTBjVTZCejhqX3ZBVk5nQlg0MUhtU083TEswSHZycnVLbHF2TVA1aUNzd1U4cGV3TVZnQmExT2FaRF9UYTZQdF9YZjZjMDBhME9MOXRKRWloR3NmTFc4WjN2cm9MMmx6aVQ4MU9MVmhMalI2X0dTa3Uxem5OQktvU1JzVUtwanBkTy1jUlZZcndaSjdFZ0hYWFFqMExHLXcwd2xCbTDSAasBQVVfeXFMUE9UTU8yTEtsRzhHR1BfYVZneHhpSHZMYmJEMkFsaHQtdXpKLXV3bnVZb1B5Q3JIdXJsMWRsdHBlU1hzZktab19PZGpLUXNLR1FyRmRoZEVYS0xrdXJCZEoyTW5lYmhIWlppRXdBT0hwSnNpUVZzX1NVUlZEVUVmcmU0MWE5T21ac1l0Q0hjN0ZIcG9vRElRa1czTy1BWVBvcERBcDlndVQ0Znlz?oc=5",
-      "fecha": "2026-11-30T17:01:34+00:00",
-      "puntaje": 11.07,
+      "fuente": "Diario Occidente",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdm5TN1M0cm5KRmRwRmZwLUxOTU9XRC0tdkZweXdPVktqM0lSa0s4T2pWR0ZBSWo3R1VySUMtaUJla3F3aWlmLWFFZUxQWlJ1QUc3RnVvRzZiZWU3aWVCODVtUzBmQXV1eXE5ZFdDbHRwTGg2NE8tUTMzUHBSMXFBWk1Mc0QzamIzdjYySk9scXVZUdIBnAFBVV95cUxQS3V2Z0VYTlRwdjJrUHk5amVpTDBpVXhET19rX0V2SmtIcFFuOU9YWk16SzktRENnX2lKMkZVcUFqYm5nZnQ2Sl9YdHpfSGhULXNaelFUVHZ0eHBITWd5RkEza3dBVm1aMDViNHd3UktMZjdCVUsyTWZudnNxQlVZSVhwblYzMjh3aDV5a2ljNXpOX09sWXZOb2lEV1U?oc=5",
+      "fecha": "2026-12-02T00:39:16+00:00",
+      "puntaje": 12.94,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -47,13 +33,13 @@
     },
     {
       "categoria": "Mercados y precios",
-      "titulo": "Precio del ganado gordo subió 3,2% en Colombia durante la última semana de noviembre",
-      "resumen": "Precio del ganado gordo subió 3,2% en Colombia durante la última semana de noviembre",
+      "titulo": "Caficultora del Cauca alcanza un récord histórico en una subasta nacional de café",
+      "resumen": "Caficultora del Cauca alcanza un récord histórico en una subasta nacional de café",
       "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "Agronegocios",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWW4xVVBBeGVLNUhFSVBfVjJjcXdFN2JHTlRsTWRVdkVGUzF1VXFMMUpCeVcwQlZaV204a2hmQlR5am5NUlBPeF9pU1BvckdZWm9vT3RTYTJ1SGJicUM4M2pDeEdYTV9sVTVTSUhlRG4zclZLQ3RWYzl2ZEhJQ1J5WjVWdjcyRmlHQXFuOEp1dV9FWlotMlJXUDdVRW5DeUp4Wm1JZ2huNUV1LUlteV9vQXpFeXVaNkFRQjZXOGlUVFZlWG_SAcMBQVVfeXFMUDZjWW9WcHpiSWhINzhYNEtxNWZxNEhzMVc5NXVwc05rd1RtbngyR01BZ2FYRk9VbEVUenVMOUtRMU82UGFjVGZZQUtrOGI1VWpiNmRkak1kZHNoeFdUb0FieG1VZjdhOGVmR2tuV2V2U1d4Z0F5eHNzMFhnNzVsdnpubUpiSGhPQ1EwQm5iOTNOdHRfdmc1aXRfQ29iamhncjRqaTlrYk1NNTVlelpVMVJqZmsxVFY1SkVFd285QWQ5eTNF?oc=5",
-      "fecha": "2026-11-30T14:18:38+00:00",
-      "puntaje": 9.32,
+      "fuente": "Diario del Cauca",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONTFkNFdSOHVMMW1OaG1BVl9iSGJpaDUzeFRad2E3NkhTSWREXy0yTHRWT0Q1aTh3aFgtZEJQSWVQRkpabUZkLXdYM0V6N0pDczR1a3B3RjVXT0J3aHNmS2dpU28zX3VIR0ZETnktUzhmdXZ2MW5uUzZiUXpvUnh5R3gwTjdYbWtERGlIZDVHTVY5c3JILTFfRVNNNDNqeTA0cHZLeVFmN1JKRWtTLTZacVNuSm44cVVlLXRlM1VEWVRLUQ?oc=5",
+      "fecha": "2026-12-02T03:20:37+00:00",
+      "puntaje": 8.68,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -61,13 +47,27 @@
     },
     {
       "categoria": "Agro general",
-      "titulo": "Agro colombiano tendrá Laboratorio de Innovación Rural en 2027",
-      "resumen": "Agro colombiano tendrá Laboratorio de Innovación Rural en 2027",
+      "titulo": "Colombia perdió 325.000 empleos en un año y se prenden alertas por el agro",
+      "resumen": "Colombia perdió 325.000 empleos en un año y se prenden alertas por el agro",
       "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "CONtexto ganadero",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdm9xcENHTjdWOE9sRkM2aGF2ZU80YVFnWnJDRGtnV2haV0pLeDRGdEZIOTlwWnctSzNuSndrMldMMUR2WDZETzNjOFFRV0p4TEJVNmVoUTFpQlh6RkdDWjdxWWU5cERlcVFCdGo0STFNZlhrUk1KSWxZVFZHZDJfMU96aFY5NjJzNFZkYlRXMG1RNmF4anh6Mmc2aXVIQ21GSmZKc3Fwdw?oc=5",
-      "fecha": "2026-11-30T22:29:03+00:00",
-      "puntaje": 8.59,
+      "fuente": "El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ3YzU2JmQzAtNEg3dDd3ZHBtcFFqcUFLNFQ4YkZXbUo0TF9DcEk1N1NIWFBTb01XQUpxYkM5ZGZzUl9UZ2U4VWhBMnFOWU9aTU9ydnFaLVNfUEV4SW5hWDZnWnpyenN3TkY5cTUwTkJLX0d3RlJ1cXhxdkkwNUZra2E5aE5FcTR2VFhfaHhFa2VCZnk5cGdxS1VnOTNjWTdBenduWnhjb1U?oc=5",
+      "fecha": "2026-12-01T11:11:12+00:00",
+      "puntaje": 7.2,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Mercados y precios",
+      "titulo": "Identificación electrónica del ganado en Colombia: 5 claves para mejorar la productividad y la sanidad animal",
+      "resumen": "Identificación electrónica del ganado en Colombia: 5 claves para mejorar la productividad y la sanidad animal",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "areacucuta.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHAyd2VHcGFPLWhNYlhEeTZmODRXU0JScXo1cnE4ZW9lRXlzTmxIa0xfVXdxbmhIUkpEQXlXYXprVVlNSlZzYTdkRlVwMG1tcEExUHpKcVhyc2FzM2J1VUdiVkRsODd0ZTFwMHlzZWRjRV9GR214X0otQUh3a0JwMk9PdkowM0xqM0xLTzBHUWIwOHExQ2Y1VlZ2NXBwaWY2WTVKYzgybUQyNEpDV3JybDNKXzY1YWVnd2lXMEpnLW5SdlhSM2xYSkx0ZXRDNTdpV3c?oc=5",
+      "fecha": "2026-12-01T21:57:31+00:00",
+      "puntaje": 7.19,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
