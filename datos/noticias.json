@@ -1,45 +1,31 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-02T08:53:02.572488+00:00",
-  "edicion": "2026-12-02",
+  "generado": "2026-12-03T11:23:52.994500+00:00",
+  "edicion": "2026-12-03",
   "noticias": [
     {
-      "categoria": "Clima",
-      "titulo": "Ideam advierte que El Niño traerá menos lluvias, más calor e incendios en diciembre",
-      "resumen": "Ideam advierte que El Niño traerá menos lluvias, más calor e incendios en diciembre",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "Diario del Huila",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORUVGeUx0VThVYnppX2hVZTdrSzlTZTZ5dG9xLVJlLUZlLVpjekJYMDJfbld1LWtxb3FHQUF0VTg1aU9tQ3VlNUNpRm1Wb09pUlQyOVc2ZGdacDNDT080bTNpYmItLUJSaXNZUGtNdXZqZXcyekczMmUwaWdjejRfU0wtREZyTTZjUld0WDg4bl92b2tPd0dxSXJWdktzQVV4TzI5aXY2M0xaSlBBckRz?oc=5",
-      "fecha": "2026-12-02T08:50:45+00:00",
-      "puntaje": 14.99,
+      "categoria": "Crédito y convocatorias",
+      "titulo": "El ICA acercó su oferta institucional a productores y emprendedores de Galeras, Sucre - Instituto Colombiano Agropecuario",
+      "resumen": "El ICA acercó su oferta institucional a productores y emprendedores de Galeras, Sucre - Instituto Colombiano Agropecuario",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Instituto Colombiano Agropecuario - ICA",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdUpZOEw0b21kYkVUSVNYYWkyMnl3SHkzZmw5TWVfbEhleFotUmc4Sk1KSU9Cc1c2aVpWdlNHWDFvcks5QkNLQ1FORjFPWVFFb2F3d0M5Z3JqaHB6ZHRaaHRFQVc5R0M5cGJzSTNpWW4yckhWejA5Unk5d0dTRldBczJR?oc=5",
+      "fecha": "2026-12-02T16:04:03+00:00",
+      "puntaje": 13.63,
       "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
       "categoria": "Clima",
-      "titulo": "Clima en Colombia del 1 al 4 de diciembre: Ideam advierte sobre lluvias fuertes, temperaturas de hasta 41 °C y alertas en varias regiones",
-      "resumen": "Clima en Colombia del 1 al 4 de diciembre: Ideam advierte sobre lluvias fuertes, temperaturas de hasta 41 °C y alertas en varias regiones",
+      "titulo": "Ideam advierte alto riesgo de incendios forestales en diciembre",
+      "resumen": "Ideam advierte alto riesgo de incendios forestales en diciembre",
       "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "El Tiempo",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOLTlpYXpKeWhmRUNWM2ZnOUZHUlVqRGlfRXgwdW1jQXpEVHVBbU9SWURLR2tYRWF6SXJ6Z2JKdnZoX0ViejdJOWpzLTVLZFBIV3hEUVVYOUFnaFg4R010R0xfSFFIRWg5Y1Bib2RQMk5zemNjTk5DTGpRLXoxWjdNcGY2MWxsdEFUOXFlWkp0RG1aQWpvZ2hmS2R3TW1ZbzRldU9IUU1MZ2E5dVRHNDdtM1JjMDgyUkZyaUJhX2taQktBWXBHbFlaTk5xeGsxaTVRZTFBZnNtMXhGaEcwaHBpdlZYcVhpYWl6aWFVNjBqNzZGS243dU51cGRLQzdhZnBES3FoWG0tMFRTWHVaVVpqTW94dXZFODRqN1l30gGbAkFVX3lxTE4tOWlhekp5aGZFQ1YzZmc5RkdSVWpEaV9FeDB1bWNBekRUdUFtT1JZREtHa1hFYXpJcnpnYkp2dmhfRWJ6N0k5anMtNUtkUEhXeERRVVg5QWdoWDhHTXRHTF9IUUhFaDljUGJvZFAyTnN6Y2NOTkNMalEtejFaN01wZjYxbGx0QVQ5cWVaSnREbVpBam9naGZLZHdNbVlvNGV1T0hRTUxnYTl1VEc0N20zUmMwODJSRnJpQmFfa1pCS0FZcEdsWVpOTnF4azFpNVFlMUFmc20xeEZoRzBocGl2VlhxWGlhaXppYVU2MGo3NkZLbjd1TnVwZEtDN2FmcERLcWhYbS0wVFNYdVpVWmpNb3h1dkU4NGo3WXc?oc=5",
-      "fecha": "2026-12-02T02:34:29+00:00",
-      "puntaje": 14.25,
-      "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Mercados y precios",
-      "titulo": "Caficultora del Cauca alcanza un récord histórico en una subasta nacional de café",
-      "resumen": "Caficultora del Cauca alcanza un récord histórico en una subasta nacional de café",
-      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "Diario del Cauca",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONTFkNFdSOHVMMW1OaG1BVl9iSGJpaDUzeFRad2E3NkhTSWREXy0yTHRWT0Q1aTh3aFgtZEJQSWVQRkpabUZkLXdYM0V6N0pDczR1a3B3RjVXT0J3aHNmS2dpU28zX3VIR0ZETnktUzhmdXZ2MW5uUzZiUXpvUnh5R3gwTjdYbWtERGlIZDVHTVY5c3JILTFfRVNNNDNqeTA0cHZLeVFmN1JKRWtTLTZacVNuSm44cVVlLXRlM1VEWVRLUQ?oc=5",
-      "fecha": "2026-12-02T03:20:37+00:00",
-      "puntaje": 8.46,
+      "fuente": "CONtexto ganadero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb0FzbXBTSU5PRVAyTnlibHpjZ05jWWRGTnZDVEtzZllYWDhzZFN5andzSGxVU0NWLTFuWV9FOFA2cnhLUTV5R3k2QmxETDFxcUtuWEM0SXpMUEZwR0VvbWRRcTR2dl9fN29iOGNSUUdzdHc1VUlDNHlLY0h0QWQ3blJrTExvWXNxZWdiZG9uVEpna0V2cVkxTllfVjhOby1UZ2hneU9iT0o?oc=5",
+      "fecha": "2026-12-03T01:21:20+00:00",
+      "puntaje": 9.21,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -47,27 +33,41 @@
     },
     {
       "categoria": "Mercados y precios",
-      "titulo": "Identificación electrónica del ganado en Colombia: 5 claves para mejorar la productividad y la sanidad animal",
-      "resumen": "Identificación electrónica del ganado en Colombia: 5 claves para mejorar la productividad y la sanidad animal",
+      "titulo": "Convirtió su sueño de trabajar el campo en una marca de café | El Colombiano",
+      "resumen": "Convirtió su sueño de trabajar el campo en una marca de café | El Colombiano",
       "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "areacucuta.com",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHAyd2VHcGFPLWhNYlhEeTZmODRXU0JScXo1cnE4ZW9lRXlzTmxIa0xfVXdxbmhIUkpEQXlXYXprVVlNSlZzYTdkRlVwMG1tcEExUHpKcVhyc2FzM2J1VUdiVkRsODd0ZTFwMHlzZWRjRV9GR214X0otQUh3a0JwMk9PdkowM0xqM0xLTzBHUWIwOHExQ2Y1VlZ2NXBwaWY2WTVKYzgybUQyNEpDV3JybDNKXzY1YWVnd2lXMEpnLW5SdlhSM2xYSkx0ZXRDNTdpV3c?oc=5",
-      "fecha": "2026-12-01T21:57:31+00:00",
-      "puntaje": 6.97,
+      "fuente": "El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM1dvV0lCYkM1eG9hZ3BDUHJMM0hZekM1bFJHc0piZ3hjMU5EUkVpLS1EUV9pb3Q5cWFkVm8zYlJkSXlfMFhMM09fM1NTM05YY3JZZ21obEpkazU0YldvSlBvcjgyVEZFcUNHbDBrc1FRZWFLa1dabDYyb3FVdkwxZFc2WG1iRFl6OFhhcnJXdWF5bjRwa0M1OFJ1bkVhaVR3T2ZpRnF5MXg0b1pJdWpocWZQaVNHRlc4QlBBbmROTkNycHZtM0RGV2dzd9IB0AFBVV95cUxNb3RiZ3d3OGExTkVEVngxSzRta0pSSkZYb3NuZkIzbGpnSHpRamNNOTZWRE42WnJwTnQ2NEdZeHRZWG93LWI0RGFvVElIVFBaLWdMcGYyOFRkR3JYMTBFcEM2ZFRYVU9sUG9xa3FpRXhQNzJJeEtvektzNTBuRFdreFEtZUIwMl85OEp5aUVnX2kyVGh6ZzI5djZTbnNlRGFGelRqZk43YlZCM0xmR0VXNEhaVkZOUnk0U3RybHNoQmlLbnFtRUdfeFU5Y245QXlk?oc=5",
+      "fecha": "2026-12-03T06:48:49+00:00",
+      "puntaje": 8.73,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "El Quindío podría tener hasta 60 % menos lluvias entre diciembre y febrero, según Ideam",
+      "resumen": "El Quindío podría tener hasta 60 % menos lluvias entre diciembre y febrero, según Ideam",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Crónica del Quindio",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU216ZV96Mk9IUU5PTmg4a1lwcl9kc0U2OTZpRmRuUFJtT2lVa2o5QkRQTkNOMFoxQUMzY0dXNjhhdk9nM3d5RDRNMTNEV1NhVjBMeGtxU2Q2a0dYUVZFRFYzdG1JbUNaZDNhUV9aQkJKUlNvT1dtYXpKdjRKRmdfOFFid1BTWTFVTXpic1llakwwYWUySHI2Smt5c0ZCcW5KdTFiMkhoX19DbFoxZ0R2WVdlZ1hFOFBIY1psSnlZdFA?oc=5",
+      "fecha": "2026-12-02T11:59:12+00:00",
+      "puntaje": 8.5,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
       "categoria": "Agro general",
-      "titulo": "Colombia perdió 325.000 empleos en un año y se prenden alertas por el agro",
-      "resumen": "Colombia perdió 325.000 empleos en un año y se prenden alertas por el agro",
+      "titulo": "Tolima busca inversión extranjera para fortalecer su economía rural",
+      "resumen": "Tolima busca inversión extranjera para fortalecer su economía rural",
       "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ3YzU2JmQzAtNEg3dDd3ZHBtcFFqcUFLNFQ4YkZXbUo0TF9DcEk1N1NIWFBTb01XQUpxYkM5ZGZzUl9UZ2U4VWhBMnFOWU9aTU9ydnFaLVNfUEV4SW5hWDZnWnpyenN3TkY5cTUwTkJLX0d3RlJ1cXhxdkkwNUZra2E5aE5FcTR2VFhfaHhFa2VCZnk5cGdxS1VnOTNjWTdBenduWnhjb1U?oc=5",
-      "fecha": "2026-12-01T11:11:12+00:00",
-      "puntaje": 6.97,
+      "fuente": "https://tolima7dias.com.co/",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV1Q1RUVpckdwdGp0NTNKelh2TzJ2THZNYkpDYVJzSWdMRU51MWZDRjRqV213RzZkRHFvRjhvZU5zSFdrWUVIdTliVkJXVEFvM3g3WjhtcDNHWFg5RHYzNElmQjNVU0lhS0hlRW42NFFUaDkwSUFEaFp2Nl9XSXN5VnR6Q1ZnSmNlaE9FNlhndVpwcFNPYVlYbnBlWXpLWDJCRTE4a25LeHE?oc=5",
+      "fecha": "2026-12-03T02:28:24+00:00",
+      "puntaje": 7.52,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
