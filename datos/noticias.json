@@ -1,20 +1,34 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-04T19:13:29.140269+00:00",
+  "generado": "2026-12-04T23:51:05.315414+00:00",
   "edicion": "2026-12-04",
   "noticias": [
     {
-      "categoria": "Clima",
-      "titulo": "IDEAM actualiza las alertas por lluvias, deslizamientos e incendios en diferentes regiones",
-      "resumen": "IDEAM actualiza las alertas por lluvias, deslizamientos e incendios en diferentes regiones",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "Diario del Cauca",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMkJ6WFQ0amotcTlKNG8wQ0JNS2tPa2Z4eXQxNkJvemU0M0pSX2hiWldOTFk2MVQxaUNFMnVpd2lXMHRXUUN1c0dqaTVnZHlvbGdRWHZ2YWVrbWZWOEZKMThWNmJOVWZtbkFoX0I2eE5hWGl4SnJQWUc1UzRfYldpR1I3V25Pci14c2tjT0NhTTItMkRHOXJNV2lyTkE2cTktQkdWXzMxcGFTbDZaQkJFenpRSDlvV3JhQnhOSVAyeWFuNlBDUW9r?oc=5",
-      "fecha": "2026-12-04T14:22:03+00:00",
-      "puntaje": 13.65,
+      "categoria": "Crédito y convocatorias",
+      "titulo": "Alcaldía de Cúcuta y Banco Agrario lanzan línea de crédito con tasa compensada para pequeños productores rurales",
+      "resumen": "Alcaldía de Cúcuta y Banco Agrario lanzan línea de crédito con tasa compensada para pequeños productores rurales",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "areacucuta.com",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQkEtQUJuSHp4THh4YmZpNlRjQV9lbVhjdWgzbUx6a21XMjlOdDJNUDFTbzhhNVgxOUtUTUZEZEtpMVJEeTNIaVhKZlRMcmtMRGxJcTlNNUJRcGU1Z1NRTXpxUy05Y2dFajVDREdTOXdSWjhYOXdrRTJPSzNOaklWR1ZPZ1RTa3N2WGxaOXVhdXVuZEJsQnRSNGdjcGs1cktQcVdScWpkWXZ6dDdpYWpHdUR1LXFqaHJTQUY4UDhVVmRRclNQS2hKc0ItZURWZWpZdEJ4SXBXaw?oc=5",
+      "fecha": "2026-12-04T22:11:50+00:00",
+      "puntaje": 12.54,
       "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
+      }
+    },
+    {
+      "categoria": "Mercados y precios",
+      "titulo": "Gobierno anuncia financiación e incentivos para productores de café en Colombia",
+      "resumen": "Gobierno anuncia financiación e incentivos para productores de café en Colombia",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "Noticias RCN",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaWp3S3RLSHlaX3g4Z25xdlZldE5odWZpSE9fWmFNRTdRYk52SGJsNnlpTVJjRjAtMXJqbmRNR1U5aVg1bmVaWnFFd2h4ckxjNFlnTV9oSVZqcHFCS3lOWk8taEc4eS1WV29FelpiZlVILU9FTUtiRlJfZWxETm1aMDU0a0NhQlpwSzNITDJnZmdsd241eWh0el9TRVhwM2JDcnZpSi04WHRUS3NpRUV1UVlZM2lLMGNQWG5qamh1X2ZXd9IBwgFBVV95cUxNS0lUOTFkQlJKWk0wWGE0Ry1JTjJFZldzRXVWSEp4ZjRnMkVGcDVWWHpyQVJTajFCbExiYlVvbFRkWFlHM3JneXJLUnJwSVVPdDRGb3BGSUxsWV91dkpPck1YNDhVMmZjem14dU82TExEWlFNMWVnOUhiNHF4S0IxNVJJWXZydjhUcVVvQm0tNjhFQ0VXQUpSMm5KamZ1S3lSVzdjWUI1Zng2dDdKdkFSNVRSOUk1UGNJMUtpYS1CM1E0UQ?oc=5",
+      "fecha": "2026-12-04T22:06:06+00:00",
+      "puntaje": 12.51,
+      "herramienta": {
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
       }
     },
     {
@@ -25,7 +39,7 @@
       "fuente": "Mas Colombia",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yTjFrNnRvTUV1NnRYUnY3WjVxcEF1cDB4Z0MwaVFMY0NaV01QZ2lVZ3BTbU1uTVlSNS00NVlsM0xiQ0tfVUlMekVWWmZGOTBhSXlaV0lLY204ajlHVlNhMGNR?oc=5",
       "fecha": "2026-12-04T19:04:12+00:00",
-      "puntaje": 12.96,
+      "puntaje": 11.67,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -39,35 +53,21 @@
       "fuente": "Instituto Colombiano Agropecuario - ICA",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aYWd0N0VMMzN0YzM4a3FGUTROYW8yb3loMTlfb3IyUnBCVkM3bXF6NGlzLXVQc3ptel9ISkZhdDF4OHRsMlZMM2xCMkx4aTBOdGw3SGdhNlAtZnZTQzlLcUhxQzJkTkVtRU1uTXd2azgwUjhpZUpHS280UWFCWTg?oc=5",
       "fecha": "2026-12-04T17:21:06+00:00",
-      "puntaje": 12.48,
+      "puntaje": 11.19,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
-      "categoria": "Mercados y precios",
+      "categoria": "Crédito y convocatorias",
       "titulo": "De la Espriella les promete a los cafeteros renovar 80.000 hectáreas de café y alivios para deudas | El Colombiano",
       "resumen": "De la Espriella les promete a los cafeteros renovar 80.000 hectáreas de café y alivios para deudas | El Colombiano",
-      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
       "fuente": "El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORnlxc0N0dElnN0lVMnU1ZVRXQzZ3aUZkNjNsQVNvaEZ2d21GNVpYUU9kekpEc2VORTBwRWJBd1FlOThnVjQ4NGd4NGtvcHZOaUp4aEpndGpNUmRzV0RFRXZtRXZjb3B6WTBvOHRLWW1xYVVrUFZaMnlRV0MtdHV6ZVdOV1VEcng2QzkzVTJzU3VzQTk2NG1Zc3RIdjBlVGt1eEVER3huRzVPdW1XbXg3NHVVMzRMdkotaGfSAb8BQVVfeXFMTnV5aGhHSm96RjVDSHNwdFlGRTJzT2RmQXdRdG13eEJkSzExTkZpeFA5U2JqUFFZVGY2S25rbGhRYlFqS1VnQ3NOUlk5a1FNZGlkN25fYjFPdUhkN3prTVZqSVg4RFloSXpGcnRaQkxrakVuaFRrN3RhbUFUSkU5bU5vdWhVYll0em9ncTNkTGpJSnlZQ1RwY3JGN0MyNVZ6ZEYyemdObDlsWHlNZG9aUTNhNG5yT0FwSHVCYUtDd3c?oc=5",
-      "fecha": "2026-12-04T15:51:01+00:00",
-      "puntaje": 12.06,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "IDEAM actualiza alertas hidrológicas para cinco regiones del país",
-      "resumen": "IDEAM actualiza alertas hidrológicas para cinco regiones del país",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "HSB Noticias",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVWtkYjBrQ2tuUzNLa3p3UkpGd1lQX21sSlJEQ0JsM0xWX2VlQS1NLXJBa3M4OW1vNkxHdUplNXkyY2FRTFBLSHpCUW1BaXRwb3VnQ1BTTWJXNFNJZ0M4dzQweGZ3Ti1sdkFsT0gtREhqajZkUnJ2eWQ5MG9JWmw5bWZNbzBDUzNvSTl2Tll3cFBMN1UtZXE5QnQ5TDJvMEE?oc=5",
-      "fecha": "2026-12-04T12:03:58+00:00",
-      "puntaje": 11.01,
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdXloaEdKb3pGNUNIc3B0WUZFMnNPZGZBd1F0bXd4QmRLMTFORml4UDlTYmpQUVlUZjZLbmtsaFFiUWpLVWdDc05SWTlrUU1kaWQ3bl9iMU91SGQ3emtNVmpJWDhEWWhJekZydFpCTGtqRW5oVGs3dGFtQVRKRTltTm91aFViWXR6b2dxM2RMaklKeVlDVHBjckY3QzI1VnpkRjJ6Z05sOWxYeU1kb1pRM2E0bnJPQXBIdUJhS0N3d9IBvwFBVV95cUxOdXloaEdKb3pGNUNIc3B0WUZFMnNPZGZBd1F0bXd4QmRLMTFORml4UDlTYmpQUVlUZjZLbmtsaFFiUWpLVWdDc05SWTlrUU1kaWQ3bl9iMU91SGQ3emtNVmpJWDhEWWhJekZydFpCTGtqRW5oVGs3dGFtQVRKRTltTm91aFViWXR6b2dxM2RMaklKeVlDVHBjckY3QzI1VnpkRjJ6Z05sOWxYeU1kb1pRM2E0bnJPQXBIdUJhS0N3dw?oc=5",
+      "fecha": "2026-12-04T14:18:27+00:00",
+      "puntaje": 10.35,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
