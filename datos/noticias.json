@@ -1,31 +1,31 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-04T07:50:00.485656+00:00",
+  "generado": "2026-12-04T16:55:01.196028+00:00",
   "edicion": "2026-12-04",
   "noticias": [
     {
-      "categoria": "Agro general",
-      "titulo": "Créditos que vencen y cosechas en riesgo: Colombia busca una salida ante El Niño",
-      "resumen": "Créditos que vencen y cosechas en riesgo: Colombia busca una salida ante El Niño",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVDNXLWlyUUtkcDdBVjV1azAtVlVfUVlwbGFDc2QwNmlJdlA1cjQzaHRIVVRsaE4xTFNyMkJqcmxscVlORk5kU2RhdEV1cXNkeko1T0FaTmlYTDBERU4zR0VQMVBsNE1ZQXhfSm5aVnh6ZkFkcTdqMnBGVmpuUndQbm9KeFVGeHlma2wwLWN6cS10LTl4X1NWbGl6LU9HU0F5aTdiTXFzWjZaaDFmdkRPN1lkMFVPZF9DSjJfeVNodVhVZzJ2eWZHeGZ3?oc=5",
-      "fecha": "2026-12-03T18:04:37+00:00",
-      "puntaje": 12.18,
+      "categoria": "Clima",
+      "titulo": "IDEAM actualiza las alertas por lluvias, deslizamientos e incendios en diferentes regiones",
+      "resumen": "IDEAM actualiza las alertas por lluvias, deslizamientos e incendios en diferentes regiones",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Diario del Cauca",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMkJ6WFQ0amotcTlKNG8wQ0JNS2tPa2Z4eXQxNkJvemU0M0pSX2hiWldOTFk2MVQxaUNFMnVpd2lXMHRXUUN1c0dqaTVnZHlvbGdRWHZ2YWVrbWZWOEZKMThWNmJOVWZtbkFoX0I2eE5hWGl4SnJQWUc1UzRfYldpR1I3V25Pci14c2tjT0NhTTItMkRHOXJNV2lyTkE2cTktQkdWXzMxcGFTbDZaQkJFenpRSDlvV3JhQnhOSVAyeWFuNlBDUW9r?oc=5",
+      "fecha": "2026-12-04T14:22:03+00:00",
+      "puntaje": 14.29,
       "herramienta": {
-        "texto": "Haz el diagnóstico gratuito de tu proyecto",
-        "url": "https://www.agrodasin.org.co/diagnostico/"
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
-      "categoria": "Pesca y acuicultura",
-      "titulo": "Unesco declara patrimonio de la humanidad la pesca artesanal del río Magdalena: cuatro municipios de Santander hacen parte del proceso",
-      "resumen": "Unesco declara patrimonio de la humanidad la pesca artesanal del río Magdalena: cuatro municipios de Santander hacen parte del proceso",
-      "por_que": "Afecta tu producción, tus vedas o tus ventas de pescado.",
-      "fuente": "Vanguardia",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPSVptby1GWjFIa1RSR3c1ejN3S1QzTHFVOTE4QnJvTGZmcmZPUmI0UXZMUDF6WUhmUEg1RFM1Q2FFMFdNOTFudzYtQjdnVGVQbWxrVHliZXd4VW0zaUZ3djE2YnNZb2F0QjY3N0NOQ0NEUkFZYzNNQmhRcUhBdW51SUowbkxIenV5NFVDNDFsZ2JRQlFTTXdObl83UkMzV2pMV3A5TVZnU1paU3pjUmxqSW5Cdkh1Qm1rSVRlMWJFdHRwajZuMUtkbnN0T3hPYkhwbU1HOXZ2M0RzcTdGd2dLWXhjREdSazdVQVpDczhiMlFBQ1hUMzhOa3d6M3JSOXd4MnFSQlpPMnUzMUs1aDVYU3VlYS1JOFQ5OFRVdw?oc=5",
-      "fecha": "2026-12-03T16:05:00+00:00",
-      "puntaje": 11.62,
+      "categoria": "Mercados y precios",
+      "titulo": "De la Espriella les promete a los cafeteros renovar 80.000 hectáreas de café y alivios para deudas | El Colombiano",
+      "resumen": "De la Espriella les promete a los cafeteros renovar 80.000 hectáreas de café y alivios para deudas | El Colombiano",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORnlxc0N0dElnN0lVMnU1ZVRXQzZ3aUZkNjNsQVNvaEZ2d21GNVpYUU9kekpEc2VORTBwRWJBd1FlOThnVjQ4NGd4NGtvcHZOaUp4aEpndGpNUmRzV0RFRXZtRXZjb3B6WTBvOHRLWW1xYVVrUFZaMnlRV0MtdHV6ZVdOV1VEcng2QzkzVTJzU3VzQTk2NG1Zc3RIdjBlVGt1eEVER3huRzVPdW1XbXg3NHVVMzRMdkotaGfSAb8BQVVfeXFMTnV5aGhHSm96RjVDSHNwdFlGRTJzT2RmQXdRdG13eEJkSzExTkZpeFA5U2JqUFFZVGY2S25rbGhRYlFqS1VnQ3NOUlk5a1FNZGlkN25fYjFPdUhkN3prTVZqSVg4RFloSXpGcnRaQkxrakVuaFRrN3RhbUFUSkU5bU5vdWhVYll0em9ncTNkTGpJSnlZQ1RwY3JGN0MyNVZ6ZEYyemdObDlsWHlNZG9aUTNhNG5yT0FwSHVCYUtDd3c?oc=5",
+      "fecha": "2026-12-04T16:12:20+00:00",
+      "puntaje": 12.8,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -33,27 +33,27 @@
     },
     {
       "categoria": "Clima",
-      "titulo": "Situación actual Fenómeno del Niño Colombia diciembre 2026: Qué dice IDEAM tras altas temperaturas",
-      "resumen": "Situación actual Fenómeno del Niño Colombia diciembre 2026: Qué dice IDEAM tras altas temperaturas",
+      "titulo": "IDEAM actualiza alertas hidrológicas para cinco regiones del país",
+      "resumen": "IDEAM actualiza alertas hidrológicas para cinco regiones del país",
       "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "Caracol Radio",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeDBxNHZ3d1AwWlpWc1ZSMTNtbW9GYTVvYWFBOXRUSGFUbVYyQkNXTFNuUFdXUnhLWHpPdzBkTGhzMklQUWZJTnhkOW1lRTFGWDlBczB5ZHczS05tS0JLcElvSGZLTkpmZDdPSGpnLXA0UlNSQ2E3M21Bd0hsTWVPR0N2VkVTcmdnUGRrN3MxWFd0QTQ5QU5hVUYtQzFObVVJVzQ1VUhVemZnZUVfekxTWFJsZExnZ1JiczI2RC1ocXJnYUYxa0Y5ZV9weXjSAeABQVVfeXFMUHpDR0FxNFR4UXB1Uk5oaWh4RGQxaU1vWUt0QzNiM1JoQTFnb19oOUkwelp2WjVKbXhsdW5BdENXSXJtR0t4MzhLa2JvTUpDXzk1RlM1Wk9Xb2FnZThuemVKMWR6eG1QblA1OXR0ZzMyc1FqMlBqZUwzVGlFdjRsVlB1NTJ5UTI4bkFxSWxVMHpBWVhNYmxpT3JPVEpuY0lqMmFvWExNcEFUMzRuakhKM2VhTl9YZEUtTlZtMFBEU3djUHJ2Y3VocXRNZFVWVGtYUVlDM25WWDF6Qk9ERU9BN0c?oc=5",
-      "fecha": "2026-12-03T18:38:12+00:00",
-      "puntaje": 9.33,
+      "fuente": "HSB Noticias",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVWtkYjBrQ2tuUzNLa3p3UkpGd1lQX21sSlJEQ0JsM0xWX2VlQS1NLXJBa3M4OW1vNkxHdUplNXkyY2FRTFBLSHpCUW1BaXRwb3VnQ1BTTWJXNFNJZ0M4dzQweGZ3Ti1sdkFsT0gtREhqajZkUnJ2eWQ5MG9JWmw5bWZNbzBDUzNvSTl2Tll3cFBMN1UtZXE5QnQ5TDJvMEE?oc=5",
+      "fecha": "2026-12-04T12:03:58+00:00",
+      "puntaje": 11.65,
       "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
       "categoria": "Crédito y convocatorias",
-      "titulo": "Tanque de oxígeno para los cafeteros: MinAgricultura aliviará deudas y dará subsidios de hasta 60% | El Colombiano",
-      "resumen": "Tanque de oxígeno para los cafeteros: MinAgricultura aliviará deudas y dará subsidios de hasta 60% | El Colombiano",
+      "titulo": "“El Banco Agrario debe ser aliado de los caficultores, no una amenaza para su patrimonio\"",
+      "resumen": "“El Banco Agrario debe ser aliado de los caficultores, no una amenaza para su patrimonio\"",
       "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "El Colombiano",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzdna29KV21SSTJTWUhSeVVPUlNHVVFDbVBZVmVnZncwYlhiQ3J2Mk9neEl6QmhHUGZoWmc1ZWV5VkdYVkNpMzJYTU1Bd3BTajRZOU1UZDNYMWxMdXZ3VXBGV2hTbkgzRXZmYlBfYjlOdHYwWmlyRHF3bFQ0SGxUclhnMnFGQ0FNRWJYQldDTnozeGNGamhkRzctOW1VZjJzWXpJWWNHZk54Q0djY3k2ZGZvcHdzd9IBtgFBVV95cUxQMzdna29KV21SSTJTWUhSeVVPUlNHVVFDbVBZVmVnZncwYlhiQ3J2Mk9neEl6QmhHUGZoWmc1ZWV5VkdYVkNpMzJYTU1Bd3BTajRZOU1UZDNYMWxMdXZ3VXBGV2hTbkgzRXZmYlBfYjlOdHYwWmlyRHF3bFQ0SGxUclhnMnFGQ0FNRWJYQldDTnozeGNGamhkRzctOW1VZjJzWXpJWWNHZk54Q0djY3k2ZGZvcHdzdw?oc=5",
-      "fecha": "2026-12-03T16:02:39+00:00",
-      "puntaje": 8.61,
+      "fuente": "Agronegocios",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWm1YX2RISnhLVXltd0cwWjdUZi10eHpkRzhlM25GWDQ3TFByMWhtNFUyMUd4UVdWQnVheWtLaS1uUThyaDMtQXNEX3JwQnpSU2tXcm1VVW81Q3lPc3EzOEhLc3c1N0ZQOW1CejNpbUhDT3ZiNnNsMDdnbWtacHdjcU1NUElVSTRsMWxXRWx0eFJHM0pFbHpEUVlKRS1SZU9haDdDb2htOUJfQXQxeG9MenhkUWt1R01hU2JXZnh2MTJQYm50NW5pZ0Fuc3NCQ0VBX3IwV2ljemJmd9IB2gFBVV95cUxPN2VuZHpIOGZWM25QVERRQW5sbV9rOG0wSWxWTWozbnNXZUR2UG56cnl2NllnOHVIUEdsV1dmMFJFSDlwdXRaYVlxNDRnMl80UUQyZnhpNTkxMmUtVXA5SnFKdGx2M3J3S2g3Y3ozbWdteHQ4OFZqNXRvRnl1NGdjcHdEMWhoN0NPTHhPcmFSTXBOMXBjd2xiZHFJNmlyYmhFaWZMVVdWdHk0QjRsMmNRV1hRb0MwU3RvTHVkZ1dyc3BWOUF6MFdZTzRONlo3OW0yVmJRam5XSmludw?oc=5",
+      "fecha": "2026-12-04T14:58:22+00:00",
+      "puntaje": 11.46,
       "herramienta": {
         "texto": "Haz el diagnóstico gratuito de tu proyecto",
         "url": "https://www.agrodasin.org.co/diagnostico/"
@@ -61,13 +61,13 @@
     },
     {
       "categoria": "Agro general",
-      "titulo": "Instituto Colombiano Agropecuario - Instituto Colombiano Agropecuario",
-      "resumen": "Instituto Colombiano Agropecuario - Instituto Colombiano Agropecuario",
+      "titulo": "ICA lanza estrategia para prevenir el Fusarium R4T en el Magdalena",
+      "resumen": "ICA lanza estrategia para prevenir el Fusarium R4T en el Magdalena",
       "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Instituto Colombiano Agropecuario - ICA",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdlZ1NnBHRXhNTWFUdHZXY2Z6LVhKTlF2N29MVi1TVVVfOXk3aHdDQ0E0NnZLNkhjRHR5Snd4YkxMT0l4a0NyOW5XT3BKMTZFVktfZHhLTjc2bGd5VmhhaTRwVTRJaXRYRDRGU1BJdWdXb05CdURtcWVqdmhRdTRHR3lXR2ZVZWhJ?oc=5",
-      "fecha": "2026-12-03T12:54:39+00:00",
-      "puntaje": 7.74,
+      "fuente": "hoy diario del magdalena",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTzlWZjdZR1BuUnlUVlJhdU12Rk1ISDJtdTZEaUFLcFlHVkVmQVRSUGdVd0l0bk9LQW9hWWpYQVp3NHpaWklwTm40U1hlX2M3U0pmZk1OVW9DYkZRZFRhZDdSbVBBS3dLdFN3MUc0SjQ5UDkzZFFYa3lPQXlIc2hReFRTM0I5RWthc2Y1REFTTFI2OVhNVFlxWThuTUlQOTNHSllvYjJrbmtmRHhkQlVuSHkyWDdPVzdWMFVITWN3?oc=5",
+      "fecha": "2026-12-03T19:19:00+00:00",
+      "puntaje": 10.0,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
