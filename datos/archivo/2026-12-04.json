@@ -1,6 +1,6 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-04T16:55:01.196028+00:00",
+  "generado": "2026-12-04T19:13:29.140269+00:00",
   "edicion": "2026-12-04",
   "noticias": [
     {
@@ -11,9 +11,37 @@
       "fuente": "Diario del Cauca",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMkJ6WFQ0amotcTlKNG8wQ0JNS2tPa2Z4eXQxNkJvemU0M0pSX2hiWldOTFk2MVQxaUNFMnVpd2lXMHRXUUN1c0dqaTVnZHlvbGdRWHZ2YWVrbWZWOEZKMThWNmJOVWZtbkFoX0I2eE5hWGl4SnJQWUc1UzRfYldpR1I3V25Pci14c2tjT0NhTTItMkRHOXJNV2lyTkE2cTktQkdWXzMxcGFTbDZaQkJFenpRSDlvV3JhQnhOSVAyeWFuNlBDUW9r?oc=5",
       "fecha": "2026-12-04T14:22:03+00:00",
-      "puntaje": 14.29,
+      "puntaje": 13.65,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Mercados y precios",
+      "titulo": "El DANE midió una caída de 0,46 % en los precios que reciben los productores en noviembre: la papa vale 152,51 % más que en 2025",
+      "resumen": "El DANE midió una caída de 0,46 % en los precios que reciben los productores en noviembre: la papa vale 152,51 % más que en 2025",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "Mas Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yTjFrNnRvTUV1NnRYUnY3WjVxcEF1cDB4Z0MwaVFMY0NaV01QZ2lVZ3BTbU1uTVlSNS00NVlsM0xiQ0tfVUlMekVWWmZGOTBhSXlaV0lLY204ajlHVlNhMGNR?oc=5",
+      "fecha": "2026-12-04T19:04:12+00:00",
+      "puntaje": 12.96,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Agro general",
+      "titulo": "Fortalecemos la producción de gulupa y uchuva con la certificación de 11 predios en BPA en Boyacá - Instituto Colombiano Agropecuario",
+      "resumen": "Fortalecemos la producción de gulupa y uchuva con la certificación de 11 predios en BPA en Boyacá - Instituto Colombiano Agropecuario",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "Instituto Colombiano Agropecuario - ICA",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aYWd0N0VMMzN0YzM4a3FGUTROYW8yb3loMTlfb3IyUnBCVkM3bXF6NGlzLXVQc3ptel9ISkZhdDF4OHRsMlZMM2xCMkx4aTBOdGw3SGdhNlAtZnZTQzlLcUhxQzJkTkVtRU1uTXd2azgwUjhpZUpHS280UWFCWTg?oc=5",
+      "fecha": "2026-12-04T17:21:06+00:00",
+      "puntaje": 12.48,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
@@ -24,8 +52,8 @@
       "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
       "fuente": "El Colombiano",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORnlxc0N0dElnN0lVMnU1ZVRXQzZ3aUZkNjNsQVNvaEZ2d21GNVpYUU9kekpEc2VORTBwRWJBd1FlOThnVjQ4NGd4NGtvcHZOaUp4aEpndGpNUmRzV0RFRXZtRXZjb3B6WTBvOHRLWW1xYVVrUFZaMnlRV0MtdHV6ZVdOV1VEcng2QzkzVTJzU3VzQTk2NG1Zc3RIdjBlVGt1eEVER3huRzVPdW1XbXg3NHVVMzRMdkotaGfSAb8BQVVfeXFMTnV5aGhHSm96RjVDSHNwdFlGRTJzT2RmQXdRdG13eEJkSzExTkZpeFA5U2JqUFFZVGY2S25rbGhRYlFqS1VnQ3NOUlk5a1FNZGlkN25fYjFPdUhkN3prTVZqSVg4RFloSXpGcnRaQkxrakVuaFRrN3RhbUFUSkU5bU5vdWhVYll0em9ncTNkTGpJSnlZQ1RwY3JGN0MyNVZ6ZEYyemdObDlsWHlNZG9aUTNhNG5yT0FwSHVCYUtDd3c?oc=5",
-      "fecha": "2026-12-04T16:12:20+00:00",
-      "puntaje": 12.8,
+      "fecha": "2026-12-04T15:51:01+00:00",
+      "puntaje": 12.06,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -39,35 +67,7 @@
       "fuente": "HSB Noticias",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVWtkYjBrQ2tuUzNLa3p3UkpGd1lQX21sSlJEQ0JsM0xWX2VlQS1NLXJBa3M4OW1vNkxHdUplNXkyY2FRTFBLSHpCUW1BaXRwb3VnQ1BTTWJXNFNJZ0M4dzQweGZ3Ti1sdkFsT0gtREhqajZkUnJ2eWQ5MG9JWmw5bWZNbzBDUzNvSTl2Tll3cFBMN1UtZXE5QnQ5TDJvMEE?oc=5",
       "fecha": "2026-12-04T12:03:58+00:00",
-      "puntaje": 11.65,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "“El Banco Agrario debe ser aliado de los caficultores, no una amenaza para su patrimonio\"",
-      "resumen": "“El Banco Agrario debe ser aliado de los caficultores, no una amenaza para su patrimonio\"",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "Agronegocios",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWm1YX2RISnhLVXltd0cwWjdUZi10eHpkRzhlM25GWDQ3TFByMWhtNFUyMUd4UVdWQnVheWtLaS1uUThyaDMtQXNEX3JwQnpSU2tXcm1VVW81Q3lPc3EzOEhLc3c1N0ZQOW1CejNpbUhDT3ZiNnNsMDdnbWtacHdjcU1NUElVSTRsMWxXRWx0eFJHM0pFbHpEUVlKRS1SZU9haDdDb2htOUJfQXQxeG9MenhkUWt1R01hU2JXZnh2MTJQYm50NW5pZ0Fuc3NCQ0VBX3IwV2ljemJmd9IB2gFBVV95cUxPN2VuZHpIOGZWM25QVERRQW5sbV9rOG0wSWxWTWozbnNXZUR2UG56cnl2NllnOHVIUEdsV1dmMFJFSDlwdXRaYVlxNDRnMl80UUQyZnhpNTkxMmUtVXA5SnFKdGx2M3J3S2g3Y3ozbWdteHQ4OFZqNXRvRnl1NGdjcHdEMWhoN0NPTHhPcmFSTXBOMXBjd2xiZHFJNmlyYmhFaWZMVVdWdHk0QjRsMmNRV1hRb0MwU3RvTHVkZ1dyc3BWOUF6MFdZTzRONlo3OW0yVmJRam5XSmludw?oc=5",
-      "fecha": "2026-12-04T14:58:22+00:00",
-      "puntaje": 11.46,
-      "herramienta": {
-        "texto": "Haz el diagnóstico gratuito de tu proyecto",
-        "url": "https://www.agrodasin.org.co/diagnostico/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "ICA lanza estrategia para prevenir el Fusarium R4T en el Magdalena",
-      "resumen": "ICA lanza estrategia para prevenir el Fusarium R4T en el Magdalena",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "hoy diario del magdalena",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTzlWZjdZR1BuUnlUVlJhdU12Rk1ISDJtdTZEaUFLcFlHVkVmQVRSUGdVd0l0bk9LQW9hWWpYQVp3NHpaWklwTm40U1hlX2M3U0pmZk1OVW9DYkZRZFRhZDdSbVBBS3dLdFN3MUc0SjQ5UDkzZFFYa3lPQXlIc2hReFRTM0I5RWthc2Y1REFTTFI2OVhNVFlxWThuTUlQOTNHSllvYjJrbmtmRHhkQlVuSHkyWDdPVzdWMFVITWN3?oc=5",
-      "fecha": "2026-12-03T19:19:00+00:00",
-      "puntaje": 10.0,
+      "puntaje": 11.01,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
