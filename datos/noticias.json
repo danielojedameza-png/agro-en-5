@@ -1,8 +1,50 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-05T18:49:09.587108+00:00",
+  "generado": "2026-12-05T23:13:13.510690+00:00",
   "edicion": "2026-12-05",
   "noticias": [
+    {
+      "categoria": "Agro general",
+      "titulo": "DANE informa que los precios al productor en Colombia disminuyeron durante noviembre",
+      "resumen": "DANE informa que los precios al productor en Colombia disminuyeron durante noviembre",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "Diario del Cauca",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOGN1Z083X0RjdVlOV1pOckNxRGczV0psVFRsZWRMMEJybHZEcWtSczdsVy1tenJUOFNpbHdFZWp1NlRRU25TV2QzdnlXYU5GcFlnelNiMzA4YV8yc1FvUW9HSzNHWkxPcVVTejdNWVZTVlhHUVlkS3F6ZUlNSkFZMndtSXZGSWRMNExSanNvY1ZyQUVyMVkxLVBvWlB3VGFvRWFQZjgyVnV4MkxZaXVIMzVTaHJwVlpudmIyVnI2b3E?oc=5",
+      "fecha": "2026-12-05T19:51:34+00:00",
+      "puntaje": 12.07,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Crédito y convocatorias",
+      "titulo": "Presidente De La Espriella ordena al Banco Agrario normalizar las deudas de los caficultores",
+      "resumen": "Presidente De La Espriella ordena al Banco Agrario normalizar las deudas de los caficultores",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "hoy diario del magdalena",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTGFoYzZ4R0E0M1RIdFNTQXJEeUxMcktOODByZW12cEp2b3R3M3EzLXAwMDgyN0NWM1pMRGJkTFpzNnBqN3lYa0VCVVBCUlU5Wk5vZVc3VmhIbEV2dWVqLU9uTDJTbWg2MDUwMjk0X3daTE0xZWJXdk5YUC1PU2tMTE9ocGlhMGh5N25RWHQtSEZPR29qX28xdVR0ZWVaX1Nydl9scm1fZV9VMWZYTHI4ZXl0em92YVdSTy0zSDFvMzQ1VGtCczBjU011cU5uM1NfNUVYLXZib1c2b0w5eGlNMw?oc=5",
+      "fecha": "2026-12-05T22:49:00+00:00",
+      "puntaje": 9.89,
+      "herramienta": {
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
+      }
+    },
+    {
+      "categoria": "Agro general",
+      "titulo": "Economía colombiana creció apenas 0,5 % en el tercer trimestre de 2026: crisis del agro amenaza el cierre del año",
+      "resumen": "Economía colombiana creció apenas 0,5 % en el tercer trimestre de 2026: crisis del agro amenaza el cierre del año",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "Diario La Libertad",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUUdHXzJrdTg5TTI0MWhqbEk3QzBJbktEeWZpYzN1X3I5ZW1DRFN3MExQaTZvWUw5djdVenBIZGFoWmh3ck43aWs0TlBBcm9XR3FGNTZLMVZqcUo1TUhGUDByN0xwbVBnam1xRWVTMExNNmFOSmRlZXYySjBhVE55c0l2MUpTWHZ3MTV3d2RpWndZa3Y1NlI1LXJjSzdma0hwS0cwbm5CcFBPLTl3eFk2RWVlTW41Vl9PdU5rV1IzTVlabldveDc5V0ZpcWtkSWY0cUVNNHBlQ3ZzdEVkbl8tLURTUXA?oc=5",
+      "fecha": "2026-12-05T19:59:27+00:00",
+      "puntaje": 9.1,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
     {
       "categoria": "Crédito y convocatorias",
       "titulo": "Gobierno ordena al Banco Agrario aliviar deudas de caficultores: cartera vencida supera los $149.000 millones",
@@ -11,38 +53,10 @@
       "fuente": "Vanguardia",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNSFV2Q1k4T2JyUGVKXzZKdl9uSzZnUzRnQ3JVM1l2eUx4YkdGVTdPaUQ1SXNCRll2ZFpGX0hHT09jS0piQUxDdzZPT3oycENFcDdBOHF4U05GeXRHOThuVlZiMk10Ykd6bGhtNFRBS1EybmtEZjl4N2hTRlY5ZVhpUG1tUTU4NXpSZ1hETTZEc0pvMVNEczh0U1IycEE4alZxWU9IVzhGY2RDR2pUbXpWV2lhRDlodTlVcHY3cUlmcGtDM1poaDBDSTcyNTlKd1FpT0hLLUVZXzFab0tnRWhXUnJrWEVTUVZwNklJcGZDSXM0enZBaWRuT2VkTTlGeGtJLXlsY2RkNA?oc=5",
       "fecha": "2026-12-05T18:36:00+00:00",
-      "puntaje": 9.94,
+      "puntaje": 8.72,
       "herramienta": {
         "texto": "Haz el diagnóstico gratuito de tu proyecto",
         "url": "https://www.agrodasin.org.co/diagnostico/"
-      }
-    },
-    {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "Abelardo de la Espriella le ordenó al Banco Agrario normalizar las deudas vencidas de caficultores: “Debe ser su aliado, no una amenaza”",
-      "resumen": "Abelardo de la Espriella le ordenó al Banco Agrario normalizar las deudas vencidas de caficultores: “Debe ser su aliado, no una amenaza”",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOVdIYmd0TFhkV29IcENSVUhsXzVwT0VOYlBTcUZwVUtwTDFkTGtWX3I4TEoyblpaSEtzRjZYTmFEVUVmN3hPYllza0QwbldWbkNqT1RCTHJ2QTFmT0xFWUVocVZJeWMtYXJVMzBpelE2bW1Wb2M2XzA5bDlLeXFFNFB3LXZEanRtZl94YmNkeVlqQk5RTi14Y210Y3BrZW9ZcDU3TC1SR2hOb2ZESzlLUkpOM3N4M2pOZXRfWkJaZWFuLUstZWt6T0NQS05Jd1Q0X3A3ZjVJcktCZktEQWQ5cTRIWXZCYUZXczlVcDVobmdXZXlaV0RwSDlSRXpiRE5BaW1ZN05iZ3LSAaMCQVVfeXFMT0wzQ19PYmhPWlBHRVdDdXRvQWQ1RWQyZ25aTE9qdDdPaF9kM2hLVzlQY0g5NEoteEhQanhTNmtYTlY2ajItVGp5VlQ4bVhUcEdneWlaVHE3UUZiREJSSXQ3Ny1VVDhyNXFwdlV1MW1SZlpIMmtJcnpLSW5CNzZ0VDZUMlRvYllBNUpUVEhRNWZvUmtUVnNOUzBMRjFNVmdkVmxSM2RFUVJuMWJLdnhndURrZTBfdWNOWFV1X3hIaERKZUl3UzAzZ3E4blAyXzVkc3Z5NjBYblJmT3FJRnVrMFhqOVB5YXg2X2tMbHhYMWlycHl2cnY2Nk1VcktDYU52eUkxQWJRM3FhU3hBTHZ2RUFPaWdBQzFZc2NxcGlCQlVSSWdZ?oc=5",
-      "fecha": "2026-12-05T16:57:00+00:00",
-      "puntaje": 9.48,
-      "herramienta": {
-        "texto": "Haz el diagnóstico gratuito de tu proyecto",
-        "url": "https://www.agrodasin.org.co/diagnostico/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "Conozca los Mercados Campesinos de Bogotá este 5 y 6 de diciembre",
-      "resumen": "Conozca los Mercados Campesinos de Bogotá este 5 y 6 de diciembre",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Kienyke",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUlVGNWNuM29kd1lGMm9SMjlPc25XU1h1VjIxb1BtMnRaTkFNNFF4aHJ3azdOYkFCN2pscGtFRlljY1F5SWhSc2VFWFZUazBPWUw4V0JkRHVzRjVvczhoa1FWN3hFX1hzWTBqc3ViblgxVzZsSDdxYzRwUk9IbkhNSm51N2lWS1lHUGIxRkNOc1U?oc=5",
-      "fecha": "2026-12-05T14:22:18+00:00",
-      "puntaje": 8.76,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
@@ -53,21 +67,7 @@
       "fuente": "La FM",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWZJM2pMbjNHWWdLTWtrdnRaeHRwb3lHeXRpTkN6T1hJa3lVUHdMTVhYTTFDNHZKc1c2N2ktMUNiVHJNYUdzWlB5N3VySl9LQWNwNV9nSzZ1UF9wOXZLYnNmSHBMbGNJV0VwcmNSQjRNamtzTjZBX2p0RXdJS19YN3pnRnNTaUJUMDZfN1lPa0k1Mlo2aEMyazFHRlg5TFlBY1pWS3BvV0dWbmZyZFNkSWVoV054b0k?oc=5",
       "fecha": "2026-12-05T13:54:31+00:00",
-      "puntaje": 8.64,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Mercados y precios",
-      "titulo": "Buencafé busca aterrizar en India, Australia y Brasil con café liofilizado colombiano",
-      "resumen": "Buencafé busca aterrizar en India, Australia y Brasil con café liofilizado colombiano",
-      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "Agronegocios",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOS00eFNtVFUxTkE0NnBUSmIwdjdXRlZaZ2NDRlJfdk9qWU1oV0EzOUs3NG9CVTFHLTViamFsUmM0VmxpSE94V2xwaERZTFBtRHl3VGJ4SWpDc0VnSWJ0ZTdWWURNcmdhLUxuS0RlUE94dVh3dWVFTlRyYkgxVks4Njlna2FieS1rcGVSRXNRTlJmUE1RUS1JWHVKUFBIU3N5VlpGTkEzX0p1T1ZZbjdtOXlwTVXSAbQBQVVfeXFMTzktNHhTbVRVMU5BNDZwVEpiMHY3V0ZWWmdjQ0ZSX3ZPallNaFdBMzlLNzRvQlUxRy01YmphbFJjNFZsaUhPeFdscGhEWUxQbUR5d1RieElqQ3NFZ0lidGU3VllETXJnYS1MbktEZVBPeHVYd3VlRU5UcmJIMVZLODY5Z2thYnkta3BlUkVzUU5SZlBNUVEtSVh1SlBQSFNzeVZaRk5BM19KdU9WWW43bTl5cE1V?oc=5",
-      "fecha": "2026-12-05T05:01:38+00:00",
-      "puntaje": 8.17,
+      "puntaje": 7.41,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
