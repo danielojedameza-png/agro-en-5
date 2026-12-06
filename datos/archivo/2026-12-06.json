@@ -1,8 +1,22 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-06T17:00:23.593448+00:00",
+  "generado": "2026-12-06T18:46:25.344136+00:00",
   "edicion": "2026-12-06",
   "noticias": [
+    {
+      "categoria": "Clima",
+      "titulo": "Ideam declara alerta roja por incendios forestales en ocho departamentos de Colombia: conozca los municipios en riesgo",
+      "resumen": "Ideam declara alerta roja por incendios forestales en ocho departamentos de Colombia: conozca los municipios en riesgo",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNR3BkQ2VvX3hPZ2NDTDZpZ3o2WGE0ODZURXlEV3pGd3hyN0JycC13Y1pKMFlLR1g5cFg5SGFELWVmM3hJWW9aTmpYenQtVmpQZTdBaUp0VzZMM19mTmUtNEpXbjVDRE5DUUtxU3Z5SktmNUhaTUttUUlQbFVlQ29CQzk5YUJ5d196aXFFVXZDYTR5Si16TnZLczl0LVI1VVA2bExncDlNcFZqaE9WTmljVHNXOWttLUppNjV0ZXlpNU9kZ093QnNhR3o1eXdUNkp2M3dsS2x6VEpZZVpTYzJocjljeUdJdHUzaVBqVG9zV0l3emdj0gGPAkFVX3lxTE85cHJBSFNLT2JPdnRKODFUbHNUSDhVTEtReXhoY0dQZWpjbElJNHNpekt0cV9xQkNhaWtJV05CZlpCYjhMQTQzYXdRS2JKRkdXeHVqeGh1dmZ1d1EzS1U5R1ZiMUVUWFRrWkdxeWxQekNqSEkzX1I3MVhqc3A0N1R5U0NGdkx4V3g5UlJlcXVBa0VuSHRRUWoyOGc4Y0hNVUptdHUzY1NCUW9sN21DMlc1Nmg5R25Xb2pQZzIxNGcwVTBpZTJTdmdya2tkRDRfNUFnSXhadWQyek9ocUFpc1I5bWlVRU5ObjFuaV9rSzg2ZkY2cURnNkJCVHdFVTB6S1pBYmlJaXZUVFVSa0NEVHc?oc=5",
+      "fecha": "2026-12-06T17:54:00+00:00",
+      "puntaje": 12.76,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
     {
       "categoria": "Clima",
       "titulo": "El Ideam mantiene alerta roja en ocho departamentos por alta amenaza de incendios forestal",
@@ -11,23 +25,9 @@
       "fuente": "Diario del Cauca",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT05DeURocnVDX0NhWEpqVFdYeGM5ODYxVGd5RjBaaDUxRFoyRFRvcXJXMzk5NnRCTGFfOGRXaXFQbVVkRi1aT3JreXJDSmJJM0lMUGl4ZmIxeE9HcWJ5dTNFOFpSaVdXcG9lQmZwREQyODJnVFlNM2w3YklCSnNpMi1kcXllQ0hBZkVBbnZLMmViODlSLXRBRlZ2bVVFZXZyZWpsQ2JjdDdpYlJwVWUtMG9IbktXNmZHWVRaUFh2SFNMYVhlWFlDbQ?oc=5",
       "fecha": "2026-12-06T16:20:52+00:00",
-      "puntaje": 12.82,
+      "puntaje": 12.33,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "Ideam advierte que noviembre cerró con muy pocas lluvias y anticipa un comienzo de 2027 crítico por El Niño: estas son las zonas afectadas",
-      "resumen": "Ideam advierte que noviembre cerró con muy pocas lluvias y anticipa un comienzo de 2027 crítico por El Niño: estas son las zonas afectadas",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "El Tiempo",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQYXdrWTdHUnNRMEZJSEZVQWM1dXFlVXM3V0ZoV0RkdlJScU8ta1E0VzdkMEtvdkxHS2JCVHd5ZGNITTRkR2NlY2xYM2RjUkxXUlA5RlNCN0ZwdkNyXzB2Yld6Q3RfcGYtb1JJcm50T3U1OE10MFRyYndpcnhrTlRPYmViNDlUbGZWeHBhWThXaUVDRmUtQmg0dE11aXFDX0NtbWNMOUNxR3hTYUhwbi00R3RBQUNUUVdJLXVMa0hsc1htQkRKT0dRckl5clFrZU9FeVh4UnliQW11N1N0MUNWdF83XzhmelYwLXZnYnJwbnFkNk0tajBuTF9mdmhSX2NpRG0tbk9LckVsVjJjMkMwUUFCOTVhQ2RNM0HSAZ8CQVVfeXFMUG9sWGFaQlB1UjFRTk5Xa0EyZlpDMmFBVVA5X0psR3pBX0wwQk9vT1RDdmNaTU5Vbmc2NE9LdmU1U3pNODdNdzJkMDBEemxqc1hMRk96bVhMQ0pwTzBjQmtCdlNGSURxYTJTR09BSk51Slo2VWE1NXdtdWlUNmtpRnkyLTVteVFyajdOQmpGb0lXWnBNV1FzNFI2VkliNmR6OUUxaWN6eVBlLURGNGNQSDdZSDg3bzlESlBzeTRjbFJ0WkFid1hlYmlnNDhhNldkWkZ4UEtZb2tqN3FOMTBraHg0UHptU3Q0dHlwc3Y2eWZmZHFQdFI0MFpJaU40bXZ6eVJrTllUZUgxSHRzaTdLZm9WTVduamNPV29YV2NWaUE?oc=5",
-      "fecha": "2026-12-06T05:01:00+00:00",
-      "puntaje": 12.67,
-      "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
@@ -39,7 +39,21 @@
       "fuente": "río noticias",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdmJPZjJkVzd1UDVTSFp5c1JyOXBOU2lFRmFDc2FIenR0NlAzYUZjUC1GcGZ0WFNVSXBHTTR0ZzJDQ2RyanFDSFdnX1ppcV8zMWNnQ21ab0RJMUNHcS1NR0UxLVp5SF9xMDQwTUFWWEx2UDk0d2xCRjZBWXczYktLLTdCM04ySGNNb2RzWnlNaHZwdkVpY2FYV0lhMHFBbGVKcmZwVmFSUG82RW0xQUJwaHBXUWVDeGZXM3pLOW14SDFDSFlGTlJsYXZiNm5QamlM0gHWAUFVX3lxTE14NnVoLTdLWDM3M0R3Q1pERDBkTi1lLV9lc3FqbldEcHNzSmJtbFNPNUMwZ3dTeElqWWlXSVFzNEl2dS11MDduM0dfUnJOVW1oNXhvUVY0eVJyNHZiSVZ2aHYyODk4dzVhd2dLbUM1MkVRWVpLbng5UEZIT05jWXFWN1JVZ0oyZGs0UkRvYVFSbEU0TURmZWN4Yl9UVjA3ZUpxa3BPb0VOQW1oMVNwTDBfZFJHNzRTNDNZV0QtbTRqbGJwa0l1ak1DeWJaV3paZDU4LUtYNkE?oc=5",
       "fecha": "2026-12-05T20:37:20+00:00",
-      "puntaje": 10.34,
+      "puntaje": 9.85,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Crédito y convocatorias",
+      "titulo": "Más arroz, leche y tierras: los acuerdos del Gobierno que moverán el campo colombiano en 2027",
+      "resumen": "Más arroz, leche y tierras: los acuerdos del Gobierno que moverán el campo colombiano en 2027",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "La FM",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUlpKMmI0ZzdIYW9rQ2FUc0hBSlhCaS1LdnlaWE8zSnVrSjZ1Qzd3cW1oS0VNa1lJNkVfUkJBUlpWbVhOMEl4UXkwazhXVnVIZ0xUS1NZSEVOeEFlWWR5R1FyajBrazBkQlU3dklfbkV3XzkyUWNGQ2F2ZmFuNThvcUtBVzBMdW9Tbml3QVhscWpNYzBLNzJ5SWt6RjhRY3FBQnp3bF9ZNUpCeEE3aWR6WDEtN2lxaU9mWnBPWGpmc1BVcl9CZHhCZDZVZmd1XzZzdHVYM9IB1AFBVV95cUxPSzdTT2hNdXZXM2xLajU1bGJXZW9rMTlmd090STJ5TGFwZ21WMGgzcEt4cFNLYU1TOXlRdlFpclFfck1TUUZHc0xFVWlpQ2FKNkN2cjZ1bHNIYVRNNjNQTkFobmpBUGgwY3JhOFExc0VabUVCNTBaZ0hsMEJvbm52RDFkbEk0WVFsNEFvaEtfSlFZSTloVllzTFVwUnpUa0hmck1HbE9iUnpNMktnR0VkNDlMRGVHQ3dlR3VpZHVyVm9jYnExcWpTbU5VeWRVMFpwNml3bw?oc=5",
+      "fecha": "2026-12-06T18:09:41+00:00",
+      "puntaje": 9.83,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -53,21 +67,7 @@
       "fuente": "ELHERALDO.CO",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPOXNOdjd2eVZ6aU1xby1aalZNdzRVc3YyWlFqbkZ1alFWc1BhRnJoOThieWpvRWRSb3BLX2dUdmhWc2FGcUlKVExfdENLQTR5OE42ZG5COUFpWl9JbnhNaDVTYVZHQTlDd09ITlQ5SFFMZFUyTEQxNXNEaG5ZeVhlcEV2emdQRzFnTWtTaW5WUnBnMWN1cnp6RDVMU29BSmR2N3ZaZktyd1NHbkJSLUgycmZVd2M4Zm91Tm1LYnhwaE1iX1JzNXZmU3kySUdhcm1YVTMwcUJPNXBBdTNuWUZ2bGd6cWRJTDRFY3FoMnNtMk5WWTA3SmE4RGpkSWI5dUhVV0NtcHJNSzZreWZ5dUZyMURnM2w?oc=5",
       "fecha": "2026-12-06T00:07:14+00:00",
-      "puntaje": 9.31,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "DANE informa que los precios al productor en Colombia disminuyeron durante noviembre",
-      "resumen": "DANE informa que los precios al productor en Colombia disminuyeron durante noviembre",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Diario del Cauca",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOGN1Z083X0RjdVlOV1pOckNxRGczV0psVFRsZWRMMEJybHZEcWtSczdsVy1tenJUOFNpbHdFZWp1NlRRU25TV2QzdnlXYU5GcFlnelNiMzA4YV8yc1FvUW9HSzNHWkxPcVVTejdNWVZTVlhHUVlkS3F6ZUlNSkFZMndtSXZGSWRMNExSanNvY1ZyQUVyMVkxLVBvWlB3VGFvRWFQZjgyVnV4MkxZaXVIMzVTaHJwVlpudmIyVnI2b3E?oc=5",
-      "fecha": "2026-12-05T19:51:34+00:00",
-      "puntaje": 7.13,
+      "puntaje": 8.82,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
