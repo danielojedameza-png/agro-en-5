@@ -1,8 +1,64 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-05T23:13:13.510690+00:00",
-  "edicion": "2026-12-05",
+  "generado": "2026-12-06T07:19:53.809302+00:00",
+  "edicion": "2026-12-06",
   "noticias": [
+    {
+      "categoria": "Clima",
+      "titulo": "Ideam advierte que noviembre cerró con muy pocas lluvias y anticipa un comienzo de 2027 crítico por El Niño: estas son las zonas afectadas",
+      "resumen": "Ideam advierte que noviembre cerró con muy pocas lluvias y anticipa un comienzo de 2027 crítico por El Niño: estas son las zonas afectadas",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "El Tiempo",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQYXdrWTdHUnNRMEZJSEZVQWM1dXFlVXM3V0ZoV0RkdlJScU8ta1E0VzdkMEtvdkxHS2JCVHd5ZGNITTRkR2NlY2xYM2RjUkxXUlA5RlNCN0ZwdkNyXzB2Yld6Q3RfcGYtb1JJcm50T3U1OE10MFRyYndpcnhrTlRPYmViNDlUbGZWeHBhWThXaUVDRmUtQmg0dE11aXFDX0NtbWNMOUNxR3hTYUhwbi00R3RBQUNUUVdJLXVMa0hsc1htQkRKT0dRckl5clFrZU9FeVh4UnliQW11N1N0MUNWdF83XzhmelYwLXZnYnJwbnFkNk0tajBuTF9mdmhSX2NpRG0tbk9LckVsVjJjMkMwUUFCOTVhQ2RNM0HSAZ8CQVVfeXFMUG9sWGFaQlB1UjFRTk5Xa0EyZlpDMmFBVVA5X0psR3pBX0wwQk9vT1RDdmNaTU5Vbmc2NE9LdmU1U3pNODdNdzJkMDBEemxqc1hMRk96bVhMQ0pwTzBjQmtCdlNGSURxYTJTR09BSk51Slo2VWE1NXdtdWlUNmtpRnkyLTVteVFyajdOQmpGb0lXWnBNV1FzNFI2VkliNmR6OUUxaWN6eVBlLURGNGNQSDdZSDg3bzlESlBzeTRjbFJ0WkFid1hlYmlnNDhhNldkWkZ4UEtZb2tqN3FOMTBraHg0UHptU3Q0dHlwc3Y2eWZmZHFQdFI0MFpJaU40bXZ6eVJrTllUZUgxSHRzaTdLZm9WTVduamNPV29YV2NWaUE?oc=5",
+      "fecha": "2026-12-06T05:01:00+00:00",
+      "puntaje": 15.36,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Pesca y acuicultura",
+      "titulo": "Liberan 306.000 peces en ciénagas del sur de Córdoba para recuperar la pesca y beneficiar a cientos de familias",
+      "resumen": "Liberan 306.000 peces en ciénagas del sur de Córdoba para recuperar la pesca y beneficiar a cientos de familias",
+      "por_que": "Afecta tu producción, tus vedas o tus ventas de pescado.",
+      "fuente": "río noticias",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdmJPZjJkVzd1UDVTSFp5c1JyOXBOU2lFRmFDc2FIenR0NlAzYUZjUC1GcGZ0WFNVSXBHTTR0ZzJDQ2RyanFDSFdnX1ppcV8zMWNnQ21ab0RJMUNHcS1NR0UxLVp5SF9xMDQwTUFWWEx2UDk0d2xCRjZBWXczYktLLTdCM04ySGNNb2RzWnlNaHZwdkVpY2FYV0lhMHFBbGVKcmZwVmFSUG82RW0xQUJwaHBXUWVDeGZXM3pLOW14SDFDSFlGTlJsYXZiNm5QamlM0gHWAUFVX3lxTE14NnVoLTdLWDM3M0R3Q1pERDBkTi1lLV9lc3FqbldEcHNzSmJtbFNPNUMwZ3dTeElqWWlXSVFzNEl2dS11MDduM0dfUnJOVW1oNXhvUVY0eVJyNHZiSVZ2aHYyODk4dzVhd2dLbUM1MkVRWVpLbng5UEZIT05jWXFWN1JVZ0oyZGs0UkRvYVFSbEU0TURmZWN4Yl9UVjA3ZUpxa3BPb0VOQW1oMVNwTDBfZFJHNzRTNDNZV0QtbTRqbGJwa0l1ak1DeWJaV3paZDU4LUtYNkE?oc=5",
+      "fecha": "2026-12-05T20:37:20+00:00",
+      "puntaje": 13.03,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Agro general",
+      "titulo": "La Patria Milagro le entregó a Sucre el primer tractor para apoyar a pequeños productores y reducir costos de producción",
+      "resumen": "La Patria Milagro le entregó a Sucre el primer tractor para apoyar a pequeños productores y reducir costos de producción",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "ELHERALDO.CO",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPOXNOdjd2eVZ6aU1xby1aalZNdzRVc3YyWlFqbkZ1alFWc1BhRnJoOThieWpvRWRSb3BLX2dUdmhWc2FGcUlKVExfdENLQTR5OE42ZG5COUFpWl9JbnhNaDVTYVZHQTlDd09ITlQ5SFFMZFUyTEQxNXNEaG5ZeVhlcEV2emdQRzFnTWtTaW5WUnBnMWN1cnp6RDVMU29BSmR2N3ZaZktyd1NHbkJSLUgycmZVd2M4Zm91Tm1LYnhwaE1iX1JzNXZmU3kySUdhcm1YVTMwcUJPNXBBdTNuWUZ2bGd6cWRJTDRFY3FoMnNtMk5WWTA3SmE4RGpkSWI5dUhVV0NtcHJNSzZreWZ5dUZyMURnM2w?oc=5",
+      "fecha": "2026-12-06T00:07:14+00:00",
+      "puntaje": 12.0,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "Ideam advierte sobre riesgo de incendios forestales en ocho departamentos: estas son las zonas bajo alerta roja",
+      "resumen": "Ideam advierte sobre riesgo de incendios forestales en ocho departamentos: estas son las zonas bajo alerta roja",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Revista Semana",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSVZ1cG1OM18tb2FrLU8wNWhRWTNnXy1fY0RGNjhYVG5rTGhWb0tTVkhWVmhReWZ3UlE1eU8tNFRIREtKZG56SmYwckNZb2J2SXIySkRqM3FRbzNtZTUtRFlXcUJST1EzMEhydW5jTFdDT3YxUUYyc0xoN0NkbnRzRXJSSkhzX1U0bG1nTl92WkMwYnFVbzdPekZ4RlpVa2doY0pmTTYxS3NQaEhpLW11Qm9MMDdMbWZKVzdVV0xILWdMMS10UEtyVnpxOFUyVFFNejFBUVZMNVhxTnJBQW5NdDdIRUh0NGR5RzBsZFJn?oc=5",
+      "fecha": "2026-12-06T02:07:25+00:00",
+      "puntaje": 11.55,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
     {
       "categoria": "Agro general",
       "titulo": "DANE informa que los precios al productor en Colombia disminuyeron durante noviembre",
@@ -11,63 +67,7 @@
       "fuente": "Diario del Cauca",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOGN1Z083X0RjdVlOV1pOckNxRGczV0psVFRsZWRMMEJybHZEcWtSczdsVy1tenJUOFNpbHdFZWp1NlRRU25TV2QzdnlXYU5GcFlnelNiMzA4YV8yc1FvUW9HSzNHWkxPcVVTejdNWVZTVlhHUVlkS3F6ZUlNSkFZMndtSXZGSWRMNExSanNvY1ZyQUVyMVkxLVBvWlB3VGFvRWFQZjgyVnV4MkxZaXVIMzVTaHJwVlpudmIyVnI2b3E?oc=5",
       "fecha": "2026-12-05T19:51:34+00:00",
-      "puntaje": 12.07,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "Presidente De La Espriella ordena al Banco Agrario normalizar las deudas de los caficultores",
-      "resumen": "Presidente De La Espriella ordena al Banco Agrario normalizar las deudas de los caficultores",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "hoy diario del magdalena",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTGFoYzZ4R0E0M1RIdFNTQXJEeUxMcktOODByZW12cEp2b3R3M3EzLXAwMDgyN0NWM1pMRGJkTFpzNnBqN3lYa0VCVVBCUlU5Wk5vZVc3VmhIbEV2dWVqLU9uTDJTbWg2MDUwMjk0X3daTE0xZWJXdk5YUC1PU2tMTE9ocGlhMGh5N25RWHQtSEZPR29qX28xdVR0ZWVaX1Nydl9scm1fZV9VMWZYTHI4ZXl0em92YVdSTy0zSDFvMzQ1VGtCczBjU011cU5uM1NfNUVYLXZib1c2b0w5eGlNMw?oc=5",
-      "fecha": "2026-12-05T22:49:00+00:00",
-      "puntaje": 9.89,
-      "herramienta": {
-        "texto": "Haz el diagnóstico gratuito de tu proyecto",
-        "url": "https://www.agrodasin.org.co/diagnostico/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "Economía colombiana creció apenas 0,5 % en el tercer trimestre de 2026: crisis del agro amenaza el cierre del año",
-      "resumen": "Economía colombiana creció apenas 0,5 % en el tercer trimestre de 2026: crisis del agro amenaza el cierre del año",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Diario La Libertad",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUUdHXzJrdTg5TTI0MWhqbEk3QzBJbktEeWZpYzN1X3I5ZW1DRFN3MExQaTZvWUw5djdVenBIZGFoWmh3ck43aWs0TlBBcm9XR3FGNTZLMVZqcUo1TUhGUDByN0xwbVBnam1xRWVTMExNNmFOSmRlZXYySjBhVE55c0l2MUpTWHZ3MTV3d2RpWndZa3Y1NlI1LXJjSzdma0hwS0cwbm5CcFBPLTl3eFk2RWVlTW41Vl9PdU5rV1IzTVlabldveDc5V0ZpcWtkSWY0cUVNNHBlQ3ZzdEVkbl8tLURTUXA?oc=5",
-      "fecha": "2026-12-05T19:59:27+00:00",
-      "puntaje": 9.1,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "Gobierno ordena al Banco Agrario aliviar deudas de caficultores: cartera vencida supera los $149.000 millones",
-      "resumen": "Gobierno ordena al Banco Agrario aliviar deudas de caficultores: cartera vencida supera los $149.000 millones",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "Vanguardia",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNSFV2Q1k4T2JyUGVKXzZKdl9uSzZnUzRnQ3JVM1l2eUx4YkdGVTdPaUQ1SXNCRll2ZFpGX0hHT09jS0piQUxDdzZPT3oycENFcDdBOHF4U05GeXRHOThuVlZiMk10Ykd6bGhtNFRBS1EybmtEZjl4N2hTRlY5ZVhpUG1tUTU4NXpSZ1hETTZEc0pvMVNEczh0U1IycEE4alZxWU9IVzhGY2RDR2pUbXpWV2lhRDlodTlVcHY3cUlmcGtDM1poaDBDSTcyNTlKd1FpT0hLLUVZXzFab0tnRWhXUnJrWEVTUVZwNklJcGZDSXM0enZBaWRuT2VkTTlGeGtJLXlsY2RkNA?oc=5",
-      "fecha": "2026-12-05T18:36:00+00:00",
-      "puntaje": 8.72,
-      "herramienta": {
-        "texto": "Haz el diagnóstico gratuito de tu proyecto",
-        "url": "https://www.agrodasin.org.co/diagnostico/"
-      }
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "¿En qué ciudades hará más calor este fin de semana? IDEAM revela el pronóstico del clima",
-      "resumen": "¿En qué ciudades hará más calor este fin de semana? IDEAM revela el pronóstico del clima",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "La FM",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWZJM2pMbjNHWWdLTWtrdnRaeHRwb3lHeXRpTkN6T1hJa3lVUHdMTVhYTTFDNHZKc1c2N2ktMUNiVHJNYUdzWlB5N3VySl9LQWNwNV9nSzZ1UF9wOXZLYnNmSHBMbGNJV0VwcmNSQjRNamtzTjZBX2p0RXdJS19YN3pnRnNTaUJUMDZfN1lPa0k1Mlo2aEMyazFHRlg5TFlBY1pWS3BvV0dWbmZyZFNkSWVoV054b0k?oc=5",
-      "fecha": "2026-12-05T13:54:31+00:00",
-      "puntaje": 7.41,
+      "puntaje": 9.81,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
