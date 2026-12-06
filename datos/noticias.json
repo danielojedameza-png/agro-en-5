@@ -1,8 +1,22 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-06T07:19:53.809302+00:00",
+  "generado": "2026-12-06T17:00:23.593448+00:00",
   "edicion": "2026-12-06",
   "noticias": [
+    {
+      "categoria": "Clima",
+      "titulo": "El Ideam mantiene alerta roja en ocho departamentos por alta amenaza de incendios forestal",
+      "resumen": "El Ideam mantiene alerta roja en ocho departamentos por alta amenaza de incendios forestal",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Diario del Cauca",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT05DeURocnVDX0NhWEpqVFdYeGM5ODYxVGd5RjBaaDUxRFoyRFRvcXJXMzk5NnRCTGFfOGRXaXFQbVVkRi1aT3JreXJDSmJJM0lMUGl4ZmIxeE9HcWJ5dTNFOFpSaVdXcG9lQmZwREQyODJnVFlNM2w3YklCSnNpMi1kcXllQ0hBZkVBbnZLMmViODlSLXRBRlZ2bVVFZXZyZWpsQ2JjdDdpYlJwVWUtMG9IbktXNmZHWVRaUFh2SFNMYVhlWFlDbQ?oc=5",
+      "fecha": "2026-12-06T16:20:52+00:00",
+      "puntaje": 12.82,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
     {
       "categoria": "Clima",
       "titulo": "Ideam advierte que noviembre cerró con muy pocas lluvias y anticipa un comienzo de 2027 crítico por El Niño: estas son las zonas afectadas",
@@ -11,7 +25,7 @@
       "fuente": "El Tiempo",
       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQYXdrWTdHUnNRMEZJSEZVQWM1dXFlVXM3V0ZoV0RkdlJScU8ta1E0VzdkMEtvdkxHS2JCVHd5ZGNITTRkR2NlY2xYM2RjUkxXUlA5RlNCN0ZwdkNyXzB2Yld6Q3RfcGYtb1JJcm50T3U1OE10MFRyYndpcnhrTlRPYmViNDlUbGZWeHBhWThXaUVDRmUtQmg0dE11aXFDX0NtbWNMOUNxR3hTYUhwbi00R3RBQUNUUVdJLXVMa0hsc1htQkRKT0dRckl5clFrZU9FeVh4UnliQW11N1N0MUNWdF83XzhmelYwLXZnYnJwbnFkNk0tajBuTF9mdmhSX2NpRG0tbk9LckVsVjJjMkMwUUFCOTVhQ2RNM0HSAZ8CQVVfeXFMUG9sWGFaQlB1UjFRTk5Xa0EyZlpDMmFBVVA5X0psR3pBX0wwQk9vT1RDdmNaTU5Vbmc2NE9LdmU1U3pNODdNdzJkMDBEemxqc1hMRk96bVhMQ0pwTzBjQmtCdlNGSURxYTJTR09BSk51Slo2VWE1NXdtdWlUNmtpRnkyLTVteVFyajdOQmpGb0lXWnBNV1FzNFI2VkliNmR6OUUxaWN6eVBlLURGNGNQSDdZSDg3bzlESlBzeTRjbFJ0WkFid1hlYmlnNDhhNldkWkZ4UEtZb2tqN3FOMTBraHg0UHptU3Q0dHlwc3Y2eWZmZHFQdFI0MFpJaU40bXZ6eVJrTllUZUgxSHRzaTdLZm9WTVduamNPV29YV2NWaUE?oc=5",
       "fecha": "2026-12-06T05:01:00+00:00",
-      "puntaje": 15.36,
+      "puntaje": 12.67,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,7 +39,7 @@
       "fuente": "río noticias",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdmJPZjJkVzd1UDVTSFp5c1JyOXBOU2lFRmFDc2FIenR0NlAzYUZjUC1GcGZ0WFNVSXBHTTR0ZzJDQ2RyanFDSFdnX1ppcV8zMWNnQ21ab0RJMUNHcS1NR0UxLVp5SF9xMDQwTUFWWEx2UDk0d2xCRjZBWXczYktLLTdCM04ySGNNb2RzWnlNaHZwdkVpY2FYV0lhMHFBbGVKcmZwVmFSUG82RW0xQUJwaHBXUWVDeGZXM3pLOW14SDFDSFlGTlJsYXZiNm5QamlM0gHWAUFVX3lxTE14NnVoLTdLWDM3M0R3Q1pERDBkTi1lLV9lc3FqbldEcHNzSmJtbFNPNUMwZ3dTeElqWWlXSVFzNEl2dS11MDduM0dfUnJOVW1oNXhvUVY0eVJyNHZiSVZ2aHYyODk4dzVhd2dLbUM1MkVRWVpLbng5UEZIT05jWXFWN1JVZ0oyZGs0UkRvYVFSbEU0TURmZWN4Yl9UVjA3ZUpxa3BPb0VOQW1oMVNwTDBfZFJHNzRTNDNZV0QtbTRqbGJwa0l1ak1DeWJaV3paZDU4LUtYNkE?oc=5",
       "fecha": "2026-12-05T20:37:20+00:00",
-      "puntaje": 13.03,
+      "puntaje": 10.34,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -39,21 +53,7 @@
       "fuente": "ELHERALDO.CO",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPOXNOdjd2eVZ6aU1xby1aalZNdzRVc3YyWlFqbkZ1alFWc1BhRnJoOThieWpvRWRSb3BLX2dUdmhWc2FGcUlKVExfdENLQTR5OE42ZG5COUFpWl9JbnhNaDVTYVZHQTlDd09ITlQ5SFFMZFUyTEQxNXNEaG5ZeVhlcEV2emdQRzFnTWtTaW5WUnBnMWN1cnp6RDVMU29BSmR2N3ZaZktyd1NHbkJSLUgycmZVd2M4Zm91Tm1LYnhwaE1iX1JzNXZmU3kySUdhcm1YVTMwcUJPNXBBdTNuWUZ2bGd6cWRJTDRFY3FoMnNtMk5WWTA3SmE4RGpkSWI5dUhVV0NtcHJNSzZreWZ5dUZyMURnM2w?oc=5",
       "fecha": "2026-12-06T00:07:14+00:00",
-      "puntaje": 12.0,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "Ideam advierte sobre riesgo de incendios forestales en ocho departamentos: estas son las zonas bajo alerta roja",
-      "resumen": "Ideam advierte sobre riesgo de incendios forestales en ocho departamentos: estas son las zonas bajo alerta roja",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "Revista Semana",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSVZ1cG1OM18tb2FrLU8wNWhRWTNnXy1fY0RGNjhYVG5rTGhWb0tTVkhWVmhReWZ3UlE1eU8tNFRIREtKZG56SmYwckNZb2J2SXIySkRqM3FRbzNtZTUtRFlXcUJST1EzMEhydW5jTFdDT3YxUUYyc0xoN0NkbnRzRXJSSkhzX1U0bG1nTl92WkMwYnFVbzdPekZ4RlpVa2doY0pmTTYxS3NQaEhpLW11Qm9MMDdMbWZKVzdVV0xILWdMMS10UEtyVnpxOFUyVFFNejFBUVZMNVhxTnJBQW5NdDdIRUh0NGR5RzBsZFJn?oc=5",
-      "fecha": "2026-12-06T02:07:25+00:00",
-      "puntaje": 11.55,
+      "puntaje": 9.31,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -67,7 +67,7 @@
       "fuente": "Diario del Cauca",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOGN1Z083X0RjdVlOV1pOckNxRGczV0psVFRsZWRMMEJybHZEcWtSczdsVy1tenJUOFNpbHdFZWp1NlRRU25TV2QzdnlXYU5GcFlnelNiMzA4YV8yc1FvUW9HSzNHWkxPcVVTejdNWVZTVlhHUVlkS3F6ZUlNSkFZMndtSXZGSWRMNExSanNvY1ZyQUVyMVkxLVBvWlB3VGFvRWFQZjgyVnV4MkxZaXVIMzVTaHJwVlpudmIyVnI2b3E?oc=5",
       "fecha": "2026-12-05T19:51:34+00:00",
-      "puntaje": 9.81,
+      "puntaje": 7.13,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
