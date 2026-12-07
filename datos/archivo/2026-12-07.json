@@ -1,17 +1,31 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-07T07:54:04.182099+00:00",
+  "generado": "2026-12-07T21:47:05.696141+00:00",
   "edicion": "2026-12-07",
   "noticias": [
     {
       "categoria": "Clima",
-      "titulo": "Ideam declara alerta roja por riesgo de incendios forestales en municipios de ocho departamentos",
-      "resumen": "Ideam declara alerta roja por riesgo de incendios forestales en municipios de ocho departamentos",
+      "titulo": "Ideam pronostica una semana de contrastes climáticos: lluvias en varias regiones del país y temperaturas de hasta 39 °C en el Caribe y la Orinoquía",
+      "resumen": "Ideam pronostica una semana de contrastes climáticos: lluvias en varias regiones del país y temperaturas de hasta 39 °C en el Caribe y la Orinoquía",
       "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "Agencia de Periodismo Investigativo",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTWlNYW9fdDJ6MkRDUlB6UG9oM3YxbTU5WVRLeHRVenFXZWpiR1dMY0hwY2NKb2g2RGY5M2dDRFNTWXRBS29lNGVmVTl4NHVCdEllaWdhcFIteUxHUHNCbHpFRlBZbHpvbkdQbjZzMG9vSXp4MkRDWVpBSF9MMVJhdElUNmxQTGNib0RTS3gxWlJ4SVM5c0I0T1RMb3ItY1RncWNtaFQwRU51Rnk1cm1ndndNWnpWWkFmNjNMTW1HZ09vbnRZUTZVMkJWYmZvWVExOGlnTVEwNGc0dw?oc=5",
-      "fecha": "2026-12-07T01:29:14+00:00",
-      "puntaje": 11.22,
+      "fuente": "El Tiempo",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOUDM3azJWMmw1SzBJbUUwTnVhdVRtcDFSanhuMjY1M2NjWGhHTUFDV3Iyb1lwVEQ0N3dLYlJmWFpDdVkyeEp3UnFNWExlREdVd3BaNWZJSGNiR3VfZGdfQ2RmNnFkS0dDMHZ6dWtEVjk5dTFSZERCWWU2cTVXMkxNWThxMmlCaWxzWUtuV3VoREVLeXgyUF9qQnBGazhlVVhzdlBjb05rdDVYRThzY2w2UnVvOFdVNzRiYS1tYXJRczg5WmJxRmRPVjVTQ0NhcjltQWVSaGRBTF85cTVyMjJlNy1TMzYyS1VqS0FGYUJqRjBEUDlPV3RaT0JrTkxocVRzOGVNNEFfaUlDZ3o4NXVPMlBudDBOODlwSlhpT1R1d0dWcl8z0gGqAkFVX3lxTE5xYVpVNlRINGhYYXAtZVJiaVNobkw2aTllRlNzcFd1NlJwdUtwMU5sQXM3Z0NUa245OG5zejZaXzRtQ2VMajNIdXgtTU9tcU9BWnRvNzFJN3NTODJ6MWpxZ2JCMm1uSFZtbFlNVk54MDlZUjdIVWh3VGtVbk1tS1N6R1lGQTRhcGFXMUlCTXFzUjBQaGNfTGlhdEVLbzJRWFBmcGlVVUVVVTdBRTBfZGVVX1ZEc2hfWlRLVHdJZjJ4M1BHOGtEUUU1WHVXcXdoaW1oQUFISGVRQTItbzlDVlR0SnoyVmtEUV82RW5BbmRLLVRuQjJwUGppYWptaHYtRVJHNHNCTnY0MlNJT3VMT3J2azV0d2JHMFp2ZGVOd1ZpcmVQdUp2NjhjOWc?oc=5",
+      "fecha": "2026-12-07T20:30:39+00:00",
+      "puntaje": 16.65,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Crédito y convocatorias",
+      "titulo": "Ministerio de Agricultura destina $6.000 millones para proyectos productivos en el Campo Milagro de Sucre",
+      "resumen": "Ministerio de Agricultura destina $6.000 millones para proyectos productivos en el Campo Milagro de Sucre",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "BusinessCol.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSXZoZnhOV3c0U1pGUjBsa0JWdEJrNllJc052U3Yza2RhSWpWTHdHQ0N4RFl5d1E2VVVPQnF2M3oxeFg1aGFrekR1bDZyeG8zN294cXUxd1lUX1lYVlU1SElvd3FkU3pGMWw4dU1TZTQ3LUZ1VDRqZW9EaE9tQjRqc29CUk5MckJBR29rSzVmcTVXaHZMT2hRR2VTRXRyYWQzU01jWTItRHIzZ0tmVGNWdl81VDVsQWpidGdnbWpzTHJ4dzlXQjRLODFNSWM2QQ?oc=5",
+      "fecha": "2026-12-07T17:33:44+00:00",
+      "puntaje": 12.83,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -19,55 +33,41 @@
     },
     {
       "categoria": "Crédito y convocatorias",
-      "titulo": "MinAgricultura pacta 20.000 hectáreas de arroz en La Mojana y una ruta para exportar leche a Venezuela, Centroamérica y Europa",
-      "resumen": "MinAgricultura pacta 20.000 hectáreas de arroz en La Mojana y una ruta para exportar leche a Venezuela, Centroamérica y Europa",
+      "titulo": "Más de 16 mil productores agropecuarios de Antioquia se han beneficiado con la Turbina de Crédito",
+      "resumen": "Más de 16 mil productores agropecuarios de Antioquia se han beneficiado con la Turbina de Crédito",
       "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "IFM Noticias",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXhZWi1HaWRCZ0h1eENnNTZVa19hLTFhV01RLVY4SFNyenV5RGREZzJSMHg3VHdrQ0JiSXRESEJyNmdBS0xQczB3LTJ5MUdacmROdGpHa2tJakM5ZU5QWV9EQTNQMkJCVjY1ai1teFpwUHRaUlhoUjhoNnMwaHJPcTRCcmxnWkoyeFNuMTZOM0hydVBxaW5WM01PLVlNX3FZOVlGdzM5N0ZGWjhMZmVrV0JjRmg?oc=5",
-      "fecha": "2026-12-06T21:50:00+00:00",
-      "puntaje": 11.2,
+      "fuente": "Caracol Radio",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMF92NVJraEgtWm1vVkgxdUtHRE8zbFlFWEFIdkJkX0VNbm1SN0FNS1o3ci1wemtUa1M1b3B3S2w0Tk1tTGN5TFA2MExRQURGd3hSUEZ0WklMMkZBV3NydVU2b1MteVJjTGE4eVJ0OUpxN0ZDaHpYUGM1akJpNHJ1SDRnU0J0UmNoUnZDYllWSlVpMlFmSEtFNDU4Z19kMFFjUTJzZkRtZlZYT3BvbkdXY1RrQmt4MlZtNWJ1QmZaOUZPRGRfSENlX1Z3R2PSAeABQVVfeXFMTllIQ2l0RUV0bFJPdjNCR1pUVEZiSHFaWThQNGs5SngxVVVmTi1kMm1MM3paMzVXMGtLY2dWVWNHZHNhRjFiZ2d6bW9iQ2hISm9zU1ZVRGxoT1lzd1hVNWE0OUs4WWFnTlBwbjg3cHJYSG1ZeU56RmJCckQ4Q2VYcVJJUWhieEJSSDAyYkI2LVpDRTNRSHRXNnprb2xZaE9FX3JmYjBUbEdVUXJDQ0p4ekhFcEh6XzQ3dG5sSk1WWHZIY2hCbTRDdUkyaUpKRnpUOXY0U3VxQl9CTGd2OWxkeFk?oc=5",
+      "fecha": "2026-12-07T20:09:11+00:00",
+      "puntaje": 12.55,
       "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
       }
     },
     {
-      "categoria": "Clima",
-      "titulo": "Ideam declara alerta roja por incendios forestales en ocho departamentos de Colombia: conozca los municipios en riesgo",
-      "resumen": "Ideam declara alerta roja por incendios forestales en ocho departamentos de Colombia: conozca los municipios en riesgo",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "Flipr.news",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOb0VnNG8xV2pwa0NINUkzeWZFa0FvZ1I3ZUNXR2ZzemN4RjRsRWYxcTRFSVdVWXpnZVhHanh3dDNzS2cwdG9JMk1Sbk9GbVhac0NOc2t5NnBXTndPRFFIaFFoc2NRTWdsbVRPUlZFdHpzUFM3TnAxRF9YQVN5ZDcybWVWLURKRlg5U2hjX1JHTVlLRlJwNzZ4MEphdE4wQmgzamkzWWVfUGJVRWRrTGNId0xsQTlMWjA5NGpGbkhpMk9fSk1aQjgwNXRVV1RoQ0FYbmp6SFdRN2tiWVo1dk12bjB4enM1MFByVTdDd1lJZXhKUGJ2ellIRGV0MHZZNWFOWl9R?oc=5",
-      "fecha": "2026-12-06T18:39:12+00:00",
-      "puntaje": 9.32,
+      "categoria": "Agro general",
+      "titulo": "El Niño 2026/27: el 66% de Colombia enfrenta un alto riesgo de sequía y preocupa al agroexportador",
+      "resumen": "El Niño 2026/27: el 66% de Colombia enfrenta un alto riesgo de sequía y preocupa al agroexportador",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFB0bkxJXzM3Nl9HbldlbnBxNEdXN1JEVk5wdVlmUVpEdHppXzBxWkVLSkUyTUo1cnlHbmhpdmRIS3BFbnJQZTNhYTF3RW5DVjhGb0NFUldxSVJPbWZ5eHR4bklMTUNIX3pCTEpNTXBSbWE3WVpNcy00QmRFbWRnY28yMzRzOW5RdE5jeE9rTmJ5UHlxZ3lWSTM0bGFIT3NTcEN3UDI2V2MwV2JGdEFIQTdDTTNQSmo2V0hkb21jNzluNDVkQXFTTTdCbkdKOXIwc2ptVFN3bXhqQy10ZExqTg?oc=5",
+      "fecha": "2026-12-07T11:33:16+00:00",
+      "puntaje": 12.16,
       "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Mercados y precios",
-      "titulo": "Colombia produjo menos café en noviembre de 2026 y enciende las alarmas en el sector: se anuncian movilizaciones en 2027 ante la crisis",
-      "resumen": "Colombia produjo menos café en noviembre de 2026 y enciende las alarmas en el sector: se anuncian movilizaciones en 2027 ante la crisis",
-      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPWEJuWTBQSzJiWXZzV2dlcTJQQ3BRMGF5RUphLTA4U3JqRXYyRm5YUW1OSXVZOWQ0ZWZybTJwOFNOa1BDemkxTmhtSnFvLVpfZ0szbTV2SW5ucm5feGNTb3ptcEJHRkNTVTd0TVdITUdPTmVDeENIVzd6VGNfeWJwMGxqZG1YNXlkekNQRFlEVG5rLVVaV2hCQnNzRWh0WUJFTnpScEJQWWpPZHdCY2xLOTZOUkRQaUtNZ1NXMEUtbXVyV19yOVNvenhheTNuelBLMDJXV3p1bXlDQk5wUG92MDBtZkd0d0V1alM1cnp0OUZjQ2RXX1FjNTZhZlp5ME9MSkN0NkRUN1NOQzjSAaYCQVVfeXFMTk5RR2Z0cDVkcTNSWWxkUGlHWUJ1NWxEMzZHSlRUQzBzZnVUc0ViRzNqc1ZwZFBmWjJnTmZ2Qjdndl9JcG5ER2xXc2tpYksyRnpEcF9iU29saXEyRGVuLWFrQ2N1WUd3bkZ6VTFIVVVrYlgxZE9GRlRHT0NUQ3FmWGNwVld6R1RnSURhcmRvZTZQbkFiOEd1clJ5X2MtbWZzMlRpdXBidm5lMFVmNVRkY3JBRVpCd1RZLUlyUElENTVvM1FiRUVDNXpFeUo1WGF3Vmo0WnNVamcyX3ZkVXQ2NW9QY1JsQXNoX3p5NHEySkdFcEFMS1B3MWhTQVB6MEoxd2FBUktQSDRXZ3BDcmdKR01mQUdWSXV3QkhyUnlQNjNxWHJZT1pn?oc=5",
-      "fecha": "2026-12-07T01:09:00+00:00",
-      "puntaje": 8.12,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
       "categoria": "Mercados y precios",
-      "titulo": "El café colombiano apunta a 1 de cada 10 tazas que se sirvan en el mundo: ¿puede lograrse?",
-      "resumen": "El café colombiano apunta a 1 de cada 10 tazas que se sirvan en el mundo: ¿puede lograrse?",
+      "titulo": "Tolima en alerta por la caída de la producción y consumo de arroz en el país",
+      "resumen": "Tolima en alerta por la caída de la producción y consumo de arroz en el país",
       "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "El Espectador",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWjdKeml0c3Z6QmliY3pmeFZmOXBoM1p0c3FpdUcxMXF5T0t3NXQ0VEJQdzR1WEV4Zl9ESEtGOWR4bFFnN2RRMWFZbTkzdVZsekZrc3EyYUlsWUlIdjUzeWtRcnd5LWlEU3JtdEZMQUFPSnR6UzlNUFlsREpWb0szRFp6UXMzZ2EzVE1Sc2pfZjNXMHBUWllYRnY4U3FnN09MdGpTWTZpbXNURGpYQVZKNk5MVWNqaUpjVi1FUHRwOXRKc0dUajE3Y2RRU0VhcFZJMllWVDBvN0xlcXlVZzA1dGZSWHpnSzRWWGZN0gHrAUFVX3lxTFBaN0p6aXRzdnpCaWJjemZ4VmY5cGgzWnRzcWl1RzExcXlPS3c1dDRUQlB3NHVYRXhmX0RIS0Y5ZHhsUWc3ZFExYVltOTN1Vmx6RmtzcTJhSWxZSUh2NTN5a1Fyd3ktaURTcm10RkxBQU9KdHpTOU1QWWxESlZvSzNEWnpRczNnYTNUTVJzal9mM1cwcFRaWVhGdjhTcWc3T0x0alNZNmltc1REalhBVko2TkxVY2ppSmNWLUVQdHA5dEpzR1RqMTdjZFFTRWFwVkkyWVZUMG83TGVxeVVnMDV0ZlJYemdLNFZYZk0?oc=5",
-      "fecha": "2026-12-07T01:00:00+00:00",
-      "puntaje": 8.08,
+      "fuente": "El Irreverente",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0FBRWo3RXdYTDdjR3BtcnB0Ykl2OFk0SnJCaEUwZEtfU3drVEo4ZzdiLXQyaUR2RERQS3BTd2xtUHctUTg4MDZuVTNCOFNHQ015QUFuMmZ4RnNsZEFvYmZjcVRPSjBEbTFSX2FRU3M0OW9oMUJ0eVdScnZXaUszX3hhSnlwbC1VeGh5TTBINWFkejhSQXdCVEZyajZrTDFvWVFPdHppQnRvOTBCU2c?oc=5",
+      "fecha": "2026-12-07T16:49:33+00:00",
+      "puntaje": 11.62,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
