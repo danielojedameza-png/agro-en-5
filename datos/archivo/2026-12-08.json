@@ -1,6 +1,6 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-08T07:37:44.883403+00:00",
+  "generado": "2026-12-08T20:18:49.998707+00:00",
   "edicion": "2026-12-08",
   "noticias": [
     {
@@ -11,10 +11,24 @@
       "fuente": "Mas Colombia",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYTlY2a0ppUV9BelJxUk1OSEVXSXlJQXZLOU13Y1hhSmJvdF8wZXdtYVhUX3dIUTBRNld4WWZwRllDQmthRGVaam5xM051QzhNWnh1Z21QeGZuNGhCdXlHOEhOQTN2MS1GcFhJeA?oc=5",
       "fecha": "2026-12-07T22:48:09+00:00",
-      "puntaje": 13.55,
+      "puntaje": 10.02,
       "herramienta": {
         "texto": "Haz el diagnóstico gratuito de tu proyecto",
         "url": "https://www.agrodasin.org.co/diagnostico/"
+      }
+    },
+    {
+      "categoria": "Crédito y convocatorias",
+      "titulo": "Cundinamarca: Empresa de Cundinamarca recibe reconocimiento por innovación avícola en el Foro Nacional del Agro",
+      "resumen": "Cundinamarca: Empresa de Cundinamarca recibe reconocimiento por innovación avícola en el Foro Nacional del Agro",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Noticias Día a Día",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfV1UzVDdYLTVlQjBIYm1JQjduMGFOUllUOTRTa2QyQWVxU3BXTEFTeGJ0UVFpZGRidlFjX21qS3YzZjZwZ0MyOVA4bk42cGlhX1JULTduTy0xdEl5dm53SWpSRGdaVklKY0lpc2s0bXFMUQ?oc=5",
+      "fecha": "2026-12-08T14:30:59+00:00",
+      "puntaje": 8.39,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
@@ -25,24 +39,10 @@
       "fuente": "LaRepublica.co",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbTV6UUh1RzdhR3d0Z3pfVUN1d0VzWjg1cTBXQlFOckRIZmN3SzZDejVsU09xQUNTNG5OUUhrZzlhNE5wZ3VCd3ozWFdMSU03X2RXbm43ams1ZUtKRW9WYmVnZXhweTRYajd5Y21kRkUxdkZBS1hfck1YWDBVSXBleEhtQ0xyMkFDa3dZaGQ4ZDdqSldvU0tzWVMtUEFWSGNqbVB4UE1zN2dFNmR5T1FxWWNlQzJtaFpqd1pBN0Y0X2E0SGlQMWk3X1lwSi3SAc4BQVVfeXFMTmh6MEwwNGFiOE8xbjhGVmNmM0JRUVNYUHFiNmtEd1M1aUtaSzJEMzMwYm9HU2oza1BwbDZWZDRIakY4TTFITkFLbWdfcTZHc3ZDSXNCNWxQTHJBNjh2RzViNS11ZGNZb0ZCbTM1UDhWdzIzdE1jVnFFd2FzNnFiRmVVaXo3NnpkMnlsb3RXYlhYY1AxMElJUEZqeHgzbzl0cHp6MlB3Y2czZkRIZFVkSl82U0laSG5obmU3UmN2em5rZXFSQWpDdmYxTGZIM1E?oc=5",
       "fecha": "2026-12-07T21:51:33+00:00",
-      "puntaje": 10.29,
+      "puntaje": 6.76,
       "herramienta": {
         "texto": "Haz el diagnóstico gratuito de tu proyecto",
         "url": "https://www.agrodasin.org.co/diagnostico/"
-      }
-    },
-    {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "Ministerio de Agricultura destina $6.000 millones para proyectos productivos en el Campo Milagro de Sucre",
-      "resumen": "Ministerio de Agricultura destina $6.000 millones para proyectos productivos en el Campo Milagro de Sucre",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "BusinessCol.com",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSXZoZnhOV3c0U1pGUjBsa0JWdEJrNllJc052U3Yza2RhSWpWTHdHQ0N4RFl5d1E2VVVPQnF2M3oxeFg1aGFrekR1bDZyeG8zN294cXUxd1lUX1lYVlU1SElvd3FkU3pGMWw4dU1TZTQ3LUZ1VDRqZW9EaE9tQjRqc29CUk5MckJBR29rSzVmcTVXaHZMT2hRR2VTRXRyYWQzU01jWTItRHIzZ0tmVGNWdl81VDVsQWpidGdnbWpzTHJ4dzlXQjRLODFNSWM2QQ?oc=5",
-      "fecha": "2026-12-07T17:33:44+00:00",
-      "puntaje": 10.09,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
@@ -53,7 +53,7 @@
       "fuente": "AgroLatam",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFB0bkxJXzM3Nl9HbldlbnBxNEdXN1JEVk5wdVlmUVpEdHppXzBxWkVLSkUyTUo1cnlHbmhpdmRIS3BFbnJQZTNhYTF3RW5DVjhGb0NFUldxSVJPbWZ5eHR4bklMTUNIX3pCTEpNTXBSbWE3WVpNcy00QmRFbWRnY28yMzRzOW5RdE5jeE9rTmJ5UHlxZ3lWSTM0bGFIT3NTcEN3UDI2V2MwV2JGdEFIQTdDTTNQSmo2V0hkb21jNzluNDVkQXFTTTdCbkdKOXIwc2ptVFN3bXhqQy10ZExqTg?oc=5",
       "fecha": "2026-12-07T11:33:16+00:00",
-      "puntaje": 9.42,
+      "puntaje": 5.9,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -67,7 +67,7 @@
       "fuente": "El Irreverente",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0FBRWo3RXdYTDdjR3BtcnB0Ykl2OFk0SnJCaEUwZEtfU3drVEo4ZzdiLXQyaUR2RERQS3BTd2xtUHctUTg4MDZuVTNCOFNHQ015QUFuMmZ4RnNsZEFvYmZjcVRPSjBEbTFSX2FRU3M0OW9oMUJ0eVdScnZXaUszX3hhSnlwbC1VeGh5TTBINWFkejhSQXdCVEZyajZrTDFvWVFPdHppQnRvOTBCU2c?oc=5",
       "fecha": "2026-12-07T16:49:33+00:00",
-      "puntaje": 8.89,
+      "puntaje": 5.36,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
