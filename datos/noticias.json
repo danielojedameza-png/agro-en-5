@@ -1,20 +1,34 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-07T21:47:05.696141+00:00",
-  "edicion": "2026-12-07",
+  "generado": "2026-12-08T07:37:44.883403+00:00",
+  "edicion": "2026-12-08",
   "noticias": [
     {
-      "categoria": "Clima",
-      "titulo": "Ideam pronostica una semana de contrastes climáticos: lluvias en varias regiones del país y temperaturas de hasta 39 °C en el Caribe y la Orinoquía",
-      "resumen": "Ideam pronostica una semana de contrastes climáticos: lluvias en varias regiones del país y temperaturas de hasta 39 °C en el Caribe y la Orinoquía",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "El Tiempo",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOUDM3azJWMmw1SzBJbUUwTnVhdVRtcDFSanhuMjY1M2NjWGhHTUFDV3Iyb1lwVEQ0N3dLYlJmWFpDdVkyeEp3UnFNWExlREdVd3BaNWZJSGNiR3VfZGdfQ2RmNnFkS0dDMHZ6dWtEVjk5dTFSZERCWWU2cTVXMkxNWThxMmlCaWxzWUtuV3VoREVLeXgyUF9qQnBGazhlVVhzdlBjb05rdDVYRThzY2w2UnVvOFdVNzRiYS1tYXJRczg5WmJxRmRPVjVTQ0NhcjltQWVSaGRBTF85cTVyMjJlNy1TMzYyS1VqS0FGYUJqRjBEUDlPV3RaT0JrTkxocVRzOGVNNEFfaUlDZ3o4NXVPMlBudDBOODlwSlhpT1R1d0dWcl8z0gGqAkFVX3lxTE5xYVpVNlRINGhYYXAtZVJiaVNobkw2aTllRlNzcFd1NlJwdUtwMU5sQXM3Z0NUa245OG5zejZaXzRtQ2VMajNIdXgtTU9tcU9BWnRvNzFJN3NTODJ6MWpxZ2JCMm1uSFZtbFlNVk54MDlZUjdIVWh3VGtVbk1tS1N6R1lGQTRhcGFXMUlCTXFzUjBQaGNfTGlhdEVLbzJRWFBmcGlVVUVVVTdBRTBfZGVVX1ZEc2hfWlRLVHdJZjJ4M1BHOGtEUUU1WHVXcXdoaW1oQUFISGVRQTItbzlDVlR0SnoyVmtEUV82RW5BbmRLLVRuQjJwUGppYWptaHYtRVJHNHNCTnY0MlNJT3VMT3J2azV0d2JHMFp2ZGVOd1ZpcmVQdUp2NjhjOWc?oc=5",
-      "fecha": "2026-12-07T20:30:39+00:00",
-      "puntaje": 16.65,
+      "categoria": "Crédito y convocatorias",
+      "titulo": "Finagro abre a productores el incentivo para tractores y bodegas: el registro va hasta el 30 de diciembre o hasta agotar recursos",
+      "resumen": "Finagro abre a productores el incentivo para tractores y bodegas: el registro va hasta el 30 de diciembre o hasta agotar recursos",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Mas Colombia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYTlY2a0ppUV9BelJxUk1OSEVXSXlJQXZLOU13Y1hhSmJvdF8wZXdtYVhUX3dIUTBRNld4WWZwRllDQmthRGVaam5xM051QzhNWnh1Z21QeGZuNGhCdXlHOEhOQTN2MS1GcFhJeA?oc=5",
+      "fecha": "2026-12-07T22:48:09+00:00",
+      "puntaje": 13.55,
       "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
+      }
+    },
+    {
+      "categoria": "Agro general",
+      "titulo": "ADR concretó 24 preacuerdos comerciales por más de $10.625 millones en Conecta Milagro",
+      "resumen": "ADR concretó 24 preacuerdos comerciales por más de $10.625 millones en Conecta Milagro",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "LaRepublica.co",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbTV6UUh1RzdhR3d0Z3pfVUN1d0VzWjg1cTBXQlFOckRIZmN3SzZDejVsU09xQUNTNG5OUUhrZzlhNE5wZ3VCd3ozWFdMSU03X2RXbm43ams1ZUtKRW9WYmVnZXhweTRYajd5Y21kRkUxdkZBS1hfck1YWDBVSXBleEhtQ0xyMkFDa3dZaGQ4ZDdqSldvU0tzWVMtUEFWSGNqbVB4UE1zN2dFNmR5T1FxWWNlQzJtaFpqd1pBN0Y0X2E0SGlQMWk3X1lwSi3SAc4BQVVfeXFMTmh6MEwwNGFiOE8xbjhGVmNmM0JRUVNYUHFiNmtEd1M1aUtaSzJEMzMwYm9HU2oza1BwbDZWZDRIakY4TTFITkFLbWdfcTZHc3ZDSXNCNWxQTHJBNjh2RzViNS11ZGNZb0ZCbTM1UDhWdzIzdE1jVnFFd2FzNnFiRmVVaXo3NnpkMnlsb3RXYlhYY1AxMElJUEZqeHgzbzl0cHp6MlB3Y2czZkRIZFVkSl82U0laSG5obmU3UmN2em5rZXFSQWpDdmYxTGZIM1E?oc=5",
+      "fecha": "2026-12-07T21:51:33+00:00",
+      "puntaje": 10.29,
+      "herramienta": {
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
       }
     },
     {
@@ -25,24 +39,10 @@
       "fuente": "BusinessCol.com",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSXZoZnhOV3c0U1pGUjBsa0JWdEJrNllJc052U3Yza2RhSWpWTHdHQ0N4RFl5d1E2VVVPQnF2M3oxeFg1aGFrekR1bDZyeG8zN294cXUxd1lUX1lYVlU1SElvd3FkU3pGMWw4dU1TZTQ3LUZ1VDRqZW9EaE9tQjRqc29CUk5MckJBR29rSzVmcTVXaHZMT2hRR2VTRXRyYWQzU01jWTItRHIzZ0tmVGNWdl81VDVsQWpidGdnbWpzTHJ4dzlXQjRLODFNSWM2QQ?oc=5",
       "fecha": "2026-12-07T17:33:44+00:00",
-      "puntaje": 12.83,
+      "puntaje": 10.09,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "Más de 16 mil productores agropecuarios de Antioquia se han beneficiado con la Turbina de Crédito",
-      "resumen": "Más de 16 mil productores agropecuarios de Antioquia se han beneficiado con la Turbina de Crédito",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "Caracol Radio",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMF92NVJraEgtWm1vVkgxdUtHRE8zbFlFWEFIdkJkX0VNbm1SN0FNS1o3ci1wemtUa1M1b3B3S2w0Tk1tTGN5TFA2MExRQURGd3hSUEZ0WklMMkZBV3NydVU2b1MteVJjTGE4eVJ0OUpxN0ZDaHpYUGM1akJpNHJ1SDRnU0J0UmNoUnZDYllWSlVpMlFmSEtFNDU4Z19kMFFjUTJzZkRtZlZYT3BvbkdXY1RrQmt4MlZtNWJ1QmZaOUZPRGRfSENlX1Z3R2PSAeABQVVfeXFMTllIQ2l0RUV0bFJPdjNCR1pUVEZiSHFaWThQNGs5SngxVVVmTi1kMm1MM3paMzVXMGtLY2dWVWNHZHNhRjFiZ2d6bW9iQ2hISm9zU1ZVRGxoT1lzd1hVNWE0OUs4WWFnTlBwbjg3cHJYSG1ZeU56RmJCckQ4Q2VYcVJJUWhieEJSSDAyYkI2LVpDRTNRSHRXNnprb2xZaE9FX3JmYjBUbEdVUXJDQ0p4ekhFcEh6XzQ3dG5sSk1WWHZIY2hCbTRDdUkyaUpKRnpUOXY0U3VxQl9CTGd2OWxkeFk?oc=5",
-      "fecha": "2026-12-07T20:09:11+00:00",
-      "puntaje": 12.55,
-      "herramienta": {
-        "texto": "Haz el diagnóstico gratuito de tu proyecto",
-        "url": "https://www.agrodasin.org.co/diagnostico/"
       }
     },
     {
@@ -53,7 +53,7 @@
       "fuente": "AgroLatam",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFB0bkxJXzM3Nl9HbldlbnBxNEdXN1JEVk5wdVlmUVpEdHppXzBxWkVLSkUyTUo1cnlHbmhpdmRIS3BFbnJQZTNhYTF3RW5DVjhGb0NFUldxSVJPbWZ5eHR4bklMTUNIX3pCTEpNTXBSbWE3WVpNcy00QmRFbWRnY28yMzRzOW5RdE5jeE9rTmJ5UHlxZ3lWSTM0bGFIT3NTcEN3UDI2V2MwV2JGdEFIQTdDTTNQSmo2V0hkb21jNzluNDVkQXFTTTdCbkdKOXIwc2ptVFN3bXhqQy10ZExqTg?oc=5",
       "fecha": "2026-12-07T11:33:16+00:00",
-      "puntaje": 12.16,
+      "puntaje": 9.42,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -67,7 +67,7 @@
       "fuente": "El Irreverente",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0FBRWo3RXdYTDdjR3BtcnB0Ykl2OFk0SnJCaEUwZEtfU3drVEo4ZzdiLXQyaUR2RERQS3BTd2xtUHctUTg4MDZuVTNCOFNHQ015QUFuMmZ4RnNsZEFvYmZjcVRPSjBEbTFSX2FRU3M0OW9oMUJ0eVdScnZXaUszX3hhSnlwbC1VeGh5TTBINWFkejhSQXdCVEZyajZrTDFvWVFPdHppQnRvOTBCU2c?oc=5",
       "fecha": "2026-12-07T16:49:33+00:00",
-      "puntaje": 11.62,
+      "puntaje": 8.89,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
