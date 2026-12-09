@@ -1,8 +1,22 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-08T21:58:14.236232+00:00",
-  "edicion": "2026-12-08",
+  "generado": "2026-12-09T05:37:37.474701+00:00",
+  "edicion": "2026-12-09",
   "noticias": [
+    {
+      "categoria": "Crédito y convocatorias",
+      "titulo": "Abren convocatoria de hasta $750 millones para campesinos de Sucre afectados por el verano",
+      "resumen": "Abren convocatoria de hasta $750 millones para campesinos de Sucre afectados por el verano",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Caracol Radio",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR0xpLWo0UFI5ZlpYcjFzWWxMMTU2TmZQRDdMNHBMbU5pR1kxVTZPcmpWLVpDV19MLUNLUzNOeDZOcTUxWFdxMDRqTTJSZjJOQWlaOGd0LUJTQU92MldxdzlxR1dkbEpFOENTckl4YzZhODRhdURjNmd1ZXZuel9nNFBRdm5VN0JFSC1DSlU5aV9UZVZMXy1UT2hyWlZiUHdfZ1dpTzZOR2xmd205VnJqS3AxRDRnSllkdDREbmNLY9IB0wFBVV95cUxNTjRmYktsaHlYd2ZMVjNhOFlobWpUc29XaWk5M2JHVGxHM1BKMG5IMHRzdFBVYnF6Y01lODFjcnAzVHl2aGtiX3MxTm5ZbTg2SG5wU3Rpa3ZnQTFYUDZuR3Z2NGRubXZCZmR3ekktMTAteXdLTm1HcGRMb1NhXzdrSXVnekNRbEdsRk9zYmtOZWwtbk5YNVd5cURGOFRvRndfUXlrUmhYU3RMUnZLR240YkpnTUhsZG5GWUdFVzNidHhEbWJmSW9ubXBaTXBLWVl4YkhF?oc=5",
+      "fecha": "2026-12-08T21:09:18+00:00",
+      "puntaje": 15.65,
+      "herramienta": {
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
+      }
+    },
     {
       "categoria": "Crédito y convocatorias",
       "titulo": "Finagro abre a productores el incentivo para tractores y bodegas: el registro va hasta el 30 de diciembre o hasta agotar recursos",
@@ -11,24 +25,10 @@
       "fuente": "Mas Colombia",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYTlY2a0ppUV9BelJxUk1OSEVXSXlJQXZLOU13Y1hhSmJvdF8wZXdtYVhUX3dIUTBRNld4WWZwRllDQmthRGVaam5xM051QzhNWnh1Z21QeGZuNGhCdXlHOEhOQTN2MS1GcFhJeA?oc=5",
       "fecha": "2026-12-07T22:48:09+00:00",
-      "puntaje": 9.56,
+      "puntaje": 7.44,
       "herramienta": {
         "texto": "Haz el diagnóstico gratuito de tu proyecto",
         "url": "https://www.agrodasin.org.co/diagnostico/"
-      }
-    },
-    {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "Cundinamarca: Empresa de Cundinamarca recibe reconocimiento por innovación avícola en el Foro Nacional del Agro",
-      "resumen": "Cundinamarca: Empresa de Cundinamarca recibe reconocimiento por innovación avícola en el Foro Nacional del Agro",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "Noticias Día a Día",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfV1UzVDdYLTVlQjBIYm1JQjduMGFOUllUOTRTa2QyQWVxU3BXTEFTeGJ0UVFpZGRidlFjX21qS3YzZjZwZ0MyOVA4bk42cGlhX1JULTduTy0xdEl5dm53SWpSRGdaVklKY0lpc2s0bXFMUQ?oc=5",
-      "fecha": "2026-12-08T14:30:59+00:00",
-      "puntaje": 7.93,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
@@ -39,35 +39,35 @@
       "fuente": "LaRepublica.co",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbTV6UUh1RzdhR3d0Z3pfVUN1d0VzWjg1cTBXQlFOckRIZmN3SzZDejVsU09xQUNTNG5OUUhrZzlhNE5wZ3VCd3ozWFdMSU03X2RXbm43ams1ZUtKRW9WYmVnZXhweTRYajd5Y21kRkUxdkZBS1hfck1YWDBVSXBleEhtQ0xyMkFDa3dZaGQ4ZDdqSldvU0tzWVMtUEFWSGNqbVB4UE1zN2dFNmR5T1FxWWNlQzJtaFpqd1pBN0Y0X2E0SGlQMWk3X1lwSi3SAc4BQVVfeXFMTmh6MEwwNGFiOE8xbjhGVmNmM0JRUVNYUHFiNmtEd1M1aUtaSzJEMzMwYm9HU2oza1BwbDZWZDRIakY4TTFITkFLbWdfcTZHc3ZDSXNCNWxQTHJBNjh2RzViNS11ZGNZb0ZCbTM1UDhWdzIzdE1jVnFFd2FzNnFiRmVVaXo3NnpkMnlsb3RXYlhYY1AxMElJUEZqeHgzbzl0cHp6MlB3Y2czZkRIZFVkSl82U0laSG5obmU3UmN2em5rZXFSQWpDdmYxTGZIM1E?oc=5",
       "fecha": "2026-12-07T21:51:33+00:00",
-      "puntaje": 6.3,
+      "puntaje": 4.18,
       "herramienta": {
         "texto": "Haz el diagnóstico gratuito de tu proyecto",
         "url": "https://www.agrodasin.org.co/diagnostico/"
       }
     },
     {
-      "categoria": "Agro general",
-      "titulo": "El Niño 2026/27: el 66% de Colombia enfrenta un alto riesgo de sequía y preocupa al agroexportador",
-      "resumen": "El Niño 2026/27: el 66% de Colombia enfrenta un alto riesgo de sequía y preocupa al agroexportador",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFB0bkxJXzM3Nl9HbldlbnBxNEdXN1JEVk5wdVlmUVpEdHppXzBxWkVLSkUyTUo1cnlHbmhpdmRIS3BFbnJQZTNhYTF3RW5DVjhGb0NFUldxSVJPbWZ5eHR4bklMTUNIX3pCTEpNTXBSbWE3WVpNcy00QmRFbWRnY28yMzRzOW5RdE5jeE9rTmJ5UHlxZ3lWSTM0bGFIT3NTcEN3UDI2V2MwV2JGdEFIQTdDTTNQSmo2V0hkb21jNzluNDVkQXFTTTdCbkdKOXIwc2ptVFN3bXhqQy10ZExqTg?oc=5",
-      "fecha": "2026-12-07T11:33:16+00:00",
-      "puntaje": 5.44,
+      "categoria": "Mercados y precios",
+      "titulo": "Congreso debate crisis energética, gestión de Ecopetrol y retos para el sector lácteo y pensión campesina en Colombia",
+      "resumen": "Congreso debate crisis energética, gestión de Ecopetrol y retos para el sector lácteo y pensión campesina en Colombia",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "Pulzo",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc1RXM3VLM2xXWVZTb0p3ODB2Y09OMG5iVkFUTEROMjh3V0tKaHFfZ3hJb240TG1Ia0VhbTFiZ0Zhdm5mZGtWbVkwdG5rY1NoNHUzWG5ncTBENDl0QXYxbjRsTThEalhTTGFTeDE1cEFONV8yaVZqbWlpLURFclVfOFdObWNKejBlbVJJdTRCX3ZXMjhQY2EzQ1FoV1NBNFE0V05yaXpwQXhnNU5kWFdKTk5rdlREUkVzX1pDSTBRLXRjai1SakdjQVRiQXRxeFdwYUtjWmRYV08zd9IB3wFBVV95cUxNQmM3d0E4WkQydmhXUEVZNF9Fal9jQ3NHZlhoc1hYRTh0Z1VvRVlmY3dPdFFSclY4VXFWR1FaR1owaTcwQVpiVjlkYzhVSEQ5RURDcTZfRGl6ckwyYUVsQktYX2MtcVN2a1FUcUVCekNIeEl6Q3RWelVHSnZmWDVDMzIxOTJBc01lLWdlM0VqV3gzd2Q2UEtPQmd0NVg5dlcySmNLWVlJYV9RVzQwOTVtYi04eU5GOUxfb3RNcUV3WmtkZVFGSTAzc3hxeDg0RWJXN0NoeVVaM0hRRXU4ZDlv?oc=5",
+      "fecha": "2026-12-08T02:15:47+00:00",
+      "puntaje": 2.4,
       "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
       "categoria": "Mercados y precios",
-      "titulo": "Tolima en alerta por la caída de la producción y consumo de arroz en el país",
-      "resumen": "Tolima en alerta por la caída de la producción y consumo de arroz en el país",
+      "titulo": "Café Oma tiene nuevos dueños en Colombia: la marca inicia una nueva etapa tras más de 50 años",
+      "resumen": "Café Oma tiene nuevos dueños en Colombia: la marca inicia una nueva etapa tras más de 50 años",
       "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "El Irreverente",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0FBRWo3RXdYTDdjR3BtcnB0Ykl2OFk0SnJCaEUwZEtfU3drVEo4ZzdiLXQyaUR2RERQS3BTd2xtUHctUTg4MDZuVTNCOFNHQ015QUFuMmZ4RnNsZEFvYmZjcVRPSjBEbTFSX2FRU3M0OW9oMUJ0eVdScnZXaUszX3hhSnlwbC1VeGh5TTBINWFkejhSQXdCVEZyajZrTDFvWVFPdHppQnRvOTBCU2c?oc=5",
-      "fecha": "2026-12-07T16:49:33+00:00",
-      "puntaje": 4.9,
+      "fuente": "Portafolio.co",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZXJLRVJOZUxCaFhqM014Z0VTclhDV0ozS20wOW1rS3VtMld4TjJDSkRFUVJtOUZKX0VfZGF0QjhOWk1UTFEzaVVGMExvdU5NR1VGUDU2ZTNoVHpka1FNaVFYVmgyQ1ZYOFB2NUZCVVdqYU9iTGhnVlpldmp1YkNkbmlkdDRWMEFZUkRpaVVVQzRWYWplVkktVFBaZmdBaGhydUVfOHJNTXF4WHgxMFdUMmJPbXltZmVmUmdRZHV6Ym9scTlHdFl3RDJucjNoM3pxaXVBRHJ3cURJZXPSAeABQVVfeXFMT1VJNHZtM0cwSXluVnQ5dy1LNEZwdG9wNVdtU09DS2cwOENiMkI3MHFPWGU1allLVkJHeVdKal9jUjVGcDNhVjBEd0xFWUdYMzR6ajlvWnVsOXdfNTdQeUFTZFlCQ1BSQjJiMTBPdnRqUm1oZW03VWdKYzZkamVfb3NYMkRYZ3RlMlpMV0JSWml3SEVfUW8xSExOb3FVQUhsclZKaUpySldiNGx1WVUzUFE1enctZEpqSW10dEtoRS1OYUU1bFVwU0hzdGNEVms0YjVpV2NuWVR2WTNORnMyaUk?oc=5",
+      "fecha": "2026-12-07T18:46:25+00:00",
+      "puntaje": 2.32,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
