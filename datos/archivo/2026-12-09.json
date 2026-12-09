@@ -1,75 +1,75 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-09T05:37:37.474701+00:00",
+  "generado": "2026-12-09T20:41:21.975212+00:00",
   "edicion": "2026-12-09",
   "noticias": [
     {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "Abren convocatoria de hasta $750 millones para campesinos de Sucre afectados por el verano",
-      "resumen": "Abren convocatoria de hasta $750 millones para campesinos de Sucre afectados por el verano",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "Caracol Radio",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR0xpLWo0UFI5ZlpYcjFzWWxMMTU2TmZQRDdMNHBMbU5pR1kxVTZPcmpWLVpDV19MLUNLUzNOeDZOcTUxWFdxMDRqTTJSZjJOQWlaOGd0LUJTQU92MldxdzlxR1dkbEpFOENTckl4YzZhODRhdURjNmd1ZXZuel9nNFBRdm5VN0JFSC1DSlU5aV9UZVZMXy1UT2hyWlZiUHdfZ1dpTzZOR2xmd205VnJqS3AxRDRnSllkdDREbmNLY9IB0wFBVV95cUxNTjRmYktsaHlYd2ZMVjNhOFlobWpUc29XaWk5M2JHVGxHM1BKMG5IMHRzdFBVYnF6Y01lODFjcnAzVHl2aGtiX3MxTm5ZbTg2SG5wU3Rpa3ZnQTFYUDZuR3Z2NGRubXZCZmR3ekktMTAteXdLTm1HcGRMb1NhXzdrSXVnekNRbEdsRk9zYmtOZWwtbk5YNVd5cURGOFRvRndfUXlrUmhYU3RMUnZLR240YkpnTUhsZG5GWUdFVzNidHhEbWJmSW9ubXBaTXBLWVl4YkhF?oc=5",
-      "fecha": "2026-12-08T21:09:18+00:00",
-      "puntaje": 15.65,
-      "herramienta": {
-        "texto": "Haz el diagnóstico gratuito de tu proyecto",
-        "url": "https://www.agrodasin.org.co/diagnostico/"
-      }
-    },
-    {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "Finagro abre a productores el incentivo para tractores y bodegas: el registro va hasta el 30 de diciembre o hasta agotar recursos",
-      "resumen": "Finagro abre a productores el incentivo para tractores y bodegas: el registro va hasta el 30 de diciembre o hasta agotar recursos",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "Mas Colombia",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYTlY2a0ppUV9BelJxUk1OSEVXSXlJQXZLOU13Y1hhSmJvdF8wZXdtYVhUX3dIUTBRNld4WWZwRllDQmthRGVaam5xM051QzhNWnh1Z21QeGZuNGhCdXlHOEhOQTN2MS1GcFhJeA?oc=5",
-      "fecha": "2026-12-07T22:48:09+00:00",
-      "puntaje": 7.44,
-      "herramienta": {
-        "texto": "Haz el diagnóstico gratuito de tu proyecto",
-        "url": "https://www.agrodasin.org.co/diagnostico/"
-      }
-    },
-    {
       "categoria": "Agro general",
-      "titulo": "ADR concretó 24 preacuerdos comerciales por más de $10.625 millones en Conecta Milagro",
-      "resumen": "ADR concretó 24 preacuerdos comerciales por más de $10.625 millones en Conecta Milagro",
+      "titulo": "¡Escándalo en el Magdalena! Richi Malagón destapa fertilizantes que no tendrían ni el 4 % de los nutrientes prometidos, campesinos abandonados y hasta embargos contra los damnificados",
+      "resumen": "¡Escándalo en el Magdalena! Richi Malagón destapa fertilizantes que no tendrían ni el 4 % de los nutrientes prometidos, campesinos abandonados y hasta embargos contra los damnifica",
       "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "LaRepublica.co",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbTV6UUh1RzdhR3d0Z3pfVUN1d0VzWjg1cTBXQlFOckRIZmN3SzZDejVsU09xQUNTNG5OUUhrZzlhNE5wZ3VCd3ozWFdMSU03X2RXbm43ams1ZUtKRW9WYmVnZXhweTRYajd5Y21kRkUxdkZBS1hfck1YWDBVSXBleEhtQ0xyMkFDa3dZaGQ4ZDdqSldvU0tzWVMtUEFWSGNqbVB4UE1zN2dFNmR5T1FxWWNlQzJtaFpqd1pBN0Y0X2E0SGlQMWk3X1lwSi3SAc4BQVVfeXFMTmh6MEwwNGFiOE8xbjhGVmNmM0JRUVNYUHFiNmtEd1M1aUtaSzJEMzMwYm9HU2oza1BwbDZWZDRIakY4TTFITkFLbWdfcTZHc3ZDSXNCNWxQTHJBNjh2RzViNS11ZGNZb0ZCbTM1UDhWdzIzdE1jVnFFd2FzNnFiRmVVaXo3NnpkMnlsb3RXYlhYY1AxMElJUEZqeHgzbzl0cHp6MlB3Y2czZkRIZFVkSl82U0laSG5obmU3UmN2em5rZXFSQWpDdmYxTGZIM1E?oc=5",
-      "fecha": "2026-12-07T21:51:33+00:00",
-      "puntaje": 4.18,
-      "herramienta": {
-        "texto": "Haz el diagnóstico gratuito de tu proyecto",
-        "url": "https://www.agrodasin.org.co/diagnostico/"
-      }
-    },
-    {
-      "categoria": "Mercados y precios",
-      "titulo": "Congreso debate crisis energética, gestión de Ecopetrol y retos para el sector lácteo y pensión campesina en Colombia",
-      "resumen": "Congreso debate crisis energética, gestión de Ecopetrol y retos para el sector lácteo y pensión campesina en Colombia",
-      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "Pulzo",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQc1RXM3VLM2xXWVZTb0p3ODB2Y09OMG5iVkFUTEROMjh3V0tKaHFfZ3hJb240TG1Ia0VhbTFiZ0Zhdm5mZGtWbVkwdG5rY1NoNHUzWG5ncTBENDl0QXYxbjRsTThEalhTTGFTeDE1cEFONV8yaVZqbWlpLURFclVfOFdObWNKejBlbVJJdTRCX3ZXMjhQY2EzQ1FoV1NBNFE0V05yaXpwQXhnNU5kWFdKTk5rdlREUkVzX1pDSTBRLXRjai1SakdjQVRiQXRxeFdwYUtjWmRYV08zd9IB3wFBVV95cUxNQmM3d0E4WkQydmhXUEVZNF9Fal9jQ3NHZlhoc1hYRTh0Z1VvRVlmY3dPdFFSclY4VXFWR1FaR1owaTcwQVpiVjlkYzhVSEQ5RURDcTZfRGl6ckwyYUVsQktYX2MtcVN2a1FUcUVCekNIeEl6Q3RWelVHSnZmWDVDMzIxOTJBc01lLWdlM0VqV3gzd2Q2UEtPQmd0NVg5dlcySmNLWVlJYV9RVzQwOTVtYi04eU5GOUxfb3RNcUV3WmtkZVFGSTAzc3hxeDg0RWJXN0NoeVVaM0hRRXU4ZDlv?oc=5",
-      "fecha": "2026-12-08T02:15:47+00:00",
-      "puntaje": 2.4,
+      "fuente": "Al Punto",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPckRsLXdDcjVHWkE1ZUY1SjYwdHpWTTRYeXJMMHFROXBPeU5MRVdObVltRWxVRFVnNUVhdWdxWGdERDkxRlkzbUZ2SlBzVk05cHZWUWdIcTdManNLSW9RTDJaSmJxMkxLWVJwT2QzY1FYalZUNFJqUkJ4RV9MZ3h1SzFYRHFLY1I3M0xjTE9GY2szVUlCT3RfeC1lTzc2Vnh1SFhzQ1pZZEFPU0ZYbGtFZHVwMm9FNkktZXYweFJYNkRYM2V1Ul9LbFRYLTFKSEE0c3pGOFAwN0dyRlFKRE5CSTZMalJVWmFJaVZTZm9tbjVxZUlMamEwSHVrSlQzQmZ3Y1o4WXdVMEhYWVVZWDR3bUtyTEF2NV9tcHN5cmdsQk00YUhOOFJGcGJ3?oc=5",
+      "fecha": "2026-12-09T16:03:20+00:00",
+      "puntaje": 14.71,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
-      "categoria": "Mercados y precios",
-      "titulo": "Café Oma tiene nuevos dueños en Colombia: la marca inicia una nueva etapa tras más de 50 años",
-      "resumen": "Café Oma tiene nuevos dueños en Colombia: la marca inicia una nueva etapa tras más de 50 años",
-      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "Portafolio.co",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZXJLRVJOZUxCaFhqM014Z0VTclhDV0ozS20wOW1rS3VtMld4TjJDSkRFUVJtOUZKX0VfZGF0QjhOWk1UTFEzaVVGMExvdU5NR1VGUDU2ZTNoVHpka1FNaVFYVmgyQ1ZYOFB2NUZCVVdqYU9iTGhnVlpldmp1YkNkbmlkdDRWMEFZUkRpaVVVQzRWYWplVkktVFBaZmdBaGhydUVfOHJNTXF4WHgxMFdUMmJPbXltZmVmUmdRZHV6Ym9scTlHdFl3RDJucjNoM3pxaXVBRHJ3cURJZXPSAeABQVVfeXFMT1VJNHZtM0cwSXluVnQ5dy1LNEZwdG9wNVdtU09DS2cwOENiMkI3MHFPWGU1allLVkJHeVdKal9jUjVGcDNhVjBEd0xFWUdYMzR6ajlvWnVsOXdfNTdQeUFTZFlCQ1BSQjJiMTBPdnRqUm1oZW03VWdKYzZkamVfb3NYMkRYZ3RlMlpMV0JSWml3SEVfUW8xSExOb3FVQUhsclZKaUpySldiNGx1WVUzUFE1enctZEpqSW10dEtoRS1OYUU1bFVwU0hzdGNEVms0YjVpV2NuWVR2WTNORnMyaUk?oc=5",
-      "fecha": "2026-12-07T18:46:25+00:00",
-      "puntaje": 2.32,
+      "categoria": "Agro general",
+      "titulo": "Los grandes productores de camarón en Colombia priorizan las ventas extranjeras sobre las nacionales",
+      "resumen": "Los grandes productores de camarón en Colombia priorizan las ventas extranjeras sobre las nacionales",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "Agronegocios",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVkRxbW5TWHcya0NxU1MybGF3emR5endnSUt4b01fU2pUVnJFTVFHczlsXzY1cEktRWwtcFdYa2lTR0U2cFpEUUlDUUx1RVZrNjhDcXVMTXpITDJHZFlLaXY1My1jOV8zUDJjenVKbXA4aDV0VXVFWWVDaWc5dU1lQkNMVHQ5Y2poMVFsaEdaY2xWb3hzSHFJdDl6bjNwLUhqMjQ4MTVheXpocEU1eWRaU0dFZ1dlYzgteG94aVRYaUpfNWl0MVhRRjdZRVNsMFN4VzJoVXhETTBMbXM0blFLdFhR0gHiAUFVX3lxTE5wQTVsNVVxNVhLV0VSVWxzVV85YUxOWnNHNk1Sd0ppblBtWTlyWGdvWTNMUFU5X1k4RGpFY0VaS213UEpTVjdSTGFCc1JLMjNqQXA0NHhnOGxVSU16bE1KYTdIczFhemtFQ1BnSGwtSTNBejI4cUNUcktSeDN4OEl0djYxQ2RVSXh6OEhmYjB3OEdzRVV6XzNjM0lKR3ZCcXJzYU54czNwa2NWUmhXNXN1S1p6S25ENWxscFRVZGRaLVVoTVlNbjh1T0JxdWtUUG9ZTThXeGlrMWViZEZUMXpZOVE?oc=5",
+      "fecha": "2026-12-09T17:50:41+00:00",
+      "puntaje": 11.21,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "Pronóstico del clima en Bogotá y Colombia para este miércoles 9 de diciembre: el Idiger y el Ideam revelan en qué zonas del país se esperan lluvias",
+      "resumen": "Pronóstico del clima en Bogotá y Colombia para este miércoles 9 de diciembre: el Idiger y el Ideam revelan en qué zonas del país se esperan lluvias",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "El Tiempo",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOc1ZiTXNnemFydC12UVl0d1h6RUY1ZWZsNGlqWnA0VlAwS3lheGJqN0pKRlNxTDRtU2ZBSzlpTlJMRkpEaDYweTZFNEJEaGF6aU9pQUNCMlNTdG5vTG1BU3BlOEhQY2hpWllkVTdVWjhyLVhrZGVFNHlnblluZ3IySkkxMFJZU1pDQlJfYzB1UkpXNEQyV2NKWWtlV01DemZUbGRSRi0wX0RsV2k3Y3VOU2hVOXhleVdxdE9TMklRSHIydHpLZmRsVGJBV1gxcE1YVGtQZzIwZHhZcVpXTWpfUDZlbnZNekJrc1dvQ21QdEtLRmxrMlhCdmFRSjBMdDEtMm9RdEk2dkJuNzB5M2lrV0RaMNIBmAJBVV95cUxQZGYzVjh2TnEwX1ZJRnNmRDZrX3pFUXZpTEVoT2YxdXlxVGQ5dnNSd0YxazNRMlhpcWRpdzNsYkkzMldDaTBQMVZQMm5SdkNUMkdMb1IxS3NHQUVGdzVLeDczcG1GQWF2VzlIUVlINV9MRGtYWk5xN3ZvRm5MUnRFVG5KaEZHTWdSNkRNN2tvMDQ3TUNyWnJza2hfZ0dFZzV5dTZnamsxOF9EY0c4aEkxcTZET1QyM3dfaTJ5N3AxMVZBaXYyVEVkSkpGT2k2SWVkU2ZHNkJfajI4M2lyNXZBeWJ3al84LWdBVEVVeW5YVHJTRzNMM0o4OTg3Nm1UWnY0NmlfUGhtZFpkcWtuOXVzVGtia0tYbFNk?oc=5",
+      "fecha": "2026-12-09T12:40:25+00:00",
+      "puntaje": 10.77,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Mercados y precios",
+      "titulo": "El DANE midió alzas del huevo, el arroz y el azúcar para compradores mayoristas: el huevo rojo A subió en 23 de 25 mercados",
+      "resumen": "El DANE midió alzas del huevo, el arroz y el azúcar para compradores mayoristas: el huevo rojo A subió en 23 de 25 mercados",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "Mas Colombia",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LX3VieklwdkVQZktqbkNwXzR3OWN1enBCUGJjZW5tMWtFNTFUN01oWGFlWWxzMGFzZTZFUXNPaF91Q2NHWUowN2NFOVpPNnhkRUttQTJJeTF2ZDd0OVVJaTFxY3hEU2FhRHpybnRIS3Y?oc=5",
+      "fecha": "2026-12-09T19:48:18+00:00",
+      "puntaje": 9.75,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "Entre las lluvias y el calor extremo: este es el pronóstico del Ideam para Colombia en la segunda semana de diciembre",
+      "resumen": "Entre las lluvias y el calor extremo: este es el pronóstico del Ideam para Colombia en la segunda semana de diciembre",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU2ZlNXpmNDVsS0NUbDBBNWt5cW5TLThQbnoySEN4ajF1TUthSHY2NXRONXFIcF9EMUxSTTVwY2hON3VpNWN6d0VQdTNRMFJwWndzV2dhT1Q4SngyLWxyODVEczN0R3laTXExOHNoSnlqekpEdUpwRkgyVk1pQmdZSm91TmgtcEtEbGhsRlpyODNQbXZPX2liV2Y2X1RReGJNTl9TWF9Wb2daNWxsUm01a0x5c0RDMEloc0U0dDA3ckI1NDlZNG14NkxiUG0xM1I2cUFsWUtjMG1sdnBXUkJ0emdIdzUzbGxpUkxrU0d5NFo2MHfSAY4CQVVfeXFMUDNFY2VoYUhpajJwbi1MSlpFWnd1X0FRYkQ3aWcydWRHWF9SVnRxSUx0M04xbDRwUkFWV1h2NDE2OHRLWUg1RklYNFYxR2E1WlVfNGpPc3pHb3VMelFTdWE5MjFyR0dOS2JuZzlUZXp6RE1WdmU0RVlWRG5lSkNBc1NlVm83aVpsNUw4bUJXSk1kRUpWSWJab0E5cy1ya0s5LU82cTlYV3F6YlJITTA1WHJ5ZDlQdUN4OXp0Vk1pY3hxUGNON3RmQmh4eXdpYVRMakhmWE1ubWlfWkZiM3Bfa2lranUxS0REYkoxTkh5dEY0am9yR2ZfYW5MalJkTkRRZEp1Z2RYWVVVX3dJMU1B?oc=5",
+      "fecha": "2026-12-08T16:10:00+00:00",
+      "puntaje": 4.08,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     }
