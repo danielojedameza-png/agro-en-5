@@ -1,8 +1,22 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-09T20:41:21.975212+00:00",
+  "generado": "2026-12-10T00:57:57.608908+00:00",
   "edicion": "2026-12-09",
   "noticias": [
+    {
+      "categoria": "Crédito y convocatorias",
+      "titulo": "Directora de la ANT, Lina María Garrido, anunció convocatoria para campesinos de Sucre",
+      "resumen": "Directora de la ANT, Lina María Garrido, anunció convocatoria para campesinos de Sucre",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "El Meridiano",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZzM2Ym1uYXdzdllGdTN0Qk92VHI3MlFOa2hnM3d2SVFldWxSSFNkMmdKSHRhVTNmeGJzYXdXLTVEQ2cta2pFaEtCSHB5SnNKc3hqcEJTRkg3T0FfVGVKOWtyQmxLZkFhY2JDY0dRbkU5djFCTnhNNnI3ZC1aU3Bia0hoWmxhQkRGajM4eVVJM1VXZmJKTkRiYURzS3lGa3RvWS1oNGVUOEVhTmlOY3YyNmVuck0yejBTQVVycGlwMmtyM0s5c0tQWWRB?oc=5",
+      "fecha": "2026-12-09T13:52:08+00:00",
+      "puntaje": 14.92,
+      "herramienta": {
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
+      }
+    },
     {
       "categoria": "Agro general",
       "titulo": "¡Escándalo en el Magdalena! Richi Malagón destapa fertilizantes que no tendrían ni el 4 % de los nutrientes prometidos, campesinos abandonados y hasta embargos contra los damnificados",
@@ -11,7 +25,21 @@
       "fuente": "Al Punto",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPckRsLXdDcjVHWkE1ZUY1SjYwdHpWTTRYeXJMMHFROXBPeU5MRVdObVltRWxVRFVnNUVhdWdxWGdERDkxRlkzbUZ2SlBzVk05cHZWUWdIcTdManNLSW9RTDJaSmJxMkxLWVJwT2QzY1FYalZUNFJqUkJ4RV9MZ3h1SzFYRHFLY1I3M0xjTE9GY2szVUlCT3RfeC1lTzc2Vnh1SFhzQ1pZZEFPU0ZYbGtFZHVwMm9FNkktZXYweFJYNkRYM2V1Ul9LbFRYLTFKSEE0c3pGOFAwN0dyRlFKRE5CSTZMalJVWmFJaVZTZm9tbjVxZUlMamEwSHVrSlQzQmZ3Y1o4WXdVMEhYWVVZWDR3bUtyTEF2NV9tcHN5cmdsQk00YUhOOFJGcGJ3?oc=5",
       "fecha": "2026-12-09T16:03:20+00:00",
-      "puntaje": 14.71,
+      "puntaje": 13.52,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Crédito y convocatorias",
+      "titulo": "Comunidades ribereñas realizarán la ‘Caravana Milagro’ para exigir vía paralela al río Magdalena",
+      "resumen": "Comunidades ribereñas realizarán la ‘Caravana Milagro’ para exigir vía paralela al río Magdalena",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "RADIO HOY",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVEt3SWtzMDd3Sm9qMmtRTzRSelRxTWRmTWdEMDZabTZMeVE4S1d2RHZTaWlTZTNULTNLQUpUeVBweF85TlYwTTVlS0d4SXM1eF9Ua2NaVElUekYwN01BZFM1bkliX1NucUc1REd5Mjd6Z0N3VjN0c2tvdWdBcWx4TDd6UG4xS1Fhang4eWxHMVpJcEp3Z3k3NXUyUEJ6WjVMbWQ0Y3VVcTdRYVRlZkg4UHlsTTA1VVFPTjd1QnFQdkRfOU9pdVExOEhxZWlHSDljOGY3Rw?oc=5",
+      "fecha": "2026-12-09T16:31:24+00:00",
+      "puntaje": 11.65,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,7 +53,7 @@
       "fuente": "Agronegocios",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVkRxbW5TWHcya0NxU1MybGF3emR5endnSUt4b01fU2pUVnJFTVFHczlsXzY1cEktRWwtcFdYa2lTR0U2cFpEUUlDUUx1RVZrNjhDcXVMTXpITDJHZFlLaXY1My1jOV8zUDJjenVKbXA4aDV0VXVFWWVDaWc5dU1lQkNMVHQ5Y2poMVFsaEdaY2xWb3hzSHFJdDl6bjNwLUhqMjQ4MTVheXpocEU1eWRaU0dFZ1dlYzgteG94aVRYaUpfNWl0MVhRRjdZRVNsMFN4VzJoVXhETTBMbXM0blFLdFhR0gHiAUFVX3lxTE5wQTVsNVVxNVhLV0VSVWxzVV85YUxOWnNHNk1Sd0ppblBtWTlyWGdvWTNMUFU5X1k4RGpFY0VaS213UEpTVjdSTGFCc1JLMjNqQXA0NHhnOGxVSU16bE1KYTdIczFhemtFQ1BnSGwtSTNBejI4cUNUcktSeDN4OEl0djYxQ2RVSXh6OEhmYjB3OEdzRVV6XzNjM0lKR3ZCcXJzYU54czNwa2NWUmhXNXN1S1p6S25ENWxscFRVZGRaLVVoTVlNbjh1T0JxdWtUUG9ZTThXeGlrMWViZEZUMXpZOVE?oc=5",
       "fecha": "2026-12-09T17:50:41+00:00",
-      "puntaje": 11.21,
+      "puntaje": 10.02,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -39,35 +67,7 @@
       "fuente": "El Tiempo",
       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOc1ZiTXNnemFydC12UVl0d1h6RUY1ZWZsNGlqWnA0VlAwS3lheGJqN0pKRlNxTDRtU2ZBSzlpTlJMRkpEaDYweTZFNEJEaGF6aU9pQUNCMlNTdG5vTG1BU3BlOEhQY2hpWllkVTdVWjhyLVhrZGVFNHlnblluZ3IySkkxMFJZU1pDQlJfYzB1UkpXNEQyV2NKWWtlV01DemZUbGRSRi0wX0RsV2k3Y3VOU2hVOXhleVdxdE9TMklRSHIydHpLZmRsVGJBV1gxcE1YVGtQZzIwZHhZcVpXTWpfUDZlbnZNekJrc1dvQ21QdEtLRmxrMlhCdmFRSjBMdDEtMm9RdEk2dkJuNzB5M2lrV0RaMNIBmAJBVV95cUxQZGYzVjh2TnEwX1ZJRnNmRDZrX3pFUXZpTEVoT2YxdXlxVGQ5dnNSd0YxazNRMlhpcWRpdzNsYkkzMldDaTBQMVZQMm5SdkNUMkdMb1IxS3NHQUVGdzVLeDczcG1GQWF2VzlIUVlINV9MRGtYWk5xN3ZvRm5MUnRFVG5KaEZHTWdSNkRNN2tvMDQ3TUNyWnJza2hfZ0dFZzV5dTZnamsxOF9EY0c4aEkxcTZET1QyM3dfaTJ5N3AxMVZBaXYyVEVkSkpGT2k2SWVkU2ZHNkJfajI4M2lyNXZBeWJ3al84LWdBVEVVeW5YVHJTRzNMM0o4OTg3Nm1UWnY0NmlfUGhtZFpkcWtuOXVzVGtia0tYbFNk?oc=5",
       "fecha": "2026-12-09T12:40:25+00:00",
-      "puntaje": 10.77,
-      "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Mercados y precios",
-      "titulo": "El DANE midió alzas del huevo, el arroz y el azúcar para compradores mayoristas: el huevo rojo A subió en 23 de 25 mercados",
-      "resumen": "El DANE midió alzas del huevo, el arroz y el azúcar para compradores mayoristas: el huevo rojo A subió en 23 de 25 mercados",
-      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "Mas Colombia",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LX3VieklwdkVQZktqbkNwXzR3OWN1enBCUGJjZW5tMWtFNTFUN01oWGFlWWxzMGFzZTZFUXNPaF91Q2NHWUowN2NFOVpPNnhkRUttQTJJeTF2ZDd0OVVJaTFxY3hEU2FhRHpybnRIS3Y?oc=5",
-      "fecha": "2026-12-09T19:48:18+00:00",
-      "puntaje": 9.75,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "Entre las lluvias y el calor extremo: este es el pronóstico del Ideam para Colombia en la segunda semana de diciembre",
-      "resumen": "Entre las lluvias y el calor extremo: este es el pronóstico del Ideam para Colombia en la segunda semana de diciembre",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU2ZlNXpmNDVsS0NUbDBBNWt5cW5TLThQbnoySEN4ajF1TUthSHY2NXRONXFIcF9EMUxSTTVwY2hON3VpNWN6d0VQdTNRMFJwWndzV2dhT1Q4SngyLWxyODVEczN0R3laTXExOHNoSnlqekpEdUpwRkgyVk1pQmdZSm91TmgtcEtEbGhsRlpyODNQbXZPX2liV2Y2X1RReGJNTl9TWF9Wb2daNWxsUm01a0x5c0RDMEloc0U0dDA3ckI1NDlZNG14NkxiUG0xM1I2cUFsWUtjMG1sdnBXUkJ0emdIdzUzbGxpUkxrU0d5NFo2MHfSAY4CQVVfeXFMUDNFY2VoYUhpajJwbi1MSlpFWnd1X0FRYkQ3aWcydWRHWF9SVnRxSUx0M04xbDRwUkFWV1h2NDE2OHRLWUg1RklYNFYxR2E1WlVfNGpPc3pHb3VMelFTdWE5MjFyR0dOS2JuZzlUZXp6RE1WdmU0RVlWRG5lSkNBc1NlVm83aVpsNUw4bUJXSk1kRUpWSWJab0E5cy1ya0s5LU82cTlYV3F6YlJITTA1WHJ5ZDlQdUN4OXp0Vk1pY3hxUGNON3RmQmh4eXdpYVRMakhmWE1ubWlfWkZiM3Bfa2lranUxS0REYkoxTkh5dEY0am9yR2ZfYW5MalJkTkRRZEp1Z2RYWVVVX3dJMU1B?oc=5",
-      "fecha": "2026-12-08T16:10:00+00:00",
-      "puntaje": 4.08,
+      "puntaje": 9.59,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
