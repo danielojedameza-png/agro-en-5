@@ -1,8 +1,22 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-11T20:44:50.299710+00:00",
+  "generado": "2026-12-12T03:28:56.168101+00:00",
   "edicion": "2026-12-11",
   "noticias": [
+    {
+      "categoria": "Sanidad",
+      "titulo": "Minsa refuerza la prevención y la capacidad de respuesta frente al dengue en Ica",
+      "resumen": "Minsa refuerza la prevención y la capacidad de respuesta frente al dengue en Ica",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "AP Noticias",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSC01LUF0OTJ3d3hMbWNfWEpwX21tT0JVdDFWc1c5Wi1RcTJMUUcteXZjTG82TjQ3SzE0WTQ5SS1RSkhNOWZxQ3d6Tk5FZEtjM2NSRlljbUpBaXMtTDFoMEdCcS15RUx6dVhNZFg4RzIyYzk3NjVveDRYRnROWUZxaHdkbEFGTzlPTnhiTzUyM21nMU9SUXhLYnZvSVNiNk83M3RLcnNsclJyM1RmTG9lY3JhejY?oc=5",
+      "fecha": "2026-12-11T22:02:13+00:00",
+      "puntaje": 10.49,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
     {
       "categoria": "Clima",
       "titulo": "El Niño pone a prueba al agro colombiano con calor extremo y menos agua hasta 2027",
@@ -11,7 +25,21 @@
       "fuente": "AgroLatam",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMVUyZk5IUVlRcjdsTm8zWkYwS2hsZmVvckpTbjI5Vjl2RmoyQXR3X0xkWExxVlpqXzVKQnI5WWMxNTlpSTd0UHAxSjlVZG55czc5WGtuaGtFMzZmWENBN3A0U296QThBWHhvWXNmSkpSOXlyQ05LUE5qa2xkMmFvaHBjT0FjUU1jZTVOZHl5MG0yVW1WaGJxZi1VYnoybGhHUlZzSHZmbDNQY0VJT0R6OTNtVXNSSzJMaEdJZDN6cWcwNjFoalhMdFZQUFgzdw?oc=5",
       "fecha": "2026-12-11T17:06:15+00:00",
-      "puntaje": 11.99,
+      "puntaje": 10.12,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Crédito y convocatorias",
+      "titulo": "Bogotá les paga a los campesinos por cuidar el agua",
+      "resumen": "Bogotá les paga a los campesinos por cuidar el agua",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Diario del Cauca",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQzkta0RnNGZyRTYwNlhUaGJ2TTY2LUNMS0lBSUwtTktFMzFaSVhXU2NBTmljV0Jyc2RrMEtCMHJBbTNqODM1X0N3XzVTZ1BMdUpLXzNtbGhScGE3d1lybGpEaW9UMnUweUFDSDFkZ3FkVGgtOU44cm5SS09uTk56djJUcFFGY0dfT0p6NTZBUHRSWVZv?oc=5",
+      "fecha": "2026-12-12T02:23:27+00:00",
+      "puntaje": 9.7,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,7 +53,7 @@
       "fuente": "CONtexto ganadero",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbHU3UjJYcUVZZUdJV3dGX3FSYUpKSWs1N0RVbXFyNmJKSy1TeWpTSFh3cEpGaGFuT180UVI0SndnTkliaU1MczQ5VEhEbWI5TUN6ZGdhR1dRWVJ0YnhXV1c4cm1pbzhhS1R5R2ctQmZHODhZRXpYU04xUmRPeW9VVzNGYUZkOUREODZEeFRjM2M3Q0JmSDEtb2wzVk1FQQ?oc=5",
       "fecha": "2026-12-10T21:56:52+00:00",
-      "puntaje": 10.67,
+      "puntaje": 8.8,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -39,38 +67,10 @@
       "fuente": "Portafolio.co",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOVBDcXUtd3l0WHVqSnZTa2c0aGEweHlxRGhKZ3FCQ29aYXo5NjctTHRrZk9COVNyNkFELUhTU2JIUnlweU5JbTEyc2VKdUxyRERsQl9oUUMwbDNxQl9qOGg3RFRWSUJpNkJvWEhpenhkWjhyWEkxU1J5bnZucVhSZ2hLTFE4Q0ZjbDNodzhsODFmOTVnUmo5d0dmaVJVQ2JlRGloTmpFWW81WS1hSnMwaDdtS0lPR0oxN3NZVzhiTkJIcDVxREFtUnNDSnZzRGs3akI0aEN4YnQ3ZnNZcV95UTVza9IB6AFBVV95cUxNbmRmQWs4WENNdVVxd3VMNzllUXVXMkVIZnBneTBiOUdjTjlfX3prMzI1LTF5LWU0UUNSQkl3QWdhMWRzVzRNSENDdGdCTlNpSHVTeEZ5dWpYeVN2OTZXN0pEWGhXbnYtckRoMW1xU25zaVd2bkozdkt6ZHVhYkJqLWxXUEV1MWpTOGMxTGxQNjFLell3VEwwM3p1TzItU3h2WE1nd0ZJbTIzaFpZcS1kVF9SQXlVVkpRVGEydkVZa1BEdGZBSjRvRnBRT0l2VDJlZDcwSWxZeVlSQ3gtZDBFUFNhQzFFOTI3?oc=5",
       "fecha": "2026-12-11T13:24:18+00:00",
-      "puntaje": 9.96,
+      "puntaje": 8.09,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "Prográmese este fin de semana del 11 al 13 de diciembre con conciertos, talleres, exposiciones y mercados campesinos en Manizales y municipios de Caldas. 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "resumen": "Prográmese este fin de semana del 11 al 13 de diciembre con conciertos, talleres, exposiciones y mercados campesinos en Manizales y municipios de Caldas. 🔗 Encuentre el link de la ",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSHR5OEtTRlVjaEJZeUhDNXVISVJ2ZkFyR0xjOXFDUm0xaDdMMmVsdXZJWm9rQl9nRHRzU0ZqODhkN3EyZldZR0phZ2JjcE1WWnF3cjNfb0pmY3M5MmlFRDllakJpSllESGxGNlBiT2M2dFdiVFExQjM0a0pXRWxjdnNXQWdiRjdNbUIwdlpqOGJKaTlsQWtFbVY4NnBBZDJ5Vm5VZTE0RFRfN1dZbE9qeDRuRlFoN0ZsZ3d3ZzQ4ZDhPQnB5THF5Y3IyTlJacU8td1JCalRxcHZlQUZqRXVyNU5mTGpuQ1U4WHc?oc=5",
-      "fecha": "2026-12-11T17:46:30+00:00",
-      "puntaje": 9.17,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "Ambiente de Bogotá reabre incentivos a propietarios rurales que cuidan el agua: postulaciones hasta el 13 de enero de 2027",
-      "resumen": "Ambiente de Bogotá reabre incentivos a propietarios rurales que cuidan el agua: postulaciones hasta el 13 de enero de 2027",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "Mas Colombia",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuN0wyVmtoZW9EX05GVzRsdUNNeExPSlgtdWdIYk54YTRJZnBpMjFZNHhWZGxkbUM5RGFWVURRTzlXR2FQLVlhMVNrMUxrd1Jhb054MElBazJGbldTT1ZxdWgxVlU?oc=5",
-      "fecha": "2026-12-10T17:58:09+00:00",
-      "puntaje": 8.56,
-      "herramienta": {
-        "texto": "Haz el diagnóstico gratuito de tu proyecto",
-        "url": "https://www.agrodasin.org.co/diagnostico/"
       }
     }
   ]
