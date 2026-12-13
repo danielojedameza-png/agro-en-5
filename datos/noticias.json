@@ -1,59 +1,31 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-13T02:47:25.899465+00:00",
-  "edicion": "2026-12-12",
+  "generado": "2026-12-13T17:28:04.375061+00:00",
+  "edicion": "2026-12-13",
   "noticias": [
     {
-      "categoria": "Clima",
-      "titulo": "El Niño pone a prueba al agro colombiano con calor extremo y menos agua hasta 2027",
-      "resumen": "El Niño pone a prueba al agro colombiano con calor extremo y menos agua hasta 2027",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "AgroLatam",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMVUyZk5IUVlRcjdsTm8zWkYwS2hsZmVvckpTbjI5Vjl2RmoyQXR3X0xkWExxVlpqXzVKQnI5WWMxNTlpSTd0UHAxSjlVZG55czc5WGtuaGtFMzZmWENBN3A0U296QThBWHhvWXNmSkpSOXlyQ05LUE5qa2xkMmFvaHBjT0FjUU1jZTVOZHl5MG0yVW1WaGJxZi1VYnoybGhHUlZzSHZmbDNQY0VJT0R6OTNtVXNSSzJMaEdJZDN6cWcwNjFoalhMdFZQUFgzdw?oc=5",
-      "fecha": "2026-12-11T17:06:15+00:00",
-      "puntaje": 3.64,
-      "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "Bogotá les paga a los campesinos por cuidar el agua",
-      "resumen": "Bogotá les paga a los campesinos por cuidar el agua",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "Diario del Cauca",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTHp1Y3hGTnBNVHRoTjJfRk9oRllfODJ6NlFoLTQyRVNzeTdyaHdHQTVMNmRCRWE5djdaU1dsTk5BUkt2SUk5TDl4WnZfWll0YmdUWmVHTnJPTFNpdlYwOUJEOHZ0NlVIc29yS2xlRThHMElXR3NBTUtRYVBKRVA3NjVCV0xNdlZER0tQQUpfamJaYjVzMkJkWnZ3?oc=5",
-      "fecha": "2026-12-12T02:23:27+00:00",
-      "puntaje": 3.22,
-      "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
       "categoria": "Sanidad",
-      "titulo": "Minsa refuerza la prevención y la capacidad de respuesta frente al dengue en Ica",
-      "resumen": "Minsa refuerza la prevención y la capacidad de respuesta frente al dengue en Ica",
+      "titulo": "Colombia avanza en trazabilidad bovina para fortalecer las exportaciones de carne colombiana y la apertura de nuevos mercados - Instituto Colombiano Agropecuario",
+      "resumen": "Colombia avanza en trazabilidad bovina para fortalecer las exportaciones de carne colombiana y la apertura de nuevos mercados - Instituto Colombiano Agropecuario",
       "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
-      "fuente": "AP Noticias",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSC01LUF0OTJ3d3hMbWNfWEpwX21tT0JVdDFWc1c5Wi1RcTJMUUcteXZjTG82TjQ3SzE0WTQ5SS1RSkhNOWZxQ3d6Tk5FZEtjM2NSRlljbUpBaXMtTDFoMEdCcS15RUx6dVhNZFg4RzIyYzk3NjVveDRYRnROWUZxaHdkbEFGTzlPTnhiTzUyM21nMU9SUXhLYnZvSVNiNk83M3RLcnNsclJyM1RmTG9lY3JhejY?oc=5",
-      "fecha": "2026-12-11T15:52:20+00:00",
-      "puntaje": 2.3,
+      "fuente": "Instituto Colombiano Agropecuario - ICA",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVTdIbS1FTWFHVVJabmJBOUpxS183ek01Q3RVLUFZYkRBNEVnNGdPU0tMaE1LWFdGTXI5MnlqeXhDSGdnZkpPaGpETmxpWXltTEhtQ2luelh2Z1N2Z1ZtTm5IaVh4dWpqOTVLSEFJVjB0WUlLcXU3c2RvUnV3ajg2bFZUZEk5N2c?oc=5",
+      "fecha": "2026-12-13T03:17:21+00:00",
+      "puntaje": 9.06,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
-      "categoria": "Mercados y precios",
-      "titulo": "Noticias de café: PRF México anuncia a sus primeros conferencistas, producción de café colombiano registró una caída del 13 % interanual en noviembre y más",
-      "resumen": "Noticias de café: PRF México anuncia a sus primeros conferencistas, producción de café colombiano registró una caída del 13 % interanual en noviembre y más",
-      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "Perfect Daily Grind",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSDdzMXEtYko2MTJhSjVTVEp5Q2NISFU1Umo5aXlYMERqQzJKbzZIMzVxUTk2YXJiTUdMU09SYzIyUl9qQlRQekp2RHg1WHZWU1ZvcnRseUNxWXVzOGxpeGNXVVF1VEpoSEoyYm8zMk1TMVZSYWRNTmRwcURWcHlucWR2bGZEbE9nS0lzLUs1Rm9lcEUwNUFfMWV2dUhPajAxc00xLWZDNA?oc=5",
-      "fecha": "2026-12-11T18:22:55+00:00",
-      "puntaje": 1.0,
+      "categoria": "Sanidad",
+      "titulo": "Sutran alerta sobre vías bloqueadas hacia el sur del Perú por protestas mineras y refuerza control en terminales de Ica",
+      "resumen": "Sutran alerta sobre vías bloqueadas hacia el sur del Perú por protestas mineras y refuerza control en terminales de Ica",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "Diario Expreso",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMlRhSWE0VDZUN0lsdG4teE5pcVktQVhWbkF3WkZtLWVlYnBIdU9FcnBtWU4xRDJrcTliZm9CNkJZTFppVUE2WEltMFBkZVFjMVVaQzR1V1RPRkU3NDJ6dkNaSWdFdWQzMVduVVZvUHZodk1wa0ZFdnRXVmVGQmNJZDJWLVNUenlDdUlvMzdNbnJiZDVhcmdldWJ5OW1ub2ZUWVcwX01Wc1dabVlyTDZVMXBMTjQyZ0pKbFlKTVJtYzl6dE5MZE1nTDZZdWVkaEhTTFFoMFJHdnZQZzlrXzQzM3JGTmZDdDg2UTBMUXc0SHh5ajJ0bGhhUUpFMVAxMHNsaFJfbQ?oc=5",
+      "fecha": "2026-12-12T17:52:57+00:00",
+      "puntaje": 8.45,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -61,13 +33,13 @@
     },
     {
       "categoria": "Agro general",
-      "titulo": "En su despedida, el ya exdirigente gremial defendió la autonomía de la Federación Colombiana de Ganaderos, hizo un recuento de su gestión y afirmó que continuará ligado a las discusiones sobre el campo nacional",
-      "resumen": "En su despedida, el ya exdirigente gremial defendió la autonomía de la Federación Colombiana de Ganaderos, hizo un recuento de su gestión y afirmó que continuará ligado a las discu",
+      "titulo": "Tres campesinos que estaban en poder de las disidencias de las Farc fueron asesinados en Cauca",
+      "resumen": "Tres campesinos que estaban en poder de las disidencias de las Farc fueron asesinados en Cauca",
       "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNjI0SkpRcmVsTVQ3Z3VubkVlanBabmRnaVVDLTd6YXlmWlQtaHYyWkRuNjhZZzZ0UjJIZXYxNzlNTzJzM1hWQkxkM1VBNWhod0VXZ25wZGxaWXJCQk83TzlIRG1xMWFTWF9pTUplR0tkaTBmSmdkR2FjNDNTUUFRMVliUkVYamY3N3BQMUxLcVVid08weUUwMzFuYXI0OWRWUWJBYnZZU0Z3RGI4ME1UWUYzQjd6Qnc1ZXlhZC0yUFdtQkVwWTJhMGY3S2xLMGhXek9BcDUtV19WODYwUkh5Y1hWUGk0MEl0VVVzSXAwb01odw?oc=5",
-      "fecha": "2026-12-11T15:49:24+00:00",
-      "puntaje": 0.29,
+      "fuente": "Agencia de Medios Hoy Noticias",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNUpLUUNodFo0MzZOS2xqbklpd0pLbExCV0Y1TGtJQ29wYnNQR3BVYW16M1J2dVR2ckx5bVhac21nSmZkQXFUMGI3Z0FlV0VhblRDYjJRbEQzQWlBQldEbHgyOExNZTdvUHk3eVRNRUFLbGlDU1FKd1NSZEgwNXpfQU5XdWdvSTgzSmhGTTY2RXcyVnpBSG9COU5kbFAzdWN6U1k4UFJHdDlWNDFQSlNYY0dRcy1uSEc0dGRXNU5oOEkzRV9UcDZYUHd1SXdFY1k?oc=5",
+      "fecha": "2026-12-13T01:20:34+00:00",
+      "puntaje": 5.52,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
