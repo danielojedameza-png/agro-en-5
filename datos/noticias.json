@@ -1,8 +1,22 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-14T02:00:05.463849+00:00",
-  "edicion": "2026-12-13",
+  "generado": "2026-12-14T07:44:49.384590+00:00",
+  "edicion": "2026-12-14",
   "noticias": [
+    {
+      "categoria": "Agro general",
+      "titulo": "Agro colombiano puede vender 2,300 millones de dólares anuales más a EU",
+      "resumen": "Agro colombiano puede vender 2,300 millones de dólares anuales más a EU",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "El Economista",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMk9rekI3bnpCbGt1TExXT1l3RDVWOUdCVzZ1amNSQlZsRXowb0FUZDlPRnVjNXNSdDIyanVZSVFoSXppTjhHLW9wbE4wNjFzRWNNU0FsMnE2dHRRRWdnTG42R3E2YlFjbWRlcTB5Q0QzdTFMWmU4dEdzaEpYNF96UVgzWV9kdnphSVdnb293LU1vcXA4SGRWazVFT0RndmllQmNDcnY2MEZoeHJNaTZzaTBxeHB2RGd1Q0HSAb8BQVVfeXFMT25OSDZJdDlmekk0TklMX2NpLWdBUWZ3ZnB6WXB2dGJSbFp6dWZQdzlLUEFWS3BsYU43TEZ6a1hxWmcya1BKakphQTI2Um50Z1cyc1c5RFVzZ1RlT2hoRmM3b0dwblF3bE54UWpNZUFKbnQzRmhFdlh3YjUwVGktNzgwbWNCT0tXQzF6ak54c1hvV3EzUEt0TFJoZjA5clg3VWJyRFNYbjZRZHc3dy1uazJZT2RWMnNnRl9JMUxmREk?oc=5",
+      "fecha": "2026-12-14T05:42:52+00:00",
+      "puntaje": 9.44,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
     {
       "categoria": "Sanidad",
       "titulo": "Ica registra 430 casos de dengue en menores y reforzó la vacunación en escolares",
@@ -11,7 +25,7 @@
       "fuente": "Diario Correo",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOUk0TGgwbER0ZzJ0R0tNZXdkOWRTYzdBVlNBQktnREM0dTJFc0JVVjhmbXJBUGdTeGdTQllwTkdXaUlPNy1KR3VLamQ1T0ZRWjRPY01LLU5uZmtPbmNSYXJaNUdhNEJSR1lMdzNtTG1MeDlmRk9PQjlwOS04NGF4Z0pxbEVNWDJwRFYzcW1iUEZBajdjd3RrQ0JUNTMzYkNjTUZDTW5UbDVRbU5qM05veHBvRXIybUI3NGp1QURWOHZZOUHSAdcBQVVfeXFMTjRCVzd6Q0pzMlVlUTNyai1yLUliaXA2dks1OFZDS0V3ZnVqQVJfR3lXbmh4aHdoWEhSTHpMa3RhODgwdnVEN0RwcDR4S2w5azk2QWJ2bS1QSi1TZ01GaDVKM1R6MFJGQU1PV08ybTJ2LVkyU0hGYlhIQU9VbTgwOE42VWlZN0d3eTBuUU12TGRZek81a2dzRk1Tc0NvMVZHMS1UWTdvU05nMkxZUnFzamNzQk5yQUhBbGlxdmFybDFDZ1dMZmlPazIzS1R5RFlVU2tmNVFmazA?oc=5",
       "fecha": "2026-12-13T19:00:00+00:00",
-      "puntaje": 10.06,
+      "puntaje": 8.46,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,7 +39,7 @@
       "fuente": "Diario La Libertad",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUpoa0FHV2VOcDZNSk1XSVAta1ktNHNDNkswajdBOHVVUTY4djY0Q1Z5bWNkLWlDeGUtdWJmZFdPblA0WnJJQlQ2WnBqdUd5VThoaG84M0UweVVmN0ljaW54WTdCZk15YWFFeElRTFFndmg2VGVub2VzLXQtek5odklsYXlKU2JuWG9udWltODJ3c2xRdmY3TE9ZWFJIc0pYV2s2UHUzekN0OWNYdS14VHBiS2VTRTQ0b2JhYVhmVGNyUQ?oc=5",
       "fecha": "2026-12-13T16:58:50+00:00",
-      "puntaje": 7.49,
+      "puntaje": 5.9,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -39,21 +53,7 @@
       "fuente": "Instituto Colombiano Agropecuario - ICA",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVTdIbS1FTWFHVVJabmJBOUpxS183ek01Q3RVLUFZYkRBNEVnNGdPU0tMaE1LWFdGTXI5MnlqeXhDSGdnZkpPaGpETmxpWXltTEhtQ2luelh2Z1N2Z1ZtTm5IaVh4dWpqOTVLSEFJVjB0WUlLcXU3c2RvUnV3ajg2bFZUZEk5N2c?oc=5",
       "fecha": "2026-12-13T03:17:21+00:00",
-      "puntaje": 6.69,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "Tres campesinos que estaban en poder de las disidencias de las Farc fueron asesinados en Cauca",
-      "resumen": "Tres campesinos que estaban en poder de las disidencias de las Farc fueron asesinados en Cauca",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Agencia de Medios Hoy Noticias",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNUpLUUNodFo0MzZOS2xqbklpd0pLbExCV0Y1TGtJQ29wYnNQR3BVYW16M1J2dVR2ckx5bVhac21nSmZkQXFUMGI3Z0FlV0VhblRDYjJRbEQzQWlBQldEbHgyOExNZTdvUHk3eVRNRUFLbGlDU1FKd1NSZEgwNXpfQU5XdWdvSTgzSmhGTTY2RXcyVnpBSG9COU5kbFAzdWN6U1k4UFJHdDlWNDFQSlNYY0dRcy1uSEc0dGRXNU5oOEkzRV9UcDZYUHd1SXdFY1k?oc=5",
-      "fecha": "2026-12-13T01:20:34+00:00",
-      "puntaje": 3.15,
+      "puntaje": 5.1,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
