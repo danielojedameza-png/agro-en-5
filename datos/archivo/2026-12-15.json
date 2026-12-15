@@ -1,0 +1,77 @@
+{
+  "servicio": "Agro en 5 · AGRODASIN",
+  "generado": "2026-12-15T07:45:48.669904+00:00",
+  "edicion": "2026-12-15",
+  "noticias": [
+    {
+      "categoria": "Clima",
+      "titulo": "Ideam prevé semana de tiempo seco en el Caribe y la Orinoquía, pero lluvias en la Orinoquía",
+      "resumen": "Ideam prevé semana de tiempo seco en el Caribe y la Orinoquía, pero lluvias en la Orinoquía",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Agronegocios",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSndLS2MyWHR1dUpONU1OLUJyb3hHQVJaaEIxaXRlWlVYT3U1cmpGX3dTbzNrRDFVOEFBNF9ULUI2R3lUOEVDN0I5MWtlTnRVaXNtWW81bkQ1bFpLWVg4dG1qR3dPOFJqbUd0STRCNnhvRGphRmJGNlhUSl80MFJ3WlJBZndDMGNjU0JBS3UzZVNZVVhZdWM1aW16MEE1aFI3X0lfYVFnZ1J2bmRLX01zamZoNjhncXQ0dV80M2dVZFA4Znl1MjVsV2E4OS3SAcwBQVVfeXFMTlNjcFB1UnpXR1hZRjRGRFB5SEdabnB4TjFxRGlTQmJYSXdac1Q4anlFV1BTS2NVZFo5emJ4VFJyaUtUTk43MWJ3R29YQWhucFJRU3hqSzZwUW9zQVJHQkVObkhnU3hBWEVXMV9NRGhXdmJma2ZxZ0VHc1FubGl5VHBsT1BUM1FiZnhqdEdxYldJb3I0NXhWRHJhNVdkNTItVEhVTXhFcFpsaG1fQ29EcG50RzlsU0Z0NXNSbTZfbjNPcTYwbXRUYXpuNGFk?oc=5",
+      "fecha": "2026-12-14T21:23:39+00:00",
+      "puntaje": 15.12,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "Ideam alerta sobre lluvias y altas temperaturas en Colombia del 15 al 18 de diciembre: el pronóstico",
+      "resumen": "Ideam alerta sobre lluvias y altas temperaturas en Colombia del 15 al 18 de diciembre: el pronóstico",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Noticias Caracol",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOHI0VUhtZXAzRjdxNGZxM3JBZWVlVWdsNzg4WDJIRzA0QjZWVGR6SEE1NzczbWh2MHBhMVFnMUxpY2JManJCZXFFTFFtaTltVHhwSjdRc2k1R041M3BURVJEeVdBb050NHh2bUtBZXBMcVdsa3hYOFdhc1dwNlVNWWdJZ0xJVmRsaEhIa1JTVzJRZVhaWFdpVHo4VWM3Vnc5V0F0cHRsVUlibGFaVDAzSklRb28tTnR6cHdtWERrU2FlZ1ZVM1gxeUdjQVlMVU81ejI3VDh4WVdWOGEzY3fSAesBQVVfeXFMTzBobWt0aXZqQk1fZzZiaGdWc0w2bjI1RFo2V0pCSWpid0JjTkR0dkVIR1c0YkZUUVBmZ3d6SkFwbjNJVlNMS2g0MnlPRmZFN1BtUUlZZnB1MWJNWTdsdUw4MVNjRFotUWk5WGlvNXpiV1V3aDVSZktRb2VvU1pjS19Hb29tQVNyc2tTelBGU3hhbXhna3ZIOWRoZUdGWGJXVVlvalZhbmt3V3dnLV9kY3dzSy1LbkdHM190RXFDOFduVHhoRFhMUmNybXB2OXlNY01IUklramJVX3Z3bEY4N0pXWDNKYzU5YlJ5Yw?oc=5",
+      "fecha": "2026-12-15T02:52:45+00:00",
+      "puntaje": 13.64,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Sanidad",
+      "titulo": "ICA realizó piloto de trazabilidad ganadera en Córdoba para avanzar en exportaciones de carne a Estados Unidos",
+      "resumen": "ICA realizó piloto de trazabilidad ganadera en Córdoba para avanzar en exportaciones de carne a Estados Unidos",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "Agronegocios",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeUVRVE9SSmFUVnoxdHN2T0NyU2pjMXIzR2N4bkpZdU1JMFNCYjZQTlowVWs2Uk8zNHU2dmtIS2JJcGs1TDhaUl93bjIybmkySV91YzhyMGNBU1VPcnhqMzdUV184enNMSUlpT0luYXZIT0JEY2F5c0Q3YTJ3MDEtNjRiMHpDcV80M0tGRFB2R0s2dDVYdU16ZWFNZkI0Wk5PdmVNUTg5VXhsM3A5X3pCcVJkUDdleDJBaEFVc9IBvAFBVV95cUxNbElyMDhkaEFlSkV4cVNHMzRFTjFCdnAwVHRrb1E0S3U4eENQV2tST1hFNEF1cFhPQzN3OTk1MnJJSHpsNmNITTZHSFo2RkRZYTdQanU0MVJ2cE1Xa2RLa1JoMEUxN1ZRWHkzYmtKSlNmX1JodTBZa1U0NGNaT0dNaHhzNFRCUVhycUUwdTN3d3dQYTR1aEhPMklqVzRaVldycjZzU3FCakhDUV9aeThjeWVCRWQ4Z1RJdjA1Vw?oc=5",
+      "fecha": "2026-12-14T14:25:00+00:00",
+      "puntaje": 13.18,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Crédito y convocatorias",
+      "titulo": "Finagro abre línea de crédito para productores víctimas del conflicto: subsidio de dos puntos y hasta $50 millones por usuario",
+      "resumen": "Finagro abre línea de crédito para productores víctimas del conflicto: subsidio de dos puntos y hasta $50 millones por usuario",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Mas Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qTkFkdHczbWlMR3VnYnBQVGxocDdsaXMtaTN2ZWNWaWtxVTEwSkd1ZGFYTFRfMm80bk1kRGIxNi1wN2h3RHhIZGNUUWdOY1ho?oc=5",
+      "fecha": "2026-12-14T20:21:39+00:00",
+      "puntaje": 12.83,
+      "herramienta": {
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
+      }
+    },
+    {
+      "categoria": "Sanidad",
+      "titulo": "ICA alerta sobre riesgos del uso de plaguicidas",
+      "resumen": "ICA alerta sobre riesgos del uso de plaguicidas",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "Opanoticias",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa0cwUzB0MVZlb01RRExiOEN6alJzVU9KM0c0RkpDb0Jvcm9GdzVFYkwyTEdZS0FQMGV3ZXRFWEl0QUVFN05WdmFDM2k1TmZpNVJNb21hYlNmV3FicTg1bkhCSUFnRGwzUmZ6aWk0d09lM1ZBclMxTVZ0M0tMOEduTG5fbks?oc=5",
+      "fecha": "2026-12-14T21:15:42+00:00",
+      "puntaje": 12.08,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    }
+  ]
+}
