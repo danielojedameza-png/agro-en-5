@@ -1,59 +1,73 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-14T07:44:49.384590+00:00",
+  "generado": "2026-12-15T04:58:05.938118+00:00",
   "edicion": "2026-12-14",
   "noticias": [
     {
-      "categoria": "Agro general",
-      "titulo": "Agro colombiano puede vender 2,300 millones de dólares anuales más a EU",
-      "resumen": "Agro colombiano puede vender 2,300 millones de dólares anuales más a EU",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "El Economista",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMk9rekI3bnpCbGt1TExXT1l3RDVWOUdCVzZ1amNSQlZsRXowb0FUZDlPRnVjNXNSdDIyanVZSVFoSXppTjhHLW9wbE4wNjFzRWNNU0FsMnE2dHRRRWdnTG42R3E2YlFjbWRlcTB5Q0QzdTFMWmU4dEdzaEpYNF96UVgzWV9kdnphSVdnb293LU1vcXA4SGRWazVFT0RndmllQmNDcnY2MEZoeHJNaTZzaTBxeHB2RGd1Q0HSAb8BQVVfeXFMT25OSDZJdDlmekk0TklMX2NpLWdBUWZ3ZnB6WXB2dGJSbFp6dWZQdzlLUEFWS3BsYU43TEZ6a1hxWmcya1BKakphQTI2Um50Z1cyc1c5RFVzZ1RlT2hoRmM3b0dwblF3bE54UWpNZUFKbnQzRmhFdlh3YjUwVGktNzgwbWNCT0tXQzF6ak54c1hvV3EzUEt0TFJoZjA5clg3VWJyRFNYbjZRZHc3dy1uazJZT2RWMnNnRl9JMUxmREk?oc=5",
-      "fecha": "2026-12-14T05:42:52+00:00",
-      "puntaje": 9.44,
+      "categoria": "Clima",
+      "titulo": "Ideam prevé semana de tiempo seco en el Caribe y la Orinoquía, pero lluvias en la Orinoquía",
+      "resumen": "Ideam prevé semana de tiempo seco en el Caribe y la Orinoquía, pero lluvias en la Orinoquía",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Agronegocios",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSndLS2MyWHR1dUpONU1OLUJyb3hHQVJaaEIxaXRlWlVYT3U1cmpGX3dTbzNrRDFVOEFBNF9ULUI2R3lUOEVDN0I5MWtlTnRVaXNtWW81bkQ1bFpLWVg4dG1qR3dPOFJqbUd0STRCNnhvRGphRmJGNlhUSl80MFJ3WlJBZndDMGNjU0JBS3UzZVNZVVhZdWM1aW16MEE1aFI3X0lfYVFnZ1J2bmRLX01zamZoNjhncXQ0dV80M2dVZFA4Znl1MjVsV2E4OS3SAcwBQVVfeXFMTlNjcFB1UnpXR1hZRjRGRFB5SEdabnB4TjFxRGlTQmJYSXdac1Q4anlFV1BTS2NVZFo5emJ4VFJyaUtUTk43MWJ3R29YQWhucFJRU3hqSzZwUW9zQVJHQkVObkhnU3hBWEVXMV9NRGhXdmJma2ZxZ0VHc1FubGl5VHBsT1BUM1FiZnhqdEdxYldJb3I0NXhWRHJhNVdkNTItVEhVTXhFcFpsaG1fQ29EcG50RzlsU0Z0NXNSbTZfbjNPcTYwbXRUYXpuNGFk?oc=5",
+      "fecha": "2026-12-14T21:23:39+00:00",
+      "puntaje": 15.9,
       "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "Ideam alerta sobre lluvias y altas temperaturas en Colombia del 15 al 18 de diciembre: el pronóstico",
+      "resumen": "Ideam alerta sobre lluvias y altas temperaturas en Colombia del 15 al 18 de diciembre: el pronóstico",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Noticias Caracol",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOHI0VUhtZXAzRjdxNGZxM3JBZWVlVWdsNzg4WDJIRzA0QjZWVGR6SEE1NzczbWh2MHBhMVFnMUxpY2JManJCZXFFTFFtaTltVHhwSjdRc2k1R041M3BURVJEeVdBb050NHh2bUtBZXBMcVdsa3hYOFdhc1dwNlVNWWdJZ0xJVmRsaEhIa1JTVzJRZVhaWFdpVHo4VWM3Vnc5V0F0cHRsVUlibGFaVDAzSklRb28tTnR6cHdtWERrU2FlZ1ZVM1gxeUdjQVlMVU81ejI3VDh4WVdWOGEzY3fSAesBQVVfeXFMTzBobWt0aXZqQk1fZzZiaGdWc0w2bjI1RFo2V0pCSWpid0JjTkR0dkVIR1c0YkZUUVBmZ3d6SkFwbjNJVlNMS2g0MnlPRmZFN1BtUUlZZnB1MWJNWTdsdUw4MVNjRFotUWk5WGlvNXpiV1V3aDVSZktRb2VvU1pjS19Hb29tQVNyc2tTelBGU3hhbXhna3ZIOWRoZUdGWGJXVVlvalZhbmt3V3dnLV9kY3dzSy1LbkdHM190RXFDOFduVHhoRFhMUmNybXB2OXlNY01IUklramJVX3Z3bEY4N0pXWDNKYzU5YlJ5Yw?oc=5",
+      "fecha": "2026-12-15T02:52:45+00:00",
+      "puntaje": 14.42,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
       "categoria": "Sanidad",
-      "titulo": "Ica registra 430 casos de dengue en menores y reforzó la vacunación en escolares",
-      "resumen": "Ica registra 430 casos de dengue en menores y reforzó la vacunación en escolares",
+      "titulo": "ICA realizó piloto de trazabilidad ganadera en Córdoba para avanzar en exportaciones de carne a Estados Unidos",
+      "resumen": "ICA realizó piloto de trazabilidad ganadera en Córdoba para avanzar en exportaciones de carne a Estados Unidos",
       "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
-      "fuente": "Diario Correo",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOUk0TGgwbER0ZzJ0R0tNZXdkOWRTYzdBVlNBQktnREM0dTJFc0JVVjhmbXJBUGdTeGdTQllwTkdXaUlPNy1KR3VLamQ1T0ZRWjRPY01LLU5uZmtPbmNSYXJaNUdhNEJSR1lMdzNtTG1MeDlmRk9PQjlwOS04NGF4Z0pxbEVNWDJwRFYzcW1iUEZBajdjd3RrQ0JUNTMzYkNjTUZDTW5UbDVRbU5qM05veHBvRXIybUI3NGp1QURWOHZZOUHSAdcBQVVfeXFMTjRCVzd6Q0pzMlVlUTNyai1yLUliaXA2dks1OFZDS0V3ZnVqQVJfR3lXbmh4aHdoWEhSTHpMa3RhODgwdnVEN0RwcDR4S2w5azk2QWJ2bS1QSi1TZ01GaDVKM1R6MFJGQU1PV08ybTJ2LVkyU0hGYlhIQU9VbTgwOE42VWlZN0d3eTBuUU12TGRZek81a2dzRk1Tc0NvMVZHMS1UWTdvU05nMkxZUnFzamNzQk5yQUhBbGlxdmFybDFDZ1dMZmlPazIzS1R5RFlVU2tmNVFmazA?oc=5",
-      "fecha": "2026-12-13T19:00:00+00:00",
-      "puntaje": 8.46,
+      "fuente": "Agronegocios",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeUVRVE9SSmFUVnoxdHN2T0NyU2pjMXIzR2N4bkpZdU1JMFNCYjZQTlowVWs2Uk8zNHU2dmtIS2JJcGs1TDhaUl93bjIybmkySV91YzhyMGNBU1VPcnhqMzdUV184enNMSUlpT0luYXZIT0JEY2F5c0Q3YTJ3MDEtNjRiMHpDcV80M0tGRFB2R0s2dDVYdU16ZWFNZkI0Wk5PdmVNUTg5VXhsM3A5X3pCcVJkUDdleDJBaEFVc9IBvAFBVV95cUxNbElyMDhkaEFlSkV4cVNHMzRFTjFCdnAwVHRrb1E0S3U4eENQV2tST1hFNEF1cFhPQzN3OTk1MnJJSHpsNmNITTZHSFo2RkRZYTdQanU0MVJ2cE1Xa2RLa1JoMEUxN1ZRWHkzYmtKSlNmX1JodTBZa1U0NGNaT0dNaHhzNFRCUVhycUUwdTN3d3dQYTR1aEhPMklqVzRaVldycjZzU3FCakhDUV9aeThjeWVCRWQ4Z1RJdjA1Vw?oc=5",
+      "fecha": "2026-12-14T14:25:00+00:00",
+      "puntaje": 13.96,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
-      "categoria": "Agro general",
-      "titulo": "Informalidad laboral en Colombia bajó al 54,5 %, pero supera el 82 % en las zonas rurales",
-      "resumen": "Informalidad laboral en Colombia bajó al 54,5 %, pero supera el 82 % en las zonas rurales",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Diario La Libertad",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUpoa0FHV2VOcDZNSk1XSVAta1ktNHNDNkswajdBOHVVUTY4djY0Q1Z5bWNkLWlDeGUtdWJmZFdPblA0WnJJQlQ2WnBqdUd5VThoaG84M0UweVVmN0ljaW54WTdCZk15YWFFeElRTFFndmg2VGVub2VzLXQtek5odklsYXlKU2JuWG9udWltODJ3c2xRdmY3TE9ZWFJIc0pYV2s2UHUzekN0OWNYdS14VHBiS2VTRTQ0b2JhYVhmVGNyUQ?oc=5",
-      "fecha": "2026-12-13T16:58:50+00:00",
-      "puntaje": 5.9,
+      "categoria": "Crédito y convocatorias",
+      "titulo": "Finagro abre línea de crédito para productores víctimas del conflicto: subsidio de dos puntos y hasta $50 millones por usuario",
+      "resumen": "Finagro abre línea de crédito para productores víctimas del conflicto: subsidio de dos puntos y hasta $50 millones por usuario",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Mas Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qTkFkdHczbWlMR3VnYnBQVGxocDdsaXMtaTN2ZWNWaWtxVTEwSkd1ZGFYTFRfMm80bk1kRGIxNi1wN2h3RHhIZGNUUWdOY1ho?oc=5",
+      "fecha": "2026-12-14T20:21:39+00:00",
+      "puntaje": 13.61,
       "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
       }
     },
     {
       "categoria": "Sanidad",
-      "titulo": "Colombia avanza en trazabilidad bovina para fortalecer las exportaciones de carne colombiana y la apertura de nuevos mercados - Instituto Colombiano Agropecuario",
-      "resumen": "Colombia avanza en trazabilidad bovina para fortalecer las exportaciones de carne colombiana y la apertura de nuevos mercados - Instituto Colombiano Agropecuario",
+      "titulo": "ICA alerta sobre riesgos del uso de plaguicidas",
+      "resumen": "ICA alerta sobre riesgos del uso de plaguicidas",
       "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
-      "fuente": "Instituto Colombiano Agropecuario - ICA",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVTdIbS1FTWFHVVJabmJBOUpxS183ek01Q3RVLUFZYkRBNEVnNGdPU0tMaE1LWFdGTXI5MnlqeXhDSGdnZkpPaGpETmxpWXltTEhtQ2luelh2Z1N2Z1ZtTm5IaVh4dWpqOTVLSEFJVjB0WUlLcXU3c2RvUnV3ajg2bFZUZEk5N2c?oc=5",
-      "fecha": "2026-12-13T03:17:21+00:00",
-      "puntaje": 5.1,
+      "fuente": "Opanoticias",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa0cwUzB0MVZlb01RRExiOEN6alJzVU9KM0c0RkpDb0Jvcm9GdzVFYkwyTEdZS0FQMGV3ZXRFWEl0QUVFN05WdmFDM2k1TmZpNVJNb21hYlNmV3FicTg1bkhCSUFnRGwzUmZ6aWk0d09lM1ZBclMxTVZ0M0tMOEduTG5fbks?oc=5",
+      "fecha": "2026-12-14T21:15:42+00:00",
+      "puntaje": 12.86,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
