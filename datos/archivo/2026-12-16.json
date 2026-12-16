@@ -1,6 +1,6 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-16T19:57:19.655090+00:00",
+  "generado": "2026-12-16T21:40:21.571056+00:00",
   "edicion": "2026-12-16",
   "noticias": [
     {
@@ -11,7 +11,7 @@
       "fuente": "Instituto Colombiano Agropecuario - ICA",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wRjA1ajJXeUl5dmN4R0hva2RoQUkwWlVKZjRaME9PekpROFdvOVFaeUlGZWdFU2kwNEJidlRpWjdUOHVOanhrYjZKQ0pFaF9kX1kzakxKb2xOX3lkOFZtbDROU0ZVTHRIcEJWWENMT0JGdTA?oc=5",
       "fecha": "2026-12-16T18:23:16+00:00",
-      "puntaje": 14.56,
+      "puntaje": 14.09,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,7 +25,7 @@
       "fuente": "LaVibrante.Com",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSDQwYzRSVWNUOWlZMFZsZWp2c2FiSnRkcHgtLVdIV3c5M3FMbmZ2cXhKY2ZWVWJ3Z2hVVG5ZVVhIYVdMN2V4SmFpVGNBY3EtdklLVFhFTkRsbGhpWW1raGNxTkpydzFBQVdXbllmNGRlanZaSXVaRW9zdFZ4Zksta0otT3RFMDF2SmZjRHRBTVRqeWVJWFR4ZzNvUWFKdjE4cTk5VDZtNUJqM1NJSDc0OXJWbWpYS2lMWTAyQlA5Y1RHRGs?oc=5",
       "fecha": "2026-12-16T08:26:51+00:00",
-      "puntaje": 13.8,
+      "puntaje": 13.33,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -39,21 +39,7 @@
       "fuente": "Emisora Nueva Época",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tTEw2X1RPSlhTX3VwOE9pdEFraV8zaFhCRUFzbF9jQ1NWdkNsTmhib1Y2eF9DSk1icS1YTzN1S0h4QXdKQzlBcnZIUTRSZ1pXTV92bFhlaXVlQUUycFp4bC1yLUVub0xDenZuUWFIdzhiVUZN?oc=5",
       "fecha": "2026-12-16T19:10:46+00:00",
-      "puntaje": 12.78,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "Colombia exporta menos agro por habitante que sus vecinos: ¿qué frena su potencial en los mercados internacionales?",
-      "resumen": "Colombia exporta menos agro por habitante que sus vecinos: ¿qué frena su potencial en los mercados internacionales?",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Portafolio.co",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWGNpT2JBc1FPR2s4ZmEwQUxzOWZNeGFYb2ZsTE9FU0c2QjNJRWZTUlR4ZjV2T0FnM1hNMGUtUWltMWlQQ1VBc3RuRjBUWGt0V1hoZTNUUk9xM2JMYS1MRDhtX0N3ZEYzTExKS01qWE5nVmdIVktGZ1lCVWJ6d3NTRGRDMS1jZUVFMmk1V1VMbGhhVkdoVVlVNlptejBpYUdGQjZmX0RtTnY5Z0xOTGowQUx2VGE3dV9HVE4zaU1LMktXdkVyYUJtRWRadlRkSWVydnFoUkozSFg3TlF6Zk9ucVRMQ05qUUdFb3pHQ1JFYm_SAfYBQVVfeXFMTkhKU2ROMEVsTTFLeFdqWjhpVXdNRGFGNHFfWk8yMjB6a1c4R3NZUVFka3ViZ3ZNWWtBdTJwNERnOWt2T0Y4RkRCSGdEYWlaY0F1ZjFycVk0RjQ0S19Za09Fem0ycmItRWJkQW55SUdqSEN5YzdFek9hcjdLNXNkQkI5WEVNejl3MEY0MEVyWkZmbjVZUmQxNW5Qb2I3RmU4ZEtRSEx0Zk5TRWZKMW4xNFdFMXo4LXM1azNDb0ZRVkllTm1ZOFN5S0c1UzdQcl9QNDNHQ0RpS1d6TnViT0NVbVZmMWNMd3JKRjBzOTlrbG1NRG4xbVZn?oc=5",
-      "fecha": "2026-12-16T13:32:48+00:00",
-      "puntaje": 10.22,
+      "puntaje": 12.31,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -61,13 +47,27 @@
     },
     {
       "categoria": "Política y normas",
-      "titulo": "La ANT defiende el cierre del convenio que denunció el exdirector de la entidad y revisa 120 predios con 1.680 familias",
-      "resumen": "La ANT defiende el cierre del convenio que denunció el exdirector de la entidad y revisa 120 predios con 1.680 familias",
+      "titulo": "MinAgricultura pide a la CAS habilitar permisos para perforar pozos profundos en municipios golpeados por la sequía",
+      "resumen": "MinAgricultura pide a la CAS habilitar permisos para perforar pozos profundos en municipios golpeados por la sequía",
       "por_que": "Puede cambiar requisitos, apoyos o reglas que aplican a tu actividad.",
-      "fuente": "CAMBIO Colombia",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObGZOdllySmJvY0dIaTlrUklydDRFSmU1WXY3TG9XTTV0N1pWUG9wOVpZNzBOdmVnT1VZamZGNjc2dHVENDF4dWJ6Zjh3WWVmWmltRkRwWldUYmVZeTNIVFRDUmxod0V0aVRUNm1GZ2d5V3VGODNiYmc0Vk1GSjNxbkZheVJVYlFoeS1ZSzFZdEhYWW9pVnQzbEJsLVNGR3Z0YURKc0tXLXF1ajVXTGVnQkxGbW1yVWNmaTFQNlcxS01yWnN4WEhTWmEzUGk1bXdidTcyOFZRWTUzOElCY1AxSFZFOXYtSEhtczl6X1BDeFNTVWlyTlZqcEVSUkE?oc=5",
-      "fecha": "2026-12-16T17:57:13+00:00",
-      "puntaje": 9.44,
+      "fuente": "El Frente",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRzdBVW9lMTJlVUk1aDZtY2hSaVBic2UzUkFJZEZuR2ZlYmlzWG1xQjFkVzR3amYxd2E5WHFiMTBGa3l3cm9vaHR0cmRNVEJLVl9GRVJPSGI3aWljMGt0LWpxampXWnl1R1ZXQURVUzUxUEpjZmViaFBvRllKeW95SjZoNVdiTzhzZmQweWNJX0IzNE9YUzUzWXNXSHJubnByRThCdmtOX1VXWkdPcHEwcHI0c3JMOFJrc0hzS0FkbFl5bV9mYUZuclBpcUZrbDlDQUVpS0s2Yw?oc=5",
+      "fecha": "2026-12-16T21:06:05+00:00",
+      "puntaje": 11.84,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Sanidad",
+      "titulo": "¿Viaja con su mascota? El ICA actualizó las reglas",
+      "resumen": "¿Viaja con su mascota? El ICA actualizó las reglas",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "www.contextoganadero.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObHdpOG9HNGM3ejQ0SDlEakFmOUlGMlMzMXdFWmNGZFYwa0xPbU1kMVROMWVUWXAyRlE3cHFkWGNINUNoeG5KYkFqWHNKUTlhbks1Q21OYzYyZHV1dEZ3U0V1U1laNFBDX3d6bTNrT3lKWWZOUTcyRndNdTVZLWFkNHVHcmVkSE0yTTFuOHRzWUZqTGpL?oc=5",
+      "fecha": "2026-12-16T20:48:46+00:00",
+      "puntaje": 11.76,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
