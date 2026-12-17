@@ -1,0 +1,77 @@
+{
+  "servicio": "Agro en 5 · AGRODASIN",
+  "generado": "2026-12-17T09:38:48.810777+00:00",
+  "edicion": "2026-12-17",
+  "noticias": [
+    {
+      "categoria": "Sanidad",
+      "titulo": "El Niño en Ica podría causar pérdidas agrícolas del 20 %",
+      "resumen": "El Niño en Ica podría causar pérdidas agrícolas del 20 %",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "Revista Lombriz",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBackM5cnJHdWZBbTJaMkxDYTBBZzJ0ZkpPVUtsa0VXSmxWa0Rab0tycWZMR1piV2ZEX3BBX2RZZnBLbW5iaHBLdk94cURRU2NwaDdQak9ZOW5BREsxN0tZMlI0TWE3NTNzRTRTbUtpYzQyQTVtVXpjZkY0TnBNdw?oc=5",
+      "fecha": "2026-12-17T00:27:03+00:00",
+      "puntaje": 12.45,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Agro general",
+      "titulo": "ICA articula a sus equipos de frontera para blindar el campo en 2027 - Instituto Colombiano Agropecuario",
+      "resumen": "ICA articula a sus equipos de frontera para blindar el campo en 2027 - Instituto Colombiano Agropecuario",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "Instituto Colombiano Agropecuario - ICA",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wRjA1ajJXeUl5dmN4R0hva2RoQUkwWlVKZjRaME9PekpROFdvOVFaeUlGZWdFU2kwNEJidlRpWjdUOHVOanhrYjZKQ0pFaF9kX1kzakxKb2xOX3lkOFZtbDROU0ZVTHRIcEJWWENMT0JGdTA?oc=5",
+      "fecha": "2026-12-16T18:23:16+00:00",
+      "puntaje": 10.76,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Sanidad",
+      "titulo": "¿Viaja con su mascota? El ICA actualizó las reglas",
+      "resumen": "¿Viaja con su mascota? El ICA actualizó las reglas",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "CONtexto ganadero",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObHdpOG9HNGM3ejQ0SDlEakFmOUlGMlMzMXdFWmNGZFYwa0xPbU1kMVROMWVUWXAyRlE3cHFkWGNINUNoeG5KYkFqWHNKUTlhbks1Q21OYzYyZHV1dEZ3U0V1U1laNFBDX3d6bTNrT3lKWWZOUTcyRndNdTVZLWFkNHVHcmVkSE0yTTFuOHRzWUZqTGpL?oc=5",
+      "fecha": "2026-12-16T20:48:46+00:00",
+      "puntaje": 10.43,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "IDEAM alerta por incendios forestales y fuertes vientos en varios departamentos del Caribe colombiano",
+      "resumen": "IDEAM alerta por incendios forestales y fuertes vientos en varios departamentos del Caribe colombiano",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "LaVibrante.Com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSDQwYzRSVWNUOWlZMFZsZWp2c2FiSnRkcHgtLVdIV3c5M3FMbmZ2cXhKY2ZWVWJ3Z2hVVG5ZVVhIYVdMN2V4SmFpVGNBY3EtdklLVFhFTkRsbGhpWW1raGNxTkpydzFBQVdXbllmNGRlanZaSXVaRW9zdFZ4Zksta0otT3RFMDF2SmZjRHRBTVRqeWVJWFR4ZzNvUWFKdjE4cTk5VDZtNUJqM1NJSDc0OXJWbWpYS2lMWTAyQlA5Y1RHRGs?oc=5",
+      "fecha": "2026-12-16T08:26:51+00:00",
+      "puntaje": 10.0,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "Ideam reportó nuevos récords de temperatura en siete departamentos: varios municipios superaron los 38°C en medio del fenómeno de El Niño",
+      "resumen": "Ideam reportó nuevos récords de temperatura en siete departamentos: varios municipios superaron los 38°C en medio del fenómeno de El Niño",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "IFM Noticias",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQaWE1dW5PT3plS3VVb1FTMGMwNG9rWFB1X3lVcXN3YVNxQnozcmpCU1FEMkJ0WnNSQkhvYlJlN1pFVS1lZVpENXc2dllZdWMxcmhhQlJOTUZWMmJCaEY0WVJHRWt4ZWNSbjljY3pYRF9QRlB2Y0tQcTkxd1FuTDFsdFl1c3VWRmtWVWpkZ1FsNDl0ZHg3Mkt0N21naS0zUlJrWTY0NENWd0ZDY2xtQ2hnSkY5MnlRejVUamdfZFdTem1XVElMTTdoTVJSRXU4R0lDbmFuQzFzQXRoaGJqWlNHbmdxYTY3Slh5bUdRLS0teThGTmpOa3V0NEx1NjBQN2pleVVyZnZn?oc=5",
+      "fecha": "2026-12-16T21:39:21+00:00",
+      "puntaje": 9.67,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    }
+  ]
+}
