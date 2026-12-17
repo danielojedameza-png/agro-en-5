@@ -1,6 +1,6 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-17T16:28:50.108021+00:00",
+  "generado": "2026-12-17T16:41:27.448446+00:00",
   "edicion": "2026-12-17",
   "noticias": [
     {
@@ -11,7 +11,7 @@
       "fuente": "Instituto Colombiano Agropecuario - ICA",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWHdoSXg2d3hwRDM3ZFVpSVNvMkNjbkFjUG1sSWlfc3hXc3RJZnhiNm5PYTNXUzYtTXNUWEFKcktEMVpTYmRVamVVNXpSaHk4NHgyMmNsV0YwRGN6cnJaRnh4M1VaYzUwQUtDaXpHMk1TMFQtWGUzemJsNkRMWWlhRDJDdUNSWEx1MEE?oc=5",
       "fecha": "2026-12-17T13:48:04+00:00",
-      "puntaje": 14.26,
+      "puntaje": 14.2,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,7 +25,21 @@
       "fuente": "PortalNews \"Noticias & Actualidad 7/24\"",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT1Q2dVFhUnBkZlQ1YkNFeXpJaWdVT1ZLX0pZMFVyRVFzV2k4Vlg5WXVIRmwzZHdSMkxra1cyVVlubXZKczB3c3dkQ1dGZTBiVWxscWtCZXhlN2FmaG9pSVdxX2JqamZmbVJ3OThqTUxRUlZyMzZ6Yk1GdEZCdUlwZWlnUQ?oc=5",
       "fecha": "2026-12-17T15:20:42+00:00",
-      "puntaje": 12.68,
+      "puntaje": 12.63,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Mercados y precios",
+      "titulo": "Café Colombia Hoy: ¿Qué Mantiene el Precio Cerca de 270¢?",
+      "resumen": "Café Colombia Hoy: ¿Qué Mantiene el Precio Cerca de 270¢?",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "Daily Forex",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd3ZEaER2TGktNE1SUG1rLTNPb1hRcmItRFM5RFpicjh1SE5lOTg5ejdVaFhGN296RURvRFhYekhnT3FXd1E0a3I2VzBZUS1WSEh2dVVPWVJ4VW4tZzNtMmhhQTFrdU9uX2J4SjI3NTd3RHhPUE9LdkI1SnpaNUtvUzlVQVlVNG91ajN1QU5ib0ZSc2JEazI3czhORFN0aHMyeXQ4dXp1MTNlUjJDRnl2cVNseWlGaTdNcmNOX25NbGtyUU5FNVRydHpPb0VHb1dhLVE?oc=5",
+      "fecha": "2026-12-17T14:46:18+00:00",
+      "puntaje": 12.47,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -39,7 +53,7 @@
       "fuente": "LaVibrante.Com",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSDQwYzRSVWNUOWlZMFZsZWp2c2FiSnRkcHgtLVdIV3c5M3FMbmZ2cXhKY2ZWVWJ3Z2hVVG5ZVVhIYVdMN2V4SmFpVGNBY3EtdklLVFhFTkRsbGhpWW1raGNxTkpydzFBQVdXbllmNGRlanZaSXVaRW9zdFZ4Zksta0otT3RFMDF2SmZjRHRBTVRqeWVJWFR4ZzNvUWFKdjE4cTk5VDZtNUJqM1NJSDc0OXJWbWpYS2lMWTAyQlA5Y1RHRGs?oc=5",
       "fecha": "2026-12-16T18:01:45+00:00",
-      "puntaje": 10.76,
+      "puntaje": 10.71,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -53,21 +67,7 @@
       "fuente": "Revista Lombriz",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBackM5cnJHdWZBbTJaMkxDYTBBZzJ0ZkpPVUtsa0VXSmxWa0Rab0tycWZMR1piV2ZEX3BBX2RZZnBLbW5iaHBLdk94cURRU2NwaDdQak9ZOW5BREsxN0tZMlI0TWE3NTNzRTRTbUtpYzQyQTVtVXpjZkY0TnBNdw?oc=5",
       "fecha": "2026-12-17T00:27:03+00:00",
-      "puntaje": 10.55,
-      "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Pesca y acuicultura",
-      "titulo": "MinAgricultura destinará $25.000 millones para llevar riego a 1.600 hectáreas del sur del Atlántico",
-      "resumen": "MinAgricultura destinará $25.000 millones para llevar riego a 1.600 hectáreas del sur del Atlántico",
-      "por_que": "Afecta tu producción, tus vedas o tus ventas de pescado.",
-      "fuente": "IFM Noticias",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNnNQQkdmaEpQdHM0NERCcUdJWHZ5RkVGWEN4amdJaHIwbTFVVlhpYnlyZEtEUGJTbVNaWEE5VXBKcVJ0UVVycjQ5Y2JzQXVobnk4b0NIZ001c3NoV3dKLWFoMzFZMlFRdmhYai1ZbjhIYXlwZlRicnhDYjVMWWVRNHJ1N1lrNW9aODJObFRSNlA2bkVaeUpwcEdHQW45aUwxVktMazZOM3JlRkF4UUNwYU45YXM?oc=5",
-      "fecha": "2026-12-16T22:57:39+00:00",
-      "puntaje": 9.13,
+      "puntaje": 10.49,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
