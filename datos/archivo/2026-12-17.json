@@ -1,20 +1,20 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-17T16:41:27.448446+00:00",
+  "generado": "2026-12-17T21:09:04.490899+00:00",
   "edicion": "2026-12-17",
   "noticias": [
     {
-      "categoria": "Agro general",
-      "titulo": "ICA fortalece las Buenas Prácticas Agrícolas en el Guaviare mediante la formación de facilitadores - Instituto Colombiano Agropecuario",
-      "resumen": "ICA fortalece las Buenas Prácticas Agrícolas en el Guaviare mediante la formación de facilitadores - Instituto Colombiano Agropecuario",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Instituto Colombiano Agropecuario - ICA",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWHdoSXg2d3hwRDM3ZFVpSVNvMkNjbkFjUG1sSWlfc3hXc3RJZnhiNm5PYTNXUzYtTXNUWEFKcktEMVpTYmRVamVVNXpSaHk4NHgyMmNsV0YwRGN6cnJaRnh4M1VaYzUwQUtDaXpHMk1TMFQtWGUzemJsNkRMWWlhRDJDdUNSWEx1MEE?oc=5",
-      "fecha": "2026-12-17T13:48:04+00:00",
-      "puntaje": 14.2,
+      "categoria": "Crédito y convocatorias",
+      "titulo": "El DANE estimó que 20,6 % de los productores agropecuarios de Antioquia con información sobre crédito lo tuvo: mujeres, 11,3 %",
+      "resumen": "El DANE estimó que 20,6 % de los productores agropecuarios de Antioquia con información sobre crédito lo tuvo: mujeres, 11,3 %",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Mas Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80cnIwSTY2akNDUmRwenAwQnM4bUV0cnhHOThjZHU3OG1wcmlBZG0zeGdKUnd5VTlESmluU05LU0tybTFpc3AyWWpNeE4yUGN4d0ZTOGFtVTV2dw?oc=5",
+      "fecha": "2026-12-17T20:53:38+00:00",
+      "puntaje": 12.93,
       "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
       }
     },
     {
@@ -25,7 +25,7 @@
       "fuente": "PortalNews \"Noticias & Actualidad 7/24\"",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT1Q2dVFhUnBkZlQ1YkNFeXpJaWdVT1ZLX0pZMFVyRVFzV2k4Vlg5WXVIRmwzZHdSMkxra1cyVVlubXZKczB3c3dkQ1dGZTBiVWxscWtCZXhlN2FmaG9pSVdxX2JqamZmbVJ3OThqTUxRUlZyMzZ6Yk1GdEZCdUlwZWlnUQ?oc=5",
       "fecha": "2026-12-17T15:20:42+00:00",
-      "puntaje": 12.63,
+      "puntaje": 11.39,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -39,37 +39,37 @@
       "fuente": "Daily Forex",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd3ZEaER2TGktNE1SUG1rLTNPb1hRcmItRFM5RFpicjh1SE5lOTg5ejdVaFhGN296RURvRFhYekhnT3FXd1E0a3I2VzBZUS1WSEh2dVVPWVJ4VW4tZzNtMmhhQTFrdU9uX2J4SjI3NTd3RHhPUE9LdkI1SnpaNUtvUzlVQVlVNG91ajN1QU5ib0ZSc2JEazI3czhORFN0aHMyeXQ4dXp1MTNlUjJDRnl2cVNseWlGaTdNcmNOX25NbGtyUU5FNVRydHpPb0VHb1dhLVE?oc=5",
       "fecha": "2026-12-17T14:46:18+00:00",
-      "puntaje": 12.47,
+      "puntaje": 11.23,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
-      "categoria": "Clima",
-      "titulo": "IDEAM alerta por incendios forestales y fuertes vientos en varios departamentos del Caribe colombiano",
-      "resumen": "IDEAM alerta por incendios forestales y fuertes vientos en varios departamentos del Caribe colombiano",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "LaVibrante.Com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSDQwYzRSVWNUOWlZMFZsZWp2c2FiSnRkcHgtLVdIV3c5M3FMbmZ2cXhKY2ZWVWJ3Z2hVVG5ZVVhIYVdMN2V4SmFpVGNBY3EtdklLVFhFTkRsbGhpWW1raGNxTkpydzFBQVdXbllmNGRlanZaSXVaRW9zdFZ4Zksta0otT3RFMDF2SmZjRHRBTVRqeWVJWFR4ZzNvUWFKdjE4cTk5VDZtNUJqM1NJSDc0OXJWbWpYS2lMWTAyQlA5Y1RHRGs?oc=5",
-      "fecha": "2026-12-16T18:01:45+00:00",
-      "puntaje": 10.71,
+      "categoria": "Crédito y convocatorias",
+      "titulo": "El DANE estimó que el 9,2 % de los 2.060.221 productores agropecuarios cotizaba a pensión en 2023: entre las mujeres, 7,6 %",
+      "resumen": "El DANE estimó que el 9,2 % de los 2.060.221 productores agropecuarios cotizaba a pensión en 2023: entre las mujeres, 7,6 %",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Mas Colombia",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oNDA0X3JUYTVGVkVpZEFlemN0Y3EtWEc2SmxYQUdYZkg0SEVza290ZGo3R1JuTlZyWURrb1RyWENoYmVLNk11cXJOYW5tSHBZZVpibVFQWkFzbXNWNlBaazdKWEstQW43d09hdW4wQTBNbDBOMEE?oc=5",
+      "fecha": "2026-12-17T19:50:27+00:00",
+      "puntaje": 9.64,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
-      "categoria": "Sanidad",
-      "titulo": "El Niño en Ica podría causar pérdidas agrícolas del 20 %",
-      "resumen": "El Niño en Ica podría causar pérdidas agrícolas del 20 %",
-      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
-      "fuente": "Revista Lombriz",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBackM5cnJHdWZBbTJaMkxDYTBBZzJ0ZkpPVUtsa0VXSmxWa0Rab0tycWZMR1piV2ZEX3BBX2RZZnBLbW5iaHBLdk94cURRU2NwaDdQak9ZOW5BREsxN0tZMlI0TWE3NTNzRTRTbUtpYzQyQTVtVXpjZkY0TnBNdw?oc=5",
-      "fecha": "2026-12-17T00:27:03+00:00",
-      "puntaje": 10.49,
+      "categoria": "Agro general",
+      "titulo": "CUT rechaza acuerdo comercial con Estados Unidos y advierte riesgos para el agro y el empleo colombiano",
+      "resumen": "CUT rechaza acuerdo comercial con Estados Unidos y advierte riesgos para el agro y el empleo colombiano",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB6UXlrU3ZMdWF0RzJncURnU0hfOEYta0ZncktHVXFoaEdkRnQ3MjhBczZlUW5DZkVSTkcw?oc=5",
+      "fecha": "2026-12-17T19:41:57+00:00",
+      "puntaje": 9.6,
       "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     }
