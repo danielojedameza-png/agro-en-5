@@ -1,8 +1,36 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-17T21:09:04.490899+00:00",
+  "generado": "2026-12-18T01:26:40.150317+00:00",
   "edicion": "2026-12-17",
   "noticias": [
+    {
+      "categoria": "Clima",
+      "titulo": "IDEAM mantiene 41 alertas hidrológicas vigentes en distintas zonas de Colombia.",
+      "resumen": "IDEAM mantiene 41 alertas hidrológicas vigentes en distintas zonas de Colombia.",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Diario del Cauca",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNjdQNHVkSHU3Y0t6WVBNZ3ZzNkJ5U0lOQnhiandPMi1zTUdqbElNcW1Tcldha0QtVnJkVDNwRVM5TmE0eFg0TmdKdGt2eXdLVmZwVUZ1eFFsNmozWm96dG1TZksxVGV2MldaR3RYRWN2VFQwczZ1QXNWMC1MZ2xyR2J0cXh0ZVBzNXJrNzRKblRGYTN5YTBXUlNjRHhTQ09qVDVkN1d2Rkx0OVpOd040M2dvRlEyWVNZ?oc=5",
+      "fecha": "2026-12-17T23:22:12+00:00",
+      "puntaje": 12.42,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Crédito y convocatorias",
+      "titulo": "Finagro cierra la LEC Desarrollo Productivo, crédito subsidiado para productores: se agotaron los recursos 14 días antes",
+      "resumen": "Finagro cierra la LEC Desarrollo Productivo, crédito subsidiado para productores: se agotaron los recursos 14 días antes",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Mas Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40RHY0RjFVMTV6RnZFVktuZE1tam1QZ2dzYnFBOXBtdEgyM3VmOC1OeXdYakhuRVVSeWo0Wk5OZkxJRjNzazZMazdsM3JGXzByQ3JXbzJYY0J0dw?oc=5",
+      "fecha": "2026-12-17T23:15:20+00:00",
+      "puntaje": 12.39,
+      "herramienta": {
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
+      }
+    },
     {
       "categoria": "Crédito y convocatorias",
       "titulo": "El DANE estimó que 20,6 % de los productores agropecuarios de Antioquia con información sobre crédito lo tuvo: mujeres, 11,3 %",
@@ -11,10 +39,24 @@
       "fuente": "Mas Colombia",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80cnIwSTY2akNDUmRwenAwQnM4bUV0cnhHOThjZHU3OG1wcmlBZG0zeGdKUnd5VTlESmluU05LU0tybTFpc3AyWWpNeE4yUGN4d0ZTOGFtVTV2dw?oc=5",
       "fecha": "2026-12-17T20:53:38+00:00",
-      "puntaje": 12.93,
+      "puntaje": 11.74,
       "herramienta": {
         "texto": "Haz el diagnóstico gratuito de tu proyecto",
         "url": "https://www.agrodasin.org.co/diagnostico/"
+      }
+    },
+    {
+      "categoria": "Sanidad",
+      "titulo": "ICA declaró estado de emergencia sanitaria en el país por brote relacionado con conejos",
+      "resumen": "ICA declaró estado de emergencia sanitaria en el país por brote relacionado con conejos",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "Noticias RCN",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWUFRaU90d05EUDljOXpabUZDZHR0aGpBN25jbXNFR0o2a3FfVG5qNWlCbWFEelU2TUphWWpYUFM2ejdoWEp4QjM3N01HSzYwNmstWDZMQ0g0UE50RFVpSEF3a3lUZTJ1Um5yLXE3R0d0S1U4TFdRdTBfcmtBbk1ndENSY2hBb2lKTDBkMW83X1piSG80ZnNVYnNPZXluaW02TXhDdE1fRWVGU3dsOVBJNHhRRVRxWmxLcGN0WGhmVUtpNGxveXJhU2JCN3pCWWl6N3B3MTZ4VTDSAdgBQVVfeXFMUHNsdUJmelE5aU91UnlHYjNrNnZQN2lpSm81dWpoai1fS2NxaUk0bl8xNTFVcDNERjZDbFBLVnJDRTdfWmJNMzNscXBURzU4S1Q3aHBnc29zZ2lGNjNPMExSX05QeDZlWnU1a3RvTUd4bDBNVUhZVTF5Q1ZIX2REeDdaS1BzdmVjNWdZcnpWaTNzRHlCVjZtdXJma01tY3JOU29SYlgzdVg3NnNDSVljSFdVb090MVkybGFPUkttSnRyOHVZc1Yya2ppTS1HaWdweXdKWVNrQWc3?oc=5",
+      "fecha": "2026-12-17T21:21:02+00:00",
+      "puntaje": 10.86,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
@@ -25,49 +67,7 @@
       "fuente": "PortalNews \"Noticias & Actualidad 7/24\"",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT1Q2dVFhUnBkZlQ1YkNFeXpJaWdVT1ZLX0pZMFVyRVFzV2k4Vlg5WXVIRmwzZHdSMkxra1cyVVlubXZKczB3c3dkQ1dGZTBiVWxscWtCZXhlN2FmaG9pSVdxX2JqamZmbVJ3OThqTUxRUlZyMzZ6Yk1GdEZCdUlwZWlnUQ?oc=5",
       "fecha": "2026-12-17T15:20:42+00:00",
-      "puntaje": 11.39,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Mercados y precios",
-      "titulo": "Café Colombia Hoy: ¿Qué Mantiene el Precio Cerca de 270¢?",
-      "resumen": "Café Colombia Hoy: ¿Qué Mantiene el Precio Cerca de 270¢?",
-      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "Daily Forex",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd3ZEaER2TGktNE1SUG1rLTNPb1hRcmItRFM5RFpicjh1SE5lOTg5ejdVaFhGN296RURvRFhYekhnT3FXd1E0a3I2VzBZUS1WSEh2dVVPWVJ4VW4tZzNtMmhhQTFrdU9uX2J4SjI3NTd3RHhPUE9LdkI1SnpaNUtvUzlVQVlVNG91ajN1QU5ib0ZSc2JEazI3czhORFN0aHMyeXQ4dXp1MTNlUjJDRnl2cVNseWlGaTdNcmNOX25NbGtyUU5FNVRydHpPb0VHb1dhLVE?oc=5",
-      "fecha": "2026-12-17T14:46:18+00:00",
-      "puntaje": 11.23,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "El DANE estimó que el 9,2 % de los 2.060.221 productores agropecuarios cotizaba a pensión en 2023: entre las mujeres, 7,6 %",
-      "resumen": "El DANE estimó que el 9,2 % de los 2.060.221 productores agropecuarios cotizaba a pensión en 2023: entre las mujeres, 7,6 %",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "Mas Colombia",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oNDA0X3JUYTVGVkVpZEFlemN0Y3EtWEc2SmxYQUdYZkg0SEVza290ZGo3R1JuTlZyWURrb1RyWENoYmVLNk11cXJOYW5tSHBZZVpibVFQWkFzbXNWNlBaazdKWEstQW43d09hdW4wQTBNbDBOMEE?oc=5",
-      "fecha": "2026-12-17T19:50:27+00:00",
-      "puntaje": 9.64,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "CUT rechaza acuerdo comercial con Estados Unidos y advierte riesgos para el agro y el empleo colombiano",
-      "resumen": "CUT rechaza acuerdo comercial con Estados Unidos y advierte riesgos para el agro y el empleo colombiano",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB6UXlrU3ZMdWF0RzJncURnU0hfOEYta0ZncktHVXFoaEdkRnQ3MjhBczZlUW5DZkVSTkcw?oc=5",
-      "fecha": "2026-12-17T19:41:57+00:00",
-      "puntaje": 9.6,
+      "puntaje": 10.19,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
