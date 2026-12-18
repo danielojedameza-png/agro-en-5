@@ -1,0 +1,77 @@
+{
+  "servicio": "Agro en 5 · AGRODASIN",
+  "generado": "2026-12-18T08:04:46.286491+00:00",
+  "edicion": "2026-12-18",
+  "noticias": [
+    {
+      "categoria": "Clima",
+      "titulo": "IDEAM mantiene 41 alertas hidrológicas vigentes en distintas zonas de Colombia.",
+      "resumen": "IDEAM mantiene 41 alertas hidrológicas vigentes en distintas zonas de Colombia.",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Diario del Cauca",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNjdQNHVkSHU3Y0t6WVBNZ3ZzNkJ5U0lOQnhiandPMi1zTUdqbElNcW1Tcldha0QtVnJkVDNwRVM5TmE0eFg0TmdKdGt2eXdLVmZwVUZ1eFFsNmozWm96dG1TZksxVGV2MldaR3RYRWN2VFQwczZ1QXNWMC1MZ2xyR2J0cXh0ZVBzNXJrNzRKblRGYTN5YTBXUlNjRHhTQ09qVDVkN1d2Rkx0OVpOd040M2dvRlEyWVNZ?oc=5",
+      "fecha": "2026-12-17T23:22:12+00:00",
+      "puntaje": 10.58,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Crédito y convocatorias",
+      "titulo": "Finagro cierra la LEC Desarrollo Productivo, crédito subsidiado para productores: se agotaron los recursos 14 días antes",
+      "resumen": "Finagro cierra la LEC Desarrollo Productivo, crédito subsidiado para productores: se agotaron los recursos 14 días antes",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Mas Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40RHY0RjFVMTV6RnZFVktuZE1tam1QZ2dzYnFBOXBtdEgyM3VmOC1OeXdYakhuRVVSeWo0Wk5OZkxJRjNzazZMazdsM3JGXzByQ3JXbzJYY0J0dw?oc=5",
+      "fecha": "2026-12-17T23:15:20+00:00",
+      "puntaje": 10.55,
+      "herramienta": {
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
+      }
+    },
+    {
+      "categoria": "Crédito y convocatorias",
+      "titulo": "El DANE estimó que 20,6 % de los productores agropecuarios de Antioquia con información sobre crédito lo tuvo: mujeres, 11,3 %",
+      "resumen": "El DANE estimó que 20,6 % de los productores agropecuarios de Antioquia con información sobre crédito lo tuvo: mujeres, 11,3 %",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Mas Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80cnIwSTY2akNDUmRwenAwQnM4bUV0cnhHOThjZHU3OG1wcmlBZG0zeGdKUnd5VTlESmluU05LU0tybTFpc3AyWWpNeE4yUGN4d0ZTOGFtVTV2dw?oc=5",
+      "fecha": "2026-12-17T20:53:38+00:00",
+      "puntaje": 9.89,
+      "herramienta": {
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
+      }
+    },
+    {
+      "categoria": "Agro general",
+      "titulo": "Fedearroz rechaza acelerar desgravación del arroz en TLC con EE. UU.",
+      "resumen": "Fedearroz rechaza acelerar desgravación del arroz en TLC con EE. UU.",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "areacucuta.com",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQN2pCSWpTdDV5TERxazNPb3dDQnU1NERNMmZKbWtjUHB6cHJLUEs0dTV1eHdDeFlaVC1iY3BURWdKcDFBYjduSkNDM3ItR3RqU1pRdGUwZENITWh6T2RFZTdlT3c3cHJzX2FTMnlxb2toelIwWTVuc0Fqd0NjX3ppOElYOGNvRkRKaHE5SzRBRXBWWERNSnhSZUtIN216aG1KNFNid3hJZDE0bkpkejRpQTlqVlFwYTVUZmNENWtMcTNtQXk0d1BYdU1xaExBRzYtWnFiRDhzb3NWcUdaemVWenJNUlE?oc=5",
+      "fecha": "2026-12-18T06:02:46+00:00",
+      "puntaje": 9.44,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Sanidad",
+      "titulo": "ICA declaró estado de emergencia sanitaria en el país por brote relacionado con conejos",
+      "resumen": "ICA declaró estado de emergencia sanitaria en el país por brote relacionado con conejos",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "Noticias RCN",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWUFRaU90d05EUDljOXpabUZDZHR0aGpBN25jbXNFR0o2a3FfVG5qNWlCbWFEelU2TUphWWpYUFM2ejdoWEp4QjM3N01HSzYwNmstWDZMQ0g0UE50RFVpSEF3a3lUZTJ1Um5yLXE3R0d0S1U4TFdRdTBfcmtBbk1ndENSY2hBb2lKTDBkMW83X1piSG80ZnNVYnNPZXluaW02TXhDdE1fRWVGU3dsOVBJNHhRRVRxWmxLcGN0WGhmVUtpNGxveXJhU2JCN3pCWWl6N3B3MTZ4VTDSAdgBQVVfeXFMUHNsdUJmelE5aU91UnlHYjNrNnZQN2lpSm81dWpoai1fS2NxaUk0bl8xNTFVcDNERjZDbFBLVnJDRTdfWmJNMzNscXBURzU4S1Q3aHBnc29zZ2lGNjNPMExSX05QeDZlWnU1a3RvTUd4bDBNVUhZVTF5Q1ZIX2REeDdaS1BzdmVjNWdZcnpWaTNzRHlCVjZtdXJma01tY3JOU29SYlgzdVg3NnNDSVljSFdVb090MVkybGFPUkttSnRyOHVZc1Yya2ppTS1HaWdweXdKWVNrQWc3?oc=5",
+      "fecha": "2026-12-17T21:21:02+00:00",
+      "puntaje": 9.02,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    }
+  ]
+}

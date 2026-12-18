@@ -1,7 +1,7 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-18T01:26:40.150317+00:00",
-  "edicion": "2026-12-17",
+  "generado": "2026-12-18T08:04:46.286491+00:00",
+  "edicion": "2026-12-18",
   "noticias": [
     {
       "categoria": "Clima",
@@ -11,7 +11,7 @@
       "fuente": "Diario del Cauca",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNjdQNHVkSHU3Y0t6WVBNZ3ZzNkJ5U0lOQnhiandPMi1zTUdqbElNcW1Tcldha0QtVnJkVDNwRVM5TmE0eFg0TmdKdGt2eXdLVmZwVUZ1eFFsNmozWm96dG1TZksxVGV2MldaR3RYRWN2VFQwczZ1QXNWMC1MZ2xyR2J0cXh0ZVBzNXJrNzRKblRGYTN5YTBXUlNjRHhTQ09qVDVkN1d2Rkx0OVpOd040M2dvRlEyWVNZ?oc=5",
       "fecha": "2026-12-17T23:22:12+00:00",
-      "puntaje": 12.42,
+      "puntaje": 10.58,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,7 +25,7 @@
       "fuente": "Mas Colombia",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40RHY0RjFVMTV6RnZFVktuZE1tam1QZ2dzYnFBOXBtdEgyM3VmOC1OeXdYakhuRVVSeWo0Wk5OZkxJRjNzazZMazdsM3JGXzByQ3JXbzJYY0J0dw?oc=5",
       "fecha": "2026-12-17T23:15:20+00:00",
-      "puntaje": 12.39,
+      "puntaje": 10.55,
       "herramienta": {
         "texto": "Haz el diagnóstico gratuito de tu proyecto",
         "url": "https://www.agrodasin.org.co/diagnostico/"
@@ -39,10 +39,24 @@
       "fuente": "Mas Colombia",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80cnIwSTY2akNDUmRwenAwQnM4bUV0cnhHOThjZHU3OG1wcmlBZG0zeGdKUnd5VTlESmluU05LU0tybTFpc3AyWWpNeE4yUGN4d0ZTOGFtVTV2dw?oc=5",
       "fecha": "2026-12-17T20:53:38+00:00",
-      "puntaje": 11.74,
+      "puntaje": 9.89,
       "herramienta": {
         "texto": "Haz el diagnóstico gratuito de tu proyecto",
         "url": "https://www.agrodasin.org.co/diagnostico/"
+      }
+    },
+    {
+      "categoria": "Agro general",
+      "titulo": "Fedearroz rechaza acelerar desgravación del arroz en TLC con EE. UU.",
+      "resumen": "Fedearroz rechaza acelerar desgravación del arroz en TLC con EE. UU.",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "areacucuta.com",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQN2pCSWpTdDV5TERxazNPb3dDQnU1NERNMmZKbWtjUHB6cHJLUEs0dTV1eHdDeFlaVC1iY3BURWdKcDFBYjduSkNDM3ItR3RqU1pRdGUwZENITWh6T2RFZTdlT3c3cHJzX2FTMnlxb2toelIwWTVuc0Fqd0NjX3ppOElYOGNvRkRKaHE5SzRBRXBWWERNSnhSZUtIN216aG1KNFNid3hJZDE0bkpkejRpQTlqVlFwYTVUZmNENWtMcTNtQXk0d1BYdU1xaExBRzYtWnFiRDhzb3NWcUdaemVWenJNUlE?oc=5",
+      "fecha": "2026-12-18T06:02:46+00:00",
+      "puntaje": 9.44,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
@@ -53,21 +67,7 @@
       "fuente": "Noticias RCN",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWUFRaU90d05EUDljOXpabUZDZHR0aGpBN25jbXNFR0o2a3FfVG5qNWlCbWFEelU2TUphWWpYUFM2ejdoWEp4QjM3N01HSzYwNmstWDZMQ0g0UE50RFVpSEF3a3lUZTJ1Um5yLXE3R0d0S1U4TFdRdTBfcmtBbk1ndENSY2hBb2lKTDBkMW83X1piSG80ZnNVYnNPZXluaW02TXhDdE1fRWVGU3dsOVBJNHhRRVRxWmxLcGN0WGhmVUtpNGxveXJhU2JCN3pCWWl6N3B3MTZ4VTDSAdgBQVVfeXFMUHNsdUJmelE5aU91UnlHYjNrNnZQN2lpSm81dWpoai1fS2NxaUk0bl8xNTFVcDNERjZDbFBLVnJDRTdfWmJNMzNscXBURzU4S1Q3aHBnc29zZ2lGNjNPMExSX05QeDZlWnU1a3RvTUd4bDBNVUhZVTF5Q1ZIX2REeDdaS1BzdmVjNWdZcnpWaTNzRHlCVjZtdXJma01tY3JOU29SYlgzdVg3NnNDSVljSFdVb090MVkybGFPUkttSnRyOHVZc1Yya2ppTS1HaWdweXdKWVNrQWc3?oc=5",
       "fecha": "2026-12-17T21:21:02+00:00",
-      "puntaje": 10.86,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "¿Sacrificarán al campo colombiano? El acuerdo con Estados Unidos que pone en alerta al arroz, pollo y leche",
-      "resumen": "¿Sacrificarán al campo colombiano? El acuerdo con Estados Unidos que pone en alerta al arroz, pollo y leche",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "PortalNews \"Noticias & Actualidad 7/24\"",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT1Q2dVFhUnBkZlQ1YkNFeXpJaWdVT1ZLX0pZMFVyRVFzV2k4Vlg5WXVIRmwzZHdSMkxra1cyVVlubXZKczB3c3dkQ1dGZTBiVWxscWtCZXhlN2FmaG9pSVdxX2JqamZmbVJ3OThqTUxRUlZyMzZ6Yk1GdEZCdUlwZWlnUQ?oc=5",
-      "fecha": "2026-12-17T15:20:42+00:00",
-      "puntaje": 10.19,
+      "puntaje": 9.02,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
