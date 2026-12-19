@@ -1,6 +1,6 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-19T19:46:16.485698+00:00",
+  "generado": "2026-12-19T22:57:38.979442+00:00",
   "edicion": "2026-12-19",
   "noticias": [
     {
@@ -11,7 +11,7 @@
       "fuente": "Portafolio.co",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWUtvQ3JWcVFDOHE2YnR0X1pmX0ZRcXkxaHZXRy0zV2JtWVIyc0tOYVRJMTFPWTFQck9MYWRiVDdQQk5CQWVTQmlXOVZyVHVVbEJ4aG8xLWFSRjB0UUpvOW1UYVhVa2o2TmdWTFJGdGJ1R0ZDRU9lOV9WVVRBVnZHbjZBYVVaXzZzQTM2RlExUUpacHVPbTZySng5VGVZTzBHZDlXWjJob0VtU09MZFBMSTBEeGZiblNMbjJrRUVQa0JZeWhCRk5PWUo3cElNREZ5aTNCTlBBOGRpV2lRYnR4X1pyMNIB6AFBVV95cUxNZUxrYlBkLWdfWWhDUVh5VjdNZE5KRnh1VG9wNmdSdnY4U2hjZEhnaTNOMXhPWVRMd2xoMVQ2NzYtYzM1SC1JN3UxN2ZaY3pzT2NxbXFxX3VqRGlQenJKUUZZa1NsYUVvaldwX2lQbWEtdGdvWV9nUjJ4cmJBcjJPMk1CZkR2amxnbjhaMXlBMmxHcHdFR3B4Z1pfMzdJTWhIeFBrdmJCQlBJV01BVjZZb2F0dy1mY0phQzBYcExlU1FYbjFuV0hnY2NYMlc5NE5mbmlQWjBBb1ZwcjZzRk1qcmFBLXI4SWlz?oc=5",
       "fecha": "2026-12-19T19:19:19+00:00",
-      "puntaje": 11.88,
+      "puntaje": 10.99,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,7 +25,7 @@
       "fuente": "Estrella Digital Colombia",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKaEJWWWhKaUppbkFNWXN0dS1jbHBvd1hJLUNFazlmZjRZd1JvaEdtazdKcWo1dDl5YXBJdVU3eHZWOHZodDdpXzdmeExfV3hyMW52M2FMZ3BZcmdnVFlqdmZyYVJkWWotY3EtM2NYNmVFQ3dCd1A3c2RtQQ?oc=5",
       "fecha": "2026-12-19T12:24:11+00:00",
-      "puntaje": 9.95,
+      "puntaje": 9.07,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -33,13 +33,13 @@
     },
     {
       "categoria": "Agro general",
-      "titulo": "Mercados Campesinos en Bogotá: fechas, horarios y puntos",
-      "resumen": "Mercados Campesinos en Bogotá: fechas, horarios y puntos",
+      "titulo": "Acuerdo comercial con EE. UU. divide a los gremios del agro colombiano",
+      "resumen": "Acuerdo comercial con EE. UU. divide a los gremios del agro colombiano",
       "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
       "fuente": "Kienyke",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSy1SaVZPVWRZeFpjdVpOTmQ3WUtoZnVkMFd4MWYyUXV4LVRvYjBHQ2o1UzFITWV5RFBoaUloU3JHZTRPTWNHR19pajB6UTQyZGxlSUJPX1pma2FINkJuNEVmaVhrLTM3SXRpOGViSHVoZ3otbGhodDk3VHhKdnN0SHZLVVNaaWZRbFZGUGV1QQ?oc=5",
-      "fecha": "2026-12-19T17:17:22+00:00",
-      "puntaje": 9.31,
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX196cVdEWFZWa0tRbDh5LVVHNm16c0xSbEZwNDZXdURHV2ZNeXNKeXNJRnpUNG5IenhGYk1tbzJPM001d0RnNU5DVUFaUGVoUURoc19QQUcyWXNhbmVGZnZibkFYdjFjZS1QcFc4a1ozQWJzbVlZb3Fkc25XR2dKMDNFSUxGaDctYXRrYQ?oc=5",
+      "fecha": "2026-12-19T15:55:10+00:00",
+      "puntaje": 8.04,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -53,7 +53,7 @@
       "fuente": "Noticias",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMV9kLWZfWUJUdDlxdnNxMW9JY013cmZmenpnd3NiSzg5QU50dUhDRE42QzBiUjVmMW1jMkNUYngzU1pVSkZjN2pmNXJhOF8xZkJfZnJmRV90RFRSaFZPWkhJUWZMa2dYc1pxUDE2TWxlZkRQVkVWRHRETVpLWUZ0NXdZM01wemlPd3FMbVE5ZUZYOUEzdFE?oc=5",
       "fecha": "2026-12-18T12:46:20+00:00",
-      "puntaje": 7.39,
+      "puntaje": 6.5,
       "herramienta": {
         "texto": "Haz el diagnóstico gratuito de tu proyecto",
         "url": "https://www.agrodasin.org.co/diagnostico/"
@@ -67,7 +67,7 @@
       "fuente": "Instituto Colombiano Agropecuario - ICA",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjdxYUFKR3hTaVlkdFZXeExHamhBc1lOcEswMTEtUFJEMlFoWnpPSTNmZm95Qll1SnEwWlpfOHpuZDF3d2hmZDJjSUIzX2JxbEhRUElaaGl1ZmpESm0xSnk5eWYteUVlTk5IN0tEa1U4OVlxclhTN1I4UGU2YUpFTy1TUDdoRE5Gb3c?oc=5",
       "fecha": "2026-12-18T14:04:47+00:00",
-      "puntaje": 6.75,
+      "puntaje": 5.87,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
