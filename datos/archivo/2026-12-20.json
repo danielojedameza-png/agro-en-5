@@ -1,17 +1,31 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-20T15:43:02.742429+00:00",
+  "generado": "2026-12-20T19:15:58.743784+00:00",
   "edicion": "2026-12-20",
   "noticias": [
     {
-      "categoria": "Clima",
-      "titulo": "Colombia alcanza temperaturas de 42,2 °C y rompe 53 récords de calor en diciembre, alerta el Ideam",
-      "resumen": "Colombia alcanza temperaturas de 42,2 °C y rompe 53 récords de calor en diciembre, alerta el Ideam",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZWo5eXVYOU9zbGpaWmVQNWkzX3Ayc3ZPODFMQ1ctendzWi1tRTZNa0JmYm1aQlljS3hkQi1GWFM5X3IzR2VxLUtkVC1JakV4dTM4cjRSZ214V2NNRS1nekFBN0tDM3BzZ2loZjBsM1B5dnZRQ2t4VGZsb19hdVFoVnE5Q1JvMjl6REJ6Q0Y1SHNyMVVrTl9IVUxxLXo2MUZiS0ZId2xPZmlxM1ZaUHZZWmY4QzZPejhBcjBuLXZwakJDRFM3NUVJdVhnT19Cd0xobTN0aXVmQdIB8gFBVV95cUxNOGg2RVRUdV82RVpfanA5RW14ZHk2aWczLTFXMDV3WmRmclJoT0NXVWRCa2s2RkdTYnQ1a2trTDFpdlpEYm10NzVuTGdJanFOdDRqQmRuQjVuY0tURVNjQjVwRy05WS1GWkxROFQ4bkZvZThNRlduOWRQNHYyNHlBNlF2ZXpYRW5pVWRKX2JBMHkwMGNBOHdKNHZxUFRNUUJ1aVBJUDJTQ2d5QlNEcGk4M3poZXM1cFRGaWg3bjg4bkZoVkkwY2RsQUwzX2RVS0o4d1ZyWHlneElxckxFTFJrMTJDdGc4WkhoNFowTmxNM09yQQ?oc=5",
-      "fecha": "2026-12-20T03:55:00+00:00",
-      "puntaje": 9.72,
+      "categoria": "Agro general",
+      "titulo": "Elder Dayán cerró Agro Bolívar 2026 en Arjona: el anuncio de Yamil Arana para 2027",
+      "resumen": "Elder Dayán cerró Agro Bolívar 2026 en Arjona: el anuncio de Yamil Arana para 2027",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "PrimerTiempo.CO",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ29BQUx2ZnZ0NFg1bVRWMEQ1WldOcUpjMkdLZC1PaTg2bjRLVE1GNjlHS1g2VHRKV2hISXAwT255cVBaSnFnRUR6MXBTTDlYYWFkdl9ySkcwWXRzX2RFQmlkVlFsNURWcHMxdUduOERpbEVOdWtmQjZJaTFQeUJTR2lUTlJCUEFOVi1hamdGdUlxNy1VMWM5N05xWFR2dzgtT1R3aXgtd3N5SG5iaUZJRzBqTG5rZw?oc=5",
+      "fecha": "2026-12-20T17:40:11+00:00",
+      "puntaje": 13.56,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Mercados y precios",
+      "titulo": "Carga de arroz de EE. UU. llegaría $13.000 más barata que la colombiana, calcula Minagricultura ante cambios al TLC",
+      "resumen": "Carga de arroz de EE. UU. llegaría $13.000 más barata que la colombiana, calcula Minagricultura ante cambios al TLC",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "Portafolio.co",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQ2dFeGI5T3hrTUpNODJIUGtIRGllelpacUR4eFZFbW5Ec2Zuc183WTl3cDNmc0wzYXhVQm5IdU04eDJxd0QzOE9PZTVpT2hyYkdRc1laOG1pM1U3b3JzNUM3amZVbHN2LWRER1FQQVQyckNlSGg2b0ZCSDRKRWlzek44Z0xZa1RuMjJDbkVVMkJsSzVISF9sdzRVbTRfR19xYndVMVUtZ3VKUUNpT3FrbDIzUW1xQWFiajdvck83YndIaVUyLVBMd0J6YnJ4UnpqdUgwNmhQSmw2aERmZUFoWEZDUmh0WGZwWGVTZnZwWdIB9AFBVV95cUxPdFJBVTlPM0g2VzZvaVhuVWhTWHRWMjNhRmVyWk5kR2NCZ1ZoVU9IRkNSem1hcjU4UlFEQVotS1NzWFpsOXdwNGRKdHRtYklyRmFaNFpVR3dhQ2RDVC1EcldRYXRWY2c1THRDQ1hYZHZaUDBPS0FvaVJ5T2ZIR1VKTkpKR09CSTdaTUVyaElGUkhwV092V21XS1E4Ql9ySU1ycU5CRjZFTTN1ZlhKbWx0U2ZsRDItTWN2OHNYZEFzVnQwZzNzajhWdTJ6bE94SWlfR3Y2RDMwZXQ4NFhwNWdUM2ZwcjNWcGNDQV82NnJsdmF5QjRk?oc=5",
+      "fecha": "2026-12-20T19:05:22+00:00",
+      "puntaje": 11.95,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,21 +39,7 @@
       "fuente": "CAMBIO Colombia",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMWk0Q05hSkcxYzFlWnRTNkhxNGUxU3Nwcm53NjRXTVhadjdGNXM5VjNGY3RVckZvMTlSQWR6dWl2UkFoMXQwNE9nTXpUVTFEdjZtOV9TVUFXdENhd2JOaU1VZDhSTGpUcVlpYmtuN2tBeW5mdjBBOEplYWhxSnJvM2YyeW1pMjl2WjFEbVd6cnhGM0k?oc=5",
       "fecha": "2026-12-20T08:30:00+00:00",
-      "puntaje": 8.0,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "Colombia es el segundo productor de açaí del mundo: su participación en un mercado de US$1.900 millones",
-      "resumen": "Colombia es el segundo productor de açaí del mundo: su participación en un mercado de US$1.900 millones",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Portafolio.co",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWUtvQ3JWcVFDOHE2YnR0X1pmX0ZRcXkxaHZXRy0zV2JtWVIyc0tOYVRJMTFPWTFQck9MYWRiVDdQQk5CQWVTQmlXOVZyVHVVbEJ4aG8xLWFSRjB0UUpvOW1UYVhVa2o2TmdWTFJGdGJ1R0ZDRU9lOV9WVVRBVnZHbjZBYVVaXzZzQTM2RlExUUpacHVPbTZySng5VGVZTzBHZDlXWjJob0VtU09MZFBMSTBEeGZiblNMbjJrRUVQa0JZeWhCRk5PWUo3cElNREZ5aTNCTlBBOGRpV2lRYnR4X1pyMNIB6AFBVV95cUxNZUxrYlBkLWdfWWhDUVh5VjdNZE5KRnh1VG9wNmdSdnY4U2hjZEhnaTNOMXhPWVRMd2xoMVQ2NzYtYzM1SC1JN3UxN2ZaY3pzT2NxbXFxX3VqRGlQenJKUUZZa1NsYUVvaldwX2lQbWEtdGdvWV9nUjJ4cmJBcjJPMk1CZkR2amxnbjhaMXlBMmxHcHdFR3B4Z1pfMzdJTWhIeFBrdmJCQlBJV01BVjZZb2F0dy1mY0phQzBYcExlU1FYbjFuV0hnY2NYMlc5NE5mbmlQWjBBb1ZwcjZzRk1qcmFBLXI4SWlz?oc=5",
-      "fecha": "2026-12-19T19:19:19+00:00",
-      "puntaje": 6.33,
+      "puntaje": 7.01,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -53,23 +53,9 @@
       "fuente": "La FM",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONXM2alFwTXhiU2xNT0M5ZEFoVFJUVXBramVzc1F2cHZWa0hwQ2ctV0lxUW5sZmlmWHBES2U4cGxqZkNFd1plNXRWYVMtSDQtSmFXM25FVTI1bUhrRVVPWGNwbW9fV09KbEZUVjRJcWJZb2ZFclhWc2VHanFaZ1pqaEFzWUxicEw5Y18xMTRPRXdSdDlCVDNKTUpwOHF1SzRreEZhTEk2VnFKYXpBckQ3UFBlSUpCc25mek5mMXlUS2R4b0RzU2NibdIByAFBVV95cUxQbUN1bGxzT0ZheGN0SnlmTGRwVEJuemZuV19lLXNkTTZyODZkRWJFSTFlV3Z1WFRWUVhMMHlnWERUdjZmQ2xjdjhxT01VdzQzb2RVVWNFaG11SkIwbEdjaXpXNXNpZWtNTDVPRzEyblkwUTY3T1plSkVPTlI2R0FHRGZNcUI3WlJURnZWWXVVdW4tY0hsdnJTYk9LRFZ2OW5KampVZU85THpjLVN0N1dqUHNVMUZrOEt0MjZTc0doSHgyOTZ3Vm1yYQ?oc=5",
       "fecha": "2026-12-20T00:20:08+00:00",
-      "puntaje": 5.73,
+      "puntaje": 4.74,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "Clima en Colombia: pronóstico del Ideam y lluvias hoy",
-      "resumen": "Clima en Colombia: pronóstico del Ideam y lluvias hoy",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "Estrella Digital Colombia",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKaEJWWWhKaUppbkFNWXN0dS1jbHBvd1hJLUNFazlmZjRZd1JvaEdtazdKcWo1dDl5YXBJdVU3eHZWOHZodDdpXzdmeExfV3hyMW52M2FMZ3BZcmdnVFlqdmZyYVJkWWotY3EtM2NYNmVFQ3dCd1A3c2RtQQ?oc=5",
-      "fecha": "2026-12-19T12:24:11+00:00",
-      "puntaje": 4.41,
-      "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     }
