@@ -1,6 +1,6 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-20T19:15:58.743784+00:00",
+  "generado": "2026-12-20T23:26:12.073692+00:00",
   "edicion": "2026-12-20",
   "noticias": [
     {
@@ -11,7 +11,7 @@
       "fuente": "PrimerTiempo.CO",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ29BQUx2ZnZ0NFg1bVRWMEQ1WldOcUpjMkdLZC1PaTg2bjRLVE1GNjlHS1g2VHRKV2hISXAwT255cVBaSnFnRUR6MXBTTDlYYWFkdl9ySkcwWXRzX2RFQmlkVlFsNURWcHMxdUduOERpbEVOdWtmQjZJaTFQeUJTR2lUTlJCUEFOVi1hamdGdUlxNy1VMWM5N05xWFR2dzgtT1R3aXgtd3N5SG5iaUZJRzBqTG5rZw?oc=5",
       "fecha": "2026-12-20T17:40:11+00:00",
-      "puntaje": 13.56,
+      "puntaje": 12.4,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,7 +25,7 @@
       "fuente": "Portafolio.co",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQ2dFeGI5T3hrTUpNODJIUGtIRGllelpacUR4eFZFbW5Ec2Zuc183WTl3cDNmc0wzYXhVQm5IdU04eDJxd0QzOE9PZTVpT2hyYkdRc1laOG1pM1U3b3JzNUM3amZVbHN2LWRER1FQQVQyckNlSGg2b0ZCSDRKRWlzek44Z0xZa1RuMjJDbkVVMkJsSzVISF9sdzRVbTRfR19xYndVMVUtZ3VKUUNpT3FrbDIzUW1xQWFiajdvck83YndIaVUyLVBMd0J6YnJ4UnpqdUgwNmhQSmw2aERmZUFoWEZDUmh0WGZwWGVTZnZwWdIB9AFBVV95cUxPdFJBVTlPM0g2VzZvaVhuVWhTWHRWMjNhRmVyWk5kR2NCZ1ZoVU9IRkNSem1hcjU4UlFEQVotS1NzWFpsOXdwNGRKdHRtYklyRmFaNFpVR3dhQ2RDVC1EcldRYXRWY2c1THRDQ1hYZHZaUDBPS0FvaVJ5T2ZIR1VKTkpKR09CSTdaTUVyaElGUkhwV092V21XS1E4Ql9ySU1ycU5CRjZFTTN1ZlhKbWx0U2ZsRDItTWN2OHNYZEFzVnQwZzNzajhWdTJ6bE94SWlfR3Y2RDMwZXQ4NFhwNWdUM2ZwcjNWcGNDQV82NnJsdmF5QjRk?oc=5",
       "fecha": "2026-12-20T19:05:22+00:00",
-      "puntaje": 11.95,
+      "puntaje": 10.79,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -33,13 +33,13 @@
     },
     {
       "categoria": "Agro general",
-      "titulo": "El acuerdo comercial entre Colombia y Estados Unidos: los compromisos que inquietan al agro nacional",
-      "resumen": "El acuerdo comercial entre Colombia y Estados Unidos: los compromisos que inquietan al agro nacional",
+      "titulo": "Bogotá impulsa a más de 130 emprendimientos y productores ca",
+      "resumen": "Bogotá impulsa a más de 130 emprendimientos y productores ca",
       "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "CAMBIO Colombia",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMWk0Q05hSkcxYzFlWnRTNkhxNGUxU3Nwcm53NjRXTVhadjdGNXM5VjNGY3RVckZvMTlSQWR6dWl2UkFoMXQwNE9nTXpUVTFEdjZtOV9TVUFXdENhd2JOaU1VZDhSTGpUcVlpYmtuN2tBeW5mdjBBOEplYWhxSnJvM2YyeW1pMjl2WjFEbVd6cnhGM0k?oc=5",
-      "fecha": "2026-12-20T08:30:00+00:00",
-      "puntaje": 7.01,
+      "fuente": "Diario del Sur",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPREh5akY0UHRIdGtlU0w5T1Jra2M5WHRSVk1wd1NyYW1PcDFGSU1OWGp1cXphcTNZbGJ5MXNKc1UwRkRoWGVtanc1QlVrYlVXa1dpUlJnejNHOHJNdXdJQXZ5QUxwcHV4bFNzZkRqVHNoNDJoQzgta1pZaHJsUzJlbU5JWlRNY2U4UEF0WDhUelRkRGlzdXFENmVleEpVSW1teVFKMkhjekxaTGN5Znc?oc=5",
+      "fecha": "2026-12-20T22:50:51+00:00",
+      "puntaje": 9.84,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -47,13 +47,27 @@
     },
     {
       "categoria": "Crédito y convocatorias",
-      "titulo": "MinAgricultura aclara alcance del acuerdo con Estados Unidos y anuncia medidas para proteger al campo colombiano",
-      "resumen": "MinAgricultura aclara alcance del acuerdo con Estados Unidos y anuncia medidas para proteger al campo colombiano",
+      "titulo": "Banco Agrario anunció sus horarios de atención para el 24 y 31 de diciembre: ¿habrá servicio?",
+      "resumen": "Banco Agrario anunció sus horarios de atención para el 24 y 31 de diciembre: ¿habrá servicio?",
       "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "La FM",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONXM2alFwTXhiU2xNT0M5ZEFoVFJUVXBramVzc1F2cHZWa0hwQ2ctV0lxUW5sZmlmWHBES2U4cGxqZkNFd1plNXRWYVMtSDQtSmFXM25FVTI1bUhrRVVPWGNwbW9fV09KbEZUVjRJcWJZb2ZFclhWc2VHanFaZ1pqaEFzWUxicEw5Y18xMTRPRXdSdDlCVDNKTUpwOHF1SzRreEZhTEk2VnFKYXpBckQ3UFBlSUpCc25mek5mMXlUS2R4b0RzU2NibdIByAFBVV95cUxQbUN1bGxzT0ZheGN0SnlmTGRwVEJuemZuV19lLXNkTTZyODZkRWJFSTFlV3Z1WFRWUVhMMHlnWERUdjZmQ2xjdjhxT01VdzQzb2RVVWNFaG11SkIwbEdjaXpXNXNpZWtNTDVPRzEyblkwUTY3T1plSkVPTlI2R0FHRGZNcUI3WlJURnZWWXVVdW4tY0hsdnJTYk9LRFZ2OW5KampVZU85THpjLVN0N1dqUHNVMUZrOEt0MjZTc0doSHgyOTZ3Vm1yYQ?oc=5",
-      "fecha": "2026-12-20T00:20:08+00:00",
-      "puntaje": 4.74,
+      "fuente": "Caracol Radio",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdU9SMExXU3Q5Z3dUQTE5WjdrWnYyYlFmU1BoaVRGX0t5anoyVlJ1eVRnMmM4SkcyWFdRbEQ4UnpHTnBXRnRBOC1YMW1HSWNJQ2FDcFVzQnJ1ZU9CblB5R3JnalZmR1A1OUlvNmxYWXBELW1fLTFQZ3kwTUFQN2FWSzlXbVRleWRmbG4waFN3dUk1cmxWbW10Uk1TMms3SGRyZEFzVUJHcVQ2cjdndk1RUk1KZWNvdEZoMnRYa3VvZ1V4RkXSAdcBQVVfeXFMTTlrMWZwbjZjS3BHYl9DZUFMNzRWaXQtYjhVdS1RcWxIUlJQUVRKMmJVZWdhOE03cFE1TlFCR3JERUgyMjBFMDNqYm1JNUpCMU9vMVFXNVZTbWliMWNILTluNUltaGFxNzNSVGRYWTZuZzJXNmFWMmpXZ0YzTDY3OHE5R2Y0WVR3dlhBZGtQTnRxZk1wV2Y1QUJyWTdaY20tZDlPZnlJUG9XczlKQlRtUDBEOVV0TjFkZzdPVXZoWG5FdVo4NmFUS25sSnY0aloxeG5pWFBVTms?oc=5",
+      "fecha": "2026-12-20T21:42:44+00:00",
+      "puntaje": 9.52,
+      "herramienta": {
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
+      }
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "Colombia alcanza temperaturas de 42,2 °C y rompe 53 récords de calor en diciembre, alerta el Ideam",
+      "resumen": "Colombia alcanza temperaturas de 42,2 °C y rompe 53 récords de calor en diciembre, alerta el Ideam",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZWo5eXVYOU9zbGpaWmVQNWkzX3Ayc3ZPODFMQ1ctendzWi1tRTZNa0JmYm1aQlljS3hkQi1GWFM5X3IzR2VxLUtkVC1JakV4dTM4cjRSZ214V2NNRS1nekFBN0tDM3BzZ2loZjBsM1B5dnZRQ2t4VGZsb19hdVFoVnE5Q1JvMjl6REJ6Q0Y1SHNyMVVrTl9IVUxxLXo2MUZiS0ZId2xPZmlxM1ZaUHZZWmY4QzZPejhBcjBuLXZwakJDRFM3NUVJdVhnT19Cd0xobTN0aXVmQdIB8gFBVV95cUxNOGg2RVRUdV82RVpfanA5RW14ZHk2aWczLTFXMDV3WmRmclJoT0NXVWRCa2s2RkdTYnQ1a2trTDFpdlpEYm10NzVuTGdJanFOdDRqQmRuQjVuY0tURVNjQjVwRy05WS1GWkxROFQ4bkZvZThNRlduOWRQNHYyNHlBNlF2ZXpYRW5pVWRKX2JBMHkwMGNBOHdKNHZxUFRNUUJ1aVBJUDJTQ2d5QlNEcGk4M3poZXM1cFRGaWg3bjg4bkZoVkkwY2RsQUwzX2RVS0o4d1ZyWHlneElxckxFTFJrMTJDdGc4WkhoNFowTmxNM09yQQ?oc=5",
+      "fecha": "2026-12-20T03:55:00+00:00",
+      "puntaje": 7.58,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
