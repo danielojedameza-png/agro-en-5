@@ -1,31 +1,17 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-22T11:25:19.088088+00:00",
+  "generado": "2026-12-22T17:36:16.532733+00:00",
   "edicion": "2026-12-22",
   "noticias": [
     {
-      "categoria": "Clima",
-      "titulo": "Finagro mantiene créditos subsidiados para enfrentar El Niño",
-      "resumen": "Finagro mantiene créditos subsidiados para enfrentar El Niño",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "CONtexto ganadero",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaGhYcm9BTEdCZEY1UHJGWEFwQnlLdk14UTBDOUktQlJ0VnlFTEhyOU9fVi1RX0g1aXJhcUJBYUlObzRRdTd4NEk2ZE9kYUVmcE1hSkl2b05rNk1aRWdvTlJzTTZzbDIxdTR3eEtsa215VHlhV3d0UnUtV1JSaTlYMHBubUkzZGdSZ2xSOGJKVngzSzRoUnNCdGFSbGVSYTBZZ1pXbQ?oc=5",
-      "fecha": "2026-12-21T18:05:12+00:00",
-      "puntaje": 13.18,
-      "herramienta": {
-        "texto": "Haz el diagnóstico gratuito de tu proyecto",
-        "url": "https://www.agrodasin.org.co/diagnostico/"
-      }
-    },
-    {
-      "categoria": "Mercados y precios",
-      "titulo": "Incertidumbre y zozobra: 2.500 arroceros del Huila, en alerta por posible adelanto del arancel cero al arroz de EE. UU.",
-      "resumen": "Incertidumbre y zozobra: 2.500 arroceros del Huila, en alerta por posible adelanto del arancel cero al arroz de EE. UU.",
-      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "laultima.com.co",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNWZPS3lTVWd1cjBoVHEtOWJFR1EtemFzam9BenkzSUJTV1BVbzI2WTNjZmRzNkFZU3MzQmRfVWNxT2NvQ2NXTVRCVUZ6aVJtbE1RcGp2T2ZqUXlpNlYzOE4zeVpPUk9JRmxJeFdZa3V5TTBsOHNISk1wRHJ3SUxpcUJyQmJETENhWGR5RjRDRjBMOWRwQzFKWlNqWHpqUXFVWHdPNXRQOUE2blZ4TFV6MFBVdUVKR1A3ZTdDNVRQWkRDS2JBQXBPR2luUlZIQVRLZVB3a1U3dUJjeG9YcTlaQ2VFWFQzQQ?oc=5",
-      "fecha": "2026-12-22T10:45:11+00:00",
-      "puntaje": 12.81,
+      "categoria": "Sanidad",
+      "titulo": "ICA fortaleció la sanidad agrícola del Caquetá y acompañó a pequeños productores durante 2026 - Instituto Colombiano Agropecuario",
+      "resumen": "ICA fortaleció la sanidad agrícola del Caquetá y acompañó a pequeños productores durante 2026 - Instituto Colombiano Agropecuario",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "Instituto Colombiano Agropecuario - ICA",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SYWtlWGlFM1NBaGFEMl9rdkhNTVhGZVVFUG05MDlmWGJHM290b1dweTZzc0MyaV9Na1BnZVN0Z19aNzJKTFVWd3F2TUlFNFZ3TUtOSnJKY21IaGNWTkl5SjM0N0Nobmh4UlN0amc3bVhncU10dUFHTTAxVQ?oc=5",
+      "fecha": "2026-12-22T15:07:33+00:00",
+      "puntaje": 14.31,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -33,41 +19,55 @@
     },
     {
       "categoria": "Clima",
-      "titulo": "Ideam anticipa una Navidad de sol y calor en el Caribe y lluvias en Antioquia: hasta 40 °C",
-      "resumen": "Ideam anticipa una Navidad de sol y calor en el Caribe y lluvias en Antioquia: hasta 40 °C",
+      "titulo": "Navidad de extremos en Colombia: el Ideam alerta por intensas lluvias y ola de calor",
+      "resumen": "Navidad de extremos en Colombia: el Ideam alerta por intensas lluvias y ola de calor",
       "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "Minuto30",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZkttVFJnb3hURUJLU3h3VmhiYy1wcUF4OF9zV0dSNFV2VlhKb19WTlVMTUoxTkhRT0U4a0gxYWVsODA1QTV6Q1JveHZnT0RvczBRWjFodkNHbFc0TVN3d2tHV3NYV2RpWThGT3g5Tkl4N0RLWGJQZXBScm85QjlyYmh0a2xTRXNRZ0hMU2FjRkltZW8wVXZIMzVB?oc=5",
-      "fecha": "2026-12-21T23:29:41+00:00",
-      "puntaje": 12.69,
+      "fuente": "https://tolima7dias.com.co/",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODhmMkhyRllvSFUtamFTUXRZY2JVVEprYmI3Wlc5QWp1QkhhV25RcHdLVktDOGZCTTdMdG5QSXpmbVBiMmpQalQ0cWo4Rjc3eXRxVDhEYVlwSVVjcVQyeVpVVThXbmFCbGYtTE1GQjlzb2JHVTZaY2hndTh0RmdXRGxia1NHX05oNG53NzAtTTZVdm1qOXNHNkhOYVlsaTE0Wl8zd0MzdmZCMjFaYkxqTi1yU1ZIYjRRWXZBQ0R3?oc=5",
+      "fecha": "2026-12-22T14:37:30+00:00",
+      "puntaje": 14.17,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
-      "categoria": "Mercados y precios",
-      "titulo": "Caquetá y Antioquia lideraron las alzas en el precio del ganado bovino durante diciembre",
-      "resumen": "Caquetá y Antioquia lideraron las alzas en el precio del ganado bovino durante diciembre",
-      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "categoria": "Agro general",
+      "titulo": "ICA lidera su primer ejercicio internacional para medir residuos de plaguicidas en café verde",
+      "resumen": "ICA lidera su primer ejercicio internacional para medir residuos de plaguicidas en café verde",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
       "fuente": "Agronegocios",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNekFhWl94bmxTd2V3OWRoLTZBY0N2cHJSX0g5anNOUU9ZQmpqWE5WNG9MS1pkVDhrTVB6SzlrTDVaX1p5dEQxbGEyWDcyc3hBd1FiYnlsbUh3eFZ3TVNROEFlS3NHOVZxa1IyV2NOVGhYX1R5V2o5RzhVMVhybmR1Y1JycEJyc1VYeHFFMjRCYzVtdUNFT1dpMVJPX1hMNWZ0enBmY1phQm8zUmRs0gGsAUFVX3lxTE9vZlN3RnFQTnN5Zi1MVVB3cXRScjZoeXBtbnFGTE9mSjN5LWZOX0hyOGx2ZFRBQkw0R05wYVZTcnhfbnVJZVh2V1I0WlNLWEp0dDFyVzQ5LXlxYXUzbW41MF9qejZPQ3VzRktMUnlTTzZJN3ptOFAzcUcyaHlhTUdZdjV2UUdyM2VXX0tGdkwzM09uenhoNERrWldPUVJOYkdCeEozbmRxUThDUHo?oc=5",
-      "fecha": "2026-12-21T17:10:20+00:00",
-      "puntaje": 9.93,
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNHhGLW95N29aS2JKbDZ5b3cxQXpuRmhqc1BLR2pVVjBSWlhfMGRoS1lsNVZEOXN0VlZvSXFFaVYtSnBtRmMyN3l1dGZiTzA0WWlMRjlGS0pmUHBlQ21SXzJ2dldjRnlmeXZzbk9QNXdzdjV3czBJNVBTeHBxVGxUcWV5Wm1feE12S3pzdUlvZWRsZ2wxaHUtNTZTSmstbnJnWV90RlRHWTFPeVZxbWZBYmVDMmZvNGRVclRVeXFiUVZlb19SZlJLSG9xUzh1OFBmUndlalJMMFnSAdgBQVVfeXFMTTlSSnZqakEzdnRiSklMZDRnWDJUTFhBSTh6RzBOVUJTS0wyQ19zY1A1cTN3OVJVNS1GeWo3QlRfN0t0VWZYaW5LQXgySmdSNkZETm84amV1Xy1kRi11eEJJRHl1V2pzMkN3SzRKenJwRERJcTRhbVV6Mk1zNjRuX1lCNzBQS1p5d1UtRy1DeFB6VHVXTGE3ZTd0SFphUWpZNEVmLXlKX0hoanMtbDZDWTNPR1V6ekM3bU04OFpLV0NfWERSUFNPMXBlQ0wwNWxjcGZ1VHk3S3hf?oc=5",
+      "fecha": "2026-12-22T15:44:51+00:00",
+      "puntaje": 13.48,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
-      "categoria": "Agro general",
-      "titulo": "La trampa de los espejos del Sur: por qué la política ganadera en Colombia debe diseñarse desde el territorio",
-      "resumen": "La trampa de los espejos del Sur: por qué la política ganadera en Colombia debe diseñarse desde el territorio",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "CONtexto ganadero",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ2dyeldkSFlTelBoNEZxWHZnaWF6cUJyVHhqdDdmOGNqNnVSQ2ZRRmhENEY4Q19RNktJcXdlajgwSllrTzZHalVNblR4dUFWU1ZwTFMzQU4xMUtXY2dyZ0JJWF9XZUE0RC1oMENPT1U0Z25xRF9XbkdSVExQNFk3dVJIbnlsaGtRblEzcGFkSkpxWkY5Y3BDeGtsMURZa2FqLVhHWnZvZjRpbHJjVDdMb0NvS2FyN0NNb0hxbUF4MVZ6alpPTkZPbXpjb0VuQUtM?oc=5",
-      "fecha": "2026-12-21T14:06:42+00:00",
-      "puntaje": 6.08,
+      "categoria": "Clima",
+      "titulo": "El Ideam alerta por altas temperaturas en varias regiones durante la semana de Navidad: llegarían a los 40 °C",
+      "resumen": "El Ideam alerta por altas temperaturas en varias regiones durante la semana de Navidad: llegarían a los 40 °C",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWkt3VU95T0RmZThpRVg0TkdVWHhmejhwQ1ZiakF2dl9EWW1xV0FsQi10Q2Fqd0xIaGpkb05tc0RMX01lYUZTQjgzeWNZNzk5U2w3RTNMeFZiVE9WYXlZMzhYSktDcE41WGdCc0cyeEdXamdPXzdBX0VhSWE3bjNPWkF4NDNyQVFSTl94NDY0VlpjanZYZWNiX0NIaEIwRTRWaGc5U0x3bWI5dVpxdGFZNFhDcHNKcldBUE5NWTByWnFCMWs0ZGpiMXVmaHV5NmRqc01XWUVkMFhoY3VOZVJKTmNFS2toeFHSAYICQVVfeXFMTV9CeFhCNGJGSGdJMFJpd2hHcHNaM2dQOFJJczNHVHJhS3N6bVhDYVB3SDJJUVRSSG9yeWR4QXpZcUt6bEFuazJ2bkNvdW9YUGZHX3RfeHRZTmdhN3hUNldNMm0xRHREaXZkSm5Ia2plN0VINEZoN2pqZ3dIdjdOM3g1WXo1UUdpemFDamhseDhXZVZBaTktU0RpS3pCVlhTcy1JS3RsaVpCNUJ4RWNURHVqT2w5RFU4YWpHa1RPS3c3a0hmbmlYdVRBQUZuRmphcE1RV2RnZjZfeEYxUGJ4RFJaWGNKZW1fRGZoMzU3OTVDNEJlZUhrck9tNFpIdFRnbzNR?oc=5",
+      "fecha": "2026-12-22T17:14:00+00:00",
+      "puntaje": 12.9,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Sanidad",
+      "titulo": "Leptospirosis deja cuatro fallecidos y hasta 217 casos en la región Ica",
+      "resumen": "Leptospirosis deja cuatro fallecidos y hasta 217 casos en la región Ica",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "Diario Correo",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV0lqeWNvVWJ0V0ExQTZ2NUtDenhra09KU2tNb09pVGtOc2NVSzd3bDhYT2U1eFpoeklhak5yNFJqVWxaeDloVlRsUm5mUnVnZ3VpVk5hZWM4cUZBeExId1Z4WEFfUjN3eEdqcnZrNU5nV1FXcGVYWUMyYnBNOEh2a2hFc3JlVWtQWndVYm9ubV9QZmVCWFFoT1ZmTDVTaGJrQ3VDVEFONHgxTGNrcEVXNE1MbEVEaHPSAcsBQVVfeXFMUERZU29NdWJUSHBHMC14WmZrWjdPQ1pNNE9HRE40N1ZLSmh5NUJJX0xrM2t3SW5KbkRrM05GeVM2d2FCalhjUUhINmVmVFRtcWt0Z1ZneFBfVmZuekFRQ2VaOXVteTFmbUVDM3VGUENfR2F0MmxCSWJXSjJuS0ROWFo5UW91eEtQM1FZaXp0eWhJRmdoSUlyYXhOYlZqYWNwMTNlU2V1bFgycWtBcVVLcXdLdi1adnJNV0hwUk1qc2hFQlVMeS1Sdm5XZFk?oc=5",
+      "fecha": "2026-12-22T16:20:18+00:00",
+      "puntaje": 11.65,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
