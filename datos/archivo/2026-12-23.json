@@ -1,20 +1,34 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-23T17:25:58.519286+00:00",
+  "generado": "2026-12-23T21:15:57.175921+00:00",
   "edicion": "2026-12-23",
   "noticias": [
     {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "Campesinos de Córdoba podrán acceder a créditos y subsidios con sus títulos de propiedad",
-      "resumen": "Campesinos de Córdoba podrán acceder a créditos y subsidios con sus títulos de propiedad",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "Chica Noticias",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nOUgxTGpuUXYxTUNWN0xsOGVoRm1wci1JVFI3VExLdklmZmtNdGlEUjc2NURad1hFcjI5RU8wR3FhRGZCMGVEdjZnaHRGckI2bU1lRnpQS1NZMDZTakxlYmt6ZU50U3M1czc3Y3RSdUlPN0FySTlPNA?oc=5",
-      "fecha": "2026-12-22T21:46:46+00:00",
-      "puntaje": 17.54,
+      "categoria": "Sanidad",
+      "titulo": "🔵⚪️ La leptospirosis mantiene en alerta a Ica, donde el Minsa reportó 217 casos entre confirmados y probables, además de cuatro fallecimientos, dos de ellos aún bajo investigación. 📸 Foto: Difusión 📲 Lea la nota completa aquí: https://shorturl.at/vSvWS",
+      "resumen": "🔵⚪️ La leptospirosis mantiene en alerta a Ica, donde el Minsa reportó 217 casos entre confirmados y probables, además de cuatro fallecimientos, dos de ellos aún bajo investigación.",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHUFNuVHpkWHlZLU9vb3ZZWVdiNHdzZDFlVXN3ck9pVW5UejNaeGFac3lWMVYyN3NmcUREVVBJQUN1eFhNeEd1ckctenJONm1ZbUE?oc=5",
+      "fecha": "2026-12-23T19:24:34+00:00",
+      "puntaje": 14.48,
       "herramienta": {
-        "texto": "Haz el diagnóstico gratuito de tu proyecto",
-        "url": "https://www.agrodasin.org.co/diagnostico/"
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "El Niño en Colombia: IDEAM advierte que podría extenderse hasta marzo de 2027",
+      "resumen": "El Niño en Colombia: IDEAM advierte que podría extenderse hasta marzo de 2027",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "CAMBIO Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVTc5dVdBTTRqS0NDcXFhT21nU0FsdnRlUUJGUzdmVEg1YUFSaUNkSzNKOGx6MkREaWRmTm11UlRncVlSYk9IU1VnTExvOXJCaUpvZElOai12MlR0VUJEU3NhSlNodTJ3RWx5d0RKLWxrTk5adTJEMHpQTmRpM0VrTjlxaUdzY090QURIZEozNFl2UUJZN051X0Z2aUNQNkZwZkVnNjFSRTBlSWY2RThKTVlKUENkbnlYY2lfYjVTTm5wdnBSOXBHbUtJZkRuSnlZb0M4cGotWFp0cGJBaWpaX1pKV24yU1liYl93YXVtNFduSGtnT0RQbWxoNk95NWhXLUFoY0RaY2s?oc=5",
+      "fecha": "2026-12-23T17:40:26+00:00",
+      "puntaje": 12.0,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
@@ -25,7 +39,7 @@
       "fuente": "Howl.link",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBab0dHSkJlV1NURV9yRy0wNy1MTVA0UGxUQlg3ZnZ0clpTSVRQa2NhdmdUYkFFOHFjbVR3?oc=5",
       "fecha": "2026-12-23T12:56:16+00:00",
-      "puntaje": 12.75,
+      "puntaje": 11.69,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -33,13 +47,13 @@
     },
     {
       "categoria": "Agro general",
-      "titulo": "Aquí se concentran los predios ganaderos de Colombia",
-      "resumen": "Aquí se concentran los predios ganaderos de Colombia",
+      "titulo": "Campesinos de Sucre reciben títulos de propiedad y maquinaria para fortalecer la producción agrícola",
+      "resumen": "Campesinos de Sucre reciben títulos de propiedad y maquinaria para fortalecer la producción agrícola",
       "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "CONtexto ganadero",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVUtqZHVUY2N3WE4tT056dVU1Y18xRE9TMW54S3VpekpEVnpKcWJqengzOHJsOHN2VTJYbTJsSF92RmdUR182eEg0d2o5OHp6MmpVbFJ6eXBWUF9odDJBZ1dwV0hESy1HS3pxVENiR2l6ZWZXVkh6ZlBuWUE1SHl6N3oybmFmX3draFNCeG8wbEpTa2VCVlRIUWtB?oc=5",
-      "fecha": "2026-12-23T15:33:55+00:00",
-      "puntaje": 11.48,
+      "fuente": "Chica Noticias",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEWnFXb2ZuMFpEZG4xUTRiQk5kajdSWFpfc1B4OWFOYWZ2NHBxa0F5VkhvTTYxUGM2cHNfdFhxWWN1VWxocDBqVXBzMHBsREozYUdyV1ZjZER5UjlSSGxEZlQxbE5PLXBkcEx5dG9Xc2o2N2FCMUU4?oc=5",
+      "fecha": "2026-12-22T20:35:18+00:00",
+      "puntaje": 10.15,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -53,21 +67,7 @@
       "fuente": "El Tiempo",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObm9mUGVSaGJ1OWd3TVdJdzEzdVhHUmh4OWZMS1RoYks4bVhoTVE4bTNKN0xza01UZGJkTWEzZEE3aEFjT1R1SWpNME5CVGpxQVBUTm5YOFdiT1MyWEMzem9FbUJCdGRFQjBFODlKanNROGlpbVFsMlBhbHhvSTFjVHliY05McFpCYzQ2d25qbWlCRE8yd1NCVTRTWC1haW9GS1hScnpVTVhodGJnX2xCemlTRlZhV0Jwcm1DS0QwdG5rdmVHWUxXc1pRX3hvUXZxV2ljcjk3Q3NERHhrRlFsRENseXR4eVY0X2ZaSElUaTZ5cVRMaDhwLVVMZG_SAYICQVVfeXFMT1I3MnRiclduZ1c0ZXk2ZWxZaGJHeUZfZ0pQOGd0QmU5aW5KcW5aUHd4ZTl0NlMzR0N2NnVGYzkzUTR2OVlQQ2VObW5jM1NQNWRfVWIzTzVwcC1EcnlCbm01ZWMwRFZvdTdhdlNCbzJlOXQycUYzMU1ySUZLc3I1SlVtSktrR3dRdGd2Y2dfdkRJN3ZOWDJKVXJMXzdhLUgtVlIwVXB6RERCdy10Rjd6eDdvSDFmWW1fTFFidlV0Q3dzdzJidXhleW5UZnZERjFsbFBWUW1fTGVCTW0xSU1FbkFFU2dsX1lpLTBtM3ZyX1FpUENPa2tRZ1hFSmRfc2dwRTBn?oc=5",
       "fecha": "2026-12-22T23:42:09+00:00",
-      "puntaje": 10.07,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Sanidad",
-      "titulo": "Según reporte del MINSA: Región Ica registra 212 casos totales de leptospirosis y 2 fallecidos confirmados",
-      "resumen": "Según reporte del MINSA: Región Ica registra 212 casos totales de leptospirosis y 2 fallecidos confirmados",
-      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
-      "fuente": "Diario La Opinión Ica",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQl84SllJRG5ralp1MGYtQ3VtUVFsU1c0Yk9femtyeWhZSVR3VFZQNEY5YnFfazFEU2ktSlRmSEdpbEZGZmhSdUpJSnpzekYzSlNtZnJRRENMbEQxeHZiWWtrZDlJcmFMLWkzeUVNOU9CZkpHbXQzakdIdEpOZ01PdFNYM3lqU21DbWJnaElhMjIyYzZMYUpaSHZfR2VoYzlVazN1UTFWYkw3Z2hZWjV3YkZCeU55Wm16eWRnelhEd2pVeDN2RmdCenNMS2UzQ0pzZ3FEaU9zRE5OWGVL?oc=5",
-      "fecha": "2026-12-22T21:30:42+00:00",
-      "puntaje": 9.47,
+      "puntaje": 9.01,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
