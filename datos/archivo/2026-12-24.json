@@ -1,0 +1,77 @@
+{
+  "servicio": "Agro en 5 · AGRODASIN",
+  "generado": "2026-12-24T10:09:06.544467+00:00",
+  "edicion": "2026-12-24",
+  "noticias": [
+    {
+      "categoria": "Sanidad",
+      "titulo": "🔵⚪️ La leptospirosis mantiene en alerta a Ica, donde el Minsa reportó 217 casos entre confirmados y probables, además de cuatro fallecimientos, dos de ellos aún bajo investigación. 📸 Foto: Difusión 📲 Lea la nota completa aquí: https://shorturl.at/vSvWS",
+      "resumen": "🔵⚪️ La leptospirosis mantiene en alerta a Ica, donde el Minsa reportó 217 casos entre confirmados y probables, además de cuatro fallecimientos, dos de ellos aún bajo investigación.",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHUFNuVHpkWHlZLU9vb3ZZWVdiNHdzZDFlVXN3ck9pVW5UejNaeGFac3lWMVYyN3NmcUREVVBJQUN1eFhNeEd1ckctenJONm1ZbUE?oc=5",
+      "fecha": "2026-12-23T19:24:34+00:00",
+      "puntaje": 10.9,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Agro general",
+      "titulo": "Maquinaria agrícola para ganaderos del Huila contra la sequía",
+      "resumen": "Maquinaria agrícola para ganaderos del Huila contra la sequía",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "CONtexto ganadero",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObm0tdWMtZm1xX0F2dGN5SFFIMzdoMlo3RlFkU1JEZDFSN09sMlVZNG54VEozVTVMYVcxQmx4VmlQQk9QS0t5SEdjQW82Z0dYSXZCNzhwZXFtQlp0aGpRak9hdnR5OE81ekhIRTVadmQ0cndKNU9YOEVnVHRKWG1GMnpBR0szdWhIcll0S1dCQ1FQX1J5cjFwRWM0aHEyR1pVZXV6UldiUWltbDBDS00xZFRTVldHeW84WHl3bVdoZkJmUGhsbmtQYU1Gby02WlR6OHc?oc=5",
+      "fecha": "2026-12-23T17:52:40+00:00",
+      "puntaje": 9.48,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Crédito y convocatorias",
+      "titulo": "6.000 millones de pesos en el departamento de Sucre para cofinanciar proyectos productivos a familias campesinas",
+      "resumen": "6.000 millones de pesos en el departamento de Sucre para cofinanciar proyectos productivos a familias campesinas",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Radio Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmRjZnVhcEUtb2lwZEh2VUw4Vm91bXRiYlRjT0huYlVwRE5TM3ZZLUdCc1RSY25idXlFSWdQY1JvRkxBUzVWcjNPaUlQLWVSVWVyWVp3S2x2cHRCRURVaG42VTQ1QWJ5YVhpWVQtOGdsbjdRTXk3T3JHRDRmSDN2dFAyaGY5eTlYYVc2VVoydWg0cUhkb19hRDRlc0lPZw?oc=5",
+      "fecha": "2026-12-23T16:20:02+00:00",
+      "puntaje": 9.05,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "El Niño en Colombia: IDEAM advierte que podría extenderse hasta marzo de 2027",
+      "resumen": "El Niño en Colombia: IDEAM advierte que podría extenderse hasta marzo de 2027",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "CAMBIO Colombia",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVTc5dVdBTTRqS0NDcXFhT21nU0FsdnRlUUJGUzdmVEg1YUFSaUNkSzNKOGx6MkREaWRmTm11UlRncVlSYk9IU1VnTExvOXJCaUpvZElOai12MlR0VUJEU3NhSlNodTJ3RWx5d0RKLWxrTk5adTJEMHpQTmRpM0VrTjlxaUdzY090QURIZEozNFl2UUJZN051X0Z2aUNQNkZwZkVnNjFSRTBlSWY2RThKTVlKUENkbnlYY2lfYjVTTm5wdnBSOXBHbUtJZkRuSnlZb0M4cGotWFp0cGJBaWpaX1pKV24yU1liYl93YXVtNFduSGtnT0RQbWxoNk95NWhXLUFoY0RaY2s?oc=5",
+      "fecha": "2026-12-23T17:40:26+00:00",
+      "puntaje": 8.42,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Agro general",
+      "titulo": "Gobierno entregó 300 títulos de propiedad: destinó $4.537 millones a proyectos productivos para fortalecer la producción rural del Caribe colombiano",
+      "resumen": "Gobierno entregó 300 títulos de propiedad: destinó $4.537 millones a proyectos productivos para fortalecer la producción rural del Caribe colombiano",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBab0dHSkJlV1NURV9yRy0wNy1MTVA0UGxUQlg3ZnZ0clpTSVRQa2NhdmdUYkFFOHFjbVR3?oc=5",
+      "fecha": "2026-12-23T12:56:16+00:00",
+      "puntaje": 8.11,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    }
+  ]
+}
