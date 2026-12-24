@@ -1,8 +1,22 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-24T10:09:06.544467+00:00",
+  "generado": "2026-12-24T17:20:22.862647+00:00",
   "edicion": "2026-12-24",
   "noticias": [
+    {
+      "categoria": "Sanidad",
+      "titulo": "Alerta por Leptospirosis en la Región Ica con Cuatro Fallecidos y 217 Casos",
+      "resumen": "Alerta por Leptospirosis en la Región Ica con Cuatro Fallecidos y 217 Casos",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "Atlas Global de Riesgo",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQemo4dHkxcTF3U1U2R1k0Z2FJRENZSUxTSmVJckt6eFJtMUZTN0VuUExfNE1fcjgtMlk2VnZlRlVoNkdJYm9admxQZHBZY0hiQjhZUWxoTnpyMUNxUEt6LUNsLV9OS0ItTmVPZjk1SVBuT3h5ZkJQQ2oxWTlVSjhpWHNIQUVfcFo1alZ1Y0E5YlhTTE5JbjhIWEw3bGlFV2l6c3pKQV9Hcw?oc=5",
+      "fecha": "2026-12-24T10:56:16+00:00",
+      "puntaje": 13.22,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
     {
       "categoria": "Sanidad",
       "titulo": "🔵⚪️ La leptospirosis mantiene en alerta a Ica, donde el Minsa reportó 217 casos entre confirmados y probables, además de cuatro fallecimientos, dos de ellos aún bajo investigación. 📸 Foto: Difusión 📲 Lea la nota completa aquí: https://shorturl.at/vSvWS",
@@ -11,7 +25,7 @@
       "fuente": "Instagram",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHUFNuVHpkWHlZLU9vb3ZZWVdiNHdzZDFlVXN3ck9pVW5UejNaeGFac3lWMVYyN3NmcUREVVBJQUN1eFhNeEd1ckctenJONm1ZbUE?oc=5",
       "fecha": "2026-12-23T19:24:34+00:00",
-      "puntaje": 10.9,
+      "puntaje": 8.91,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,7 +39,7 @@
       "fuente": "CONtexto ganadero",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObm0tdWMtZm1xX0F2dGN5SFFIMzdoMlo3RlFkU1JEZDFSN09sMlVZNG54VEozVTVMYVcxQmx4VmlQQk9QS0t5SEdjQW82Z0dYSXZCNzhwZXFtQlp0aGpRak9hdnR5OE81ekhIRTVadmQ0cndKNU9YOEVnVHRKWG1GMnpBR0szdWhIcll0S1dCQ1FQX1J5cjFwRWM0aHEyR1pVZXV6UldiUWltbDBDS00xZFRTVldHeW84WHl3bVdoZkJmUGhsbmtQYU1Gby02WlR6OHc?oc=5",
       "fecha": "2026-12-23T17:52:40+00:00",
-      "puntaje": 9.48,
+      "puntaje": 7.48,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -39,7 +53,7 @@
       "fuente": "Radio Nacional de Colombia",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmRjZnVhcEUtb2lwZEh2VUw4Vm91bXRiYlRjT0huYlVwRE5TM3ZZLUdCc1RSY25idXlFSWdQY1JvRkxBUzVWcjNPaUlQLWVSVWVyWVp3S2x2cHRCRURVaG42VTQ1QWJ5YVhpWVQtOGdsbjdRTXk3T3JHRDRmSDN2dFAyaGY5eTlYYVc2VVoydWg0cUhkb19hRDRlc0lPZw?oc=5",
       "fecha": "2026-12-23T16:20:02+00:00",
-      "puntaje": 9.05,
+      "puntaje": 7.05,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -47,29 +61,15 @@
     },
     {
       "categoria": "Clima",
-      "titulo": "El Niño en Colombia: IDEAM advierte que podría extenderse hasta marzo de 2027",
-      "resumen": "El Niño en Colombia: IDEAM advierte que podría extenderse hasta marzo de 2027",
+      "titulo": "IDEAM advierte lluvias en varias regiones de Colombia durante la temporada de Navidad y re",
+      "resumen": "IDEAM advierte lluvias en varias regiones de Colombia durante la temporada de Navidad y re",
       "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "CAMBIO Colombia",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVTc5dVdBTTRqS0NDcXFhT21nU0FsdnRlUUJGUzdmVEg1YUFSaUNkSzNKOGx6MkREaWRmTm11UlRncVlSYk9IU1VnTExvOXJCaUpvZElOai12MlR0VUJEU3NhSlNodTJ3RWx5d0RKLWxrTk5adTJEMHpQTmRpM0VrTjlxaUdzY090QURIZEozNFl2UUJZN051X0Z2aUNQNkZwZkVnNjFSRTBlSWY2RThKTVlKUENkbnlYY2lfYjVTTm5wdnBSOXBHbUtJZkRuSnlZb0M4cGotWFp0cGJBaWpaX1pKV24yU1liYl93YXVtNFduSGtnT0RQbWxoNk95NWhXLUFoY0RaY2s?oc=5",
-      "fecha": "2026-12-23T17:40:26+00:00",
-      "puntaje": 8.42,
+      "fuente": "Diario del Sur",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObEdfZG85bEZtaTI1cXViMDVXQ0ZkMUpUdHF2Z1NaV0F5MThJdWFDSUc1eEtIcVFIMEpVaE9pQ24wQ002WGpXTi14TzNVa09HVnZtWDVERG9BR2VRR19XNXNGcjR0VE9LRk82bk1heFhIa0g0R3Qybl9paFJiSlF1MlBwZU5lQUN1bkhhVlhoRndDME1oaU51ZFFPWDA3cHVzZVVfU0QybmE3RU9HOXBMWjFhdHpKRTRlb1ZwZUJFcE1sZ3BwVGx1ZmdZbw?oc=5",
+      "fecha": "2026-12-23T22:01:11+00:00",
+      "puntaje": 6.63,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "Gobierno entregó 300 títulos de propiedad: destinó $4.537 millones a proyectos productivos para fortalecer la producción rural del Caribe colombiano",
-      "resumen": "Gobierno entregó 300 títulos de propiedad: destinó $4.537 millones a proyectos productivos para fortalecer la producción rural del Caribe colombiano",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBab0dHSkJlV1NURV9yRy0wNy1MTVA0UGxUQlg3ZnZ0clpTSVRQa2NhdmdUYkFFOHFjbVR3?oc=5",
-      "fecha": "2026-12-23T12:56:16+00:00",
-      "puntaje": 8.11,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     }
