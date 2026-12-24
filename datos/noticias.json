@@ -1,8 +1,22 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-23T21:15:57.175921+00:00",
+  "generado": "2026-12-24T02:28:37.518274+00:00",
   "edicion": "2026-12-23",
   "noticias": [
+    {
+      "categoria": "Crédito y convocatorias",
+      "titulo": "Campesinos de Córdoba podrán acceder a créditos y subsidios con sus títulos de propiedad",
+      "resumen": "Campesinos de Córdoba podrán acceder a créditos y subsidios con sus títulos de propiedad",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Chica Noticias",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nOUgxTGpuUXYxTUNWN0xsOGVoRm1wci1JVFI3VExLdklmZmtNdGlEUjc2NURad1hFcjI5RU8wR3FhRGZCMGVEdjZnaHRGckI2bU1lRnpQS1NZMDZTakxlYmt6ZU50U3M1czc3Y3RSdUlPN0FySTlPNA?oc=5",
+      "fecha": "2026-12-22T21:46:46+00:00",
+      "puntaje": 15.03,
+      "herramienta": {
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
+      }
+    },
     {
       "categoria": "Sanidad",
       "titulo": "🔵⚪️ La leptospirosis mantiene en alerta a Ica, donde el Minsa reportó 217 casos entre confirmados y probables, además de cuatro fallecimientos, dos de ellos aún bajo investigación. 📸 Foto: Difusión 📲 Lea la nota completa aquí: https://shorturl.at/vSvWS",
@@ -11,7 +25,35 @@
       "fuente": "Instagram",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHUFNuVHpkWHlZLU9vb3ZZWVdiNHdzZDFlVXN3ck9pVW5UejNaeGFac3lWMVYyN3NmcUREVVBJQUN1eFhNeEd1ckctenJONm1ZbUE?oc=5",
       "fecha": "2026-12-23T19:24:34+00:00",
-      "puntaje": 14.48,
+      "puntaje": 13.04,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Agro general",
+      "titulo": "Maquinaria agrícola para ganaderos del Huila contra la sequía",
+      "resumen": "Maquinaria agrícola para ganaderos del Huila contra la sequía",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "CONtexto ganadero",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObm0tdWMtZm1xX0F2dGN5SFFIMzdoMlo3RlFkU1JEZDFSN09sMlVZNG54VEozVTVMYVcxQmx4VmlQQk9QS0t5SEdjQW82Z0dYSXZCNzhwZXFtQlp0aGpRak9hdnR5OE81ekhIRTVadmQ0cndKNU9YOEVnVHRKWG1GMnpBR0szdWhIcll0S1dCQ1FQX1J5cjFwRWM0aHEyR1pVZXV6UldiUWltbDBDS00xZFRTVldHeW84WHl3bVdoZkJmUGhsbmtQYU1Gby02WlR6OHc?oc=5",
+      "fecha": "2026-12-23T17:52:40+00:00",
+      "puntaje": 11.61,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Crédito y convocatorias",
+      "titulo": "6.000 millones de pesos en el departamento de Sucre para cofinanciar proyectos productivos a familias campesinas",
+      "resumen": "6.000 millones de pesos en el departamento de Sucre para cofinanciar proyectos productivos a familias campesinas",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Radio Nacional de Colombia",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmRjZnVhcEUtb2lwZEh2VUw4Vm91bXRiYlRjT0huYlVwRE5TM3ZZLUdCc1RSY25idXlFSWdQY1JvRkxBUzVWcjNPaUlQLWVSVWVyWVp3S2x2cHRCRURVaG42VTQ1QWJ5YVhpWVQtOGdsbjdRTXk3T3JHRDRmSDN2dFAyaGY5eTlYYVc2VVoydWg0cUhkb19hRDRlc0lPZw?oc=5",
+      "fecha": "2026-12-23T16:20:02+00:00",
+      "puntaje": 11.18,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,51 +67,9 @@
       "fuente": "CAMBIO Colombia",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVTc5dVdBTTRqS0NDcXFhT21nU0FsdnRlUUJGUzdmVEg1YUFSaUNkSzNKOGx6MkREaWRmTm11UlRncVlSYk9IU1VnTExvOXJCaUpvZElOai12MlR0VUJEU3NhSlNodTJ3RWx5d0RKLWxrTk5adTJEMHpQTmRpM0VrTjlxaUdzY090QURIZEozNFl2UUJZN051X0Z2aUNQNkZwZkVnNjFSRTBlSWY2RThKTVlKUENkbnlYY2lfYjVTTm5wdnBSOXBHbUtJZkRuSnlZb0M4cGotWFp0cGJBaWpaX1pKV24yU1liYl93YXVtNFduSGtnT0RQbWxoNk95NWhXLUFoY0RaY2s?oc=5",
       "fecha": "2026-12-23T17:40:26+00:00",
-      "puntaje": 12.0,
+      "puntaje": 10.55,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "Gobierno entregó 300 títulos de propiedad: destinó $4.537 millones a proyectos productivos para fortalecer la producción rural del Caribe colombiano",
-      "resumen": "Gobierno entregó 300 títulos de propiedad: destinó $4.537 millones a proyectos productivos para fortalecer la producción rural del Caribe colombiano",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Howl.link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBab0dHSkJlV1NURV9yRy0wNy1MTVA0UGxUQlg3ZnZ0clpTSVRQa2NhdmdUYkFFOHFjbVR3?oc=5",
-      "fecha": "2026-12-23T12:56:16+00:00",
-      "puntaje": 11.69,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "Campesinos de Sucre reciben títulos de propiedad y maquinaria para fortalecer la producción agrícola",
-      "resumen": "Campesinos de Sucre reciben títulos de propiedad y maquinaria para fortalecer la producción agrícola",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Chica Noticias",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBEWnFXb2ZuMFpEZG4xUTRiQk5kajdSWFpfc1B4OWFOYWZ2NHBxa0F5VkhvTTYxUGM2cHNfdFhxWWN1VWxocDBqVXBzMHBsREozYUdyV1ZjZER5UjlSSGxEZlQxbE5PLXBkcEx5dG9Xc2o2N2FCMUU4?oc=5",
-      "fecha": "2026-12-22T20:35:18+00:00",
-      "puntaje": 10.15,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "Gobierno entrega 300 títulos de propiedad rural en Córdoba y destina $4.537 millones a iniciativas de organizaciones campesinas",
-      "resumen": "Gobierno entrega 300 títulos de propiedad rural en Córdoba y destina $4.537 millones a iniciativas de organizaciones campesinas",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "El Tiempo",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObm9mUGVSaGJ1OWd3TVdJdzEzdVhHUmh4OWZMS1RoYks4bVhoTVE4bTNKN0xza01UZGJkTWEzZEE3aEFjT1R1SWpNME5CVGpxQVBUTm5YOFdiT1MyWEMzem9FbUJCdGRFQjBFODlKanNROGlpbVFsMlBhbHhvSTFjVHliY05McFpCYzQ2d25qbWlCRE8yd1NCVTRTWC1haW9GS1hScnpVTVhodGJnX2xCemlTRlZhV0Jwcm1DS0QwdG5rdmVHWUxXc1pRX3hvUXZxV2ljcjk3Q3NERHhrRlFsRENseXR4eVY0X2ZaSElUaTZ5cVRMaDhwLVVMZG_SAYICQVVfeXFMT1I3MnRiclduZ1c0ZXk2ZWxZaGJHeUZfZ0pQOGd0QmU5aW5KcW5aUHd4ZTl0NlMzR0N2NnVGYzkzUTR2OVlQQ2VObW5jM1NQNWRfVWIzTzVwcC1EcnlCbm01ZWMwRFZvdTdhdlNCbzJlOXQycUYzMU1ySUZLc3I1SlVtSktrR3dRdGd2Y2dfdkRJN3ZOWDJKVXJMXzdhLUgtVlIwVXB6RERCdy10Rjd6eDdvSDFmWW1fTFFidlV0Q3dzdzJidXhleW5UZnZERjFsbFBWUW1fTGVCTW0xSU1FbkFFU2dsX1lpLTBtM3ZyX1FpUENPa2tRZ1hFSmRfc2dwRTBn?oc=5",
-      "fecha": "2026-12-22T23:42:09+00:00",
-      "puntaje": 9.01,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     }
