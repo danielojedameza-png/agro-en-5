@@ -1,7 +1,7 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-25T03:00:22.058433+00:00",
-  "edicion": "2026-12-24",
+  "generado": "2026-12-25T10:18:03.918379+00:00",
+  "edicion": "2026-12-25",
   "noticias": [
     {
       "categoria": "Mercados y precios",
@@ -11,7 +11,7 @@
       "fuente": "Canal Trece",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MSXpTcGhxcmpKZmJLNW1aZzA1NS16VWdYaG54cE1jTEVIWUVINWhjdmJ1bGNXa0I5OVlMWGJIZkJNM0R1NVBFTk1FZlRoVmhnMkxDY2tRd0NHd01aQ1lrOWxEVElhS1VtaHJPV3diLUhUN1lPZUE?oc=5",
       "fecha": "2026-12-25T01:18:58+00:00",
-      "puntaje": 12.53,
+      "puntaje": 10.5,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,7 +25,7 @@
       "fuente": "El Tiempo",
       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPd1ZxbWJHejFKRkVCbUprQ3ZwQ1VONDZOcFo1UGdrSmFzelFHdXduYzVIc1NCb3ktbG1oV1BUUmctNDUtYWpIQm1BaHFyU1NYQ1NNbUpOMTRPM2toQ0d5UUVJZk8yWWQ5dTI5UExjc3VyclYtN3ZsNjhFOGpjY2lwTDBKSG4zblN2TVRmN2VoNVM5YlhGOVRqSGhMbDFmcVFQWUQzNExuLXZLMWpYUHhiOElXNWFsOVVDTjlrS2dPZXpucElON1pXQzJQZEptcWY4Y0xSS2VabEJIR2tockpfZTI4QU1NbHllcllMYkJ5Xzd0c2tsaTRtd3dVVkdDSVIzWFppaGVkRDBhNkJJTkhPWdIBlgJBVV95cUxOZWRUeGJBVHlNRXJZZmpFYmJWa2pvbFB5RHNkNlRDcmE4QlBKV3hhdWtIaEs1WG03aFc3RDFkeWcwcHBxUVZIa1RvSVViSGw2U1hJcVVmVmVmQ0Rpa0J0QU1MLWp2ck9QVUJLWm9PeVd6bGhCWDRBYTFJWjZ0MG92UFFqREVkajZKZ0NTY2tkWkkzUjNFM2JYS1Rmem83c1dFdUJjanAyZ1lxZzRmaVU5T0dENXpHb3JYU0ZJVmNST1Bid01KYVNHdmJreEhDUWhZektmWjVyRjhCcGtoUkIxT29LU0poWENOMG4zQ0RkMVlNMkc1azd6WDJxLWxPTVNKTW9zUUowQ1oxZ1g0MnhNaE1XUGwzZw?oc=5",
       "fecha": "2026-12-24T18:28:55+00:00",
-      "puntaje": 11.63,
+      "puntaje": 9.61,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -39,7 +39,21 @@
       "fuente": "Atlas Global de Riesgo",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQemo4dHkxcTF3U1U2R1k0Z2FJRENZSUxTSmVJckt6eFJtMUZTN0VuUExfNE1fcjgtMlk2VnZlRlVoNkdJYm9admxQZHBZY0hiQjhZUWxoTnpyMUNxUEt6LUNsLV9OS0ItTmVPZjk1SVBuT3h5ZkJQQ2oxWTlVSjhpWHNIQUVfcFo1alZ1Y0E5YlhTTE5JbjhIWEw3bGlFV2l6c3pKQV9Hcw?oc=5",
       "fecha": "2026-12-24T10:56:16+00:00",
-      "puntaje": 10.54,
+      "puntaje": 8.51,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "Bogotá registra una de las temperaturas más altas en su historia, según el Ideam",
+      "resumen": "Bogotá registra una de las temperaturas más altas en su historia, según el Ideam",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Agronegocios",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZy1WSWxWV1NoTVhzRzJCTXNPalpRZ3BaNm5kMGNDV2t2ekZOLTJreGRaMEhDemU3c3E3bi1Ja2dQTXg1YnNoVkROdG84YmVoeDgxUFRDSUdIMmtUMzNvNG9vTUF6UnBpV0hYMVNZTnpWNUZqYVFXaC1WUWZtTW8yYXpCb2N6VkJUdTRkMUQ2WlhvRU1pMFJxaTVadllERFlJSVJfeVJLUC1FbEFPT2tYUlJ3S1h0X2hJcHF5TmNvT0lSMGfSAcMBQVVfeXFMT1VjNlJRYW9xb2p1Q1VySUNEZ1I2UW9kMmMxNFpkVG1xQTBLdk5ROC11Z3VqZ2Q1TkpNUXhuUGVSa0JhMjRpM0xsY2M5eUdpMU9yMGI0cXFFZ0RuOVRvRUExV2JzRmJYOHd6aEM1TW9CUGU2NF81WE9VdEs1UEhIOWZGS05aWlFKSkUyRldQSHBZWEJ3cE9pOWhObU5ZdFlVUVdVdlBnbHZ0cm1xcXVVbFpFY0NMdVdPd0VCM0d6TVdyNEl3?oc=5",
+      "fecha": "2026-12-24T19:02:18+00:00",
+      "puntaje": 7.76,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -53,21 +67,7 @@
       "fuente": "Canal Trece",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ybzVNdl9DakxLYWpiS1VUTThFZ2REMlJqM1BOcldOZXJzWnBOcjM5LURuRjJJLVpOZl9UOHNKYm1RQmtJN0FqYjc4aUdSUEJfZWszanVPUVRMaUtVTU1wNTNEOTB0MHVTZ0VNRVBqVDZxa2w0TjhWWEkwN24?oc=5",
       "fecha": "2026-12-25T01:28:48+00:00",
-      "puntaje": 9.58,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "Ideam prevé hasta 40 °C en Valledupar y 24 °C en Bogotá para esta Nochebuena",
-      "resumen": "Ideam prevé hasta 40 °C en Valledupar y 24 °C en Bogotá para esta Nochebuena",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "Minuto30",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSi1JVzd1TDFpQUtjenlQdFFzcm5qU3IyaXU1ZkRvd3RxWXhVUm5ldkxLakNsYlZQbThrZFFHTmgyNkdmdkxJVUpYS2R0T2hZSl9XSGVPWlU2Y0hJMTN6bTloSXZZSjdRNndHc3ZqenpTNktEbGhobDFWb1FNUldhckYxcGtHQWVZRFdF?oc=5",
-      "fecha": "2026-12-24T20:22:11+00:00",
-      "puntaje": 8.16,
+      "puntaje": 7.55,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
