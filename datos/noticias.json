@@ -1,8 +1,22 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-24T22:46:18.235541+00:00",
+  "generado": "2026-12-25T03:00:22.058433+00:00",
   "edicion": "2026-12-24",
   "noticias": [
+    {
+      "categoria": "Mercados y precios",
+      "titulo": "Precio del café hoy en Colombia: a cómo está la carga y cómo se calcula",
+      "resumen": "Precio del café hoy en Colombia: a cómo está la carga y cómo se calcula",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "Canal Trece",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MSXpTcGhxcmpKZmJLNW1aZzA1NS16VWdYaG54cE1jTEVIWUVINWhjdmJ1bGNXa0I5OVlMWGJIZkJNM0R1NVBFTk1FZlRoVmhnMkxDY2tRd0NHd01aQ1lrOWxEVElhS1VtaHJPV3diLUhUN1lPZUE?oc=5",
+      "fecha": "2026-12-25T01:18:58+00:00",
+      "puntaje": 12.53,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
     {
       "categoria": "Clima",
       "titulo": "Ideam alerta por altas temperaturas en Navidad: reportan 11 municipios con registros superiores a 35 °C este 24 de diciembre; advierte por pronóstico",
@@ -11,7 +25,7 @@
       "fuente": "El Tiempo",
       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPd1ZxbWJHejFKRkVCbUprQ3ZwQ1VONDZOcFo1UGdrSmFzelFHdXduYzVIc1NCb3ktbG1oV1BUUmctNDUtYWpIQm1BaHFyU1NYQ1NNbUpOMTRPM2toQ0d5UUVJZk8yWWQ5dTI5UExjc3VyclYtN3ZsNjhFOGpjY2lwTDBKSG4zblN2TVRmN2VoNVM5YlhGOVRqSGhMbDFmcVFQWUQzNExuLXZLMWpYUHhiOElXNWFsOVVDTjlrS2dPZXpucElON1pXQzJQZEptcWY4Y0xSS2VabEJIR2tockpfZTI4QU1NbHllcllMYkJ5Xzd0c2tsaTRtd3dVVkdDSVIzWFppaGVkRDBhNkJJTkhPWdIBlgJBVV95cUxOZWRUeGJBVHlNRXJZZmpFYmJWa2pvbFB5RHNkNlRDcmE4QlBKV3hhdWtIaEs1WG03aFc3RDFkeWcwcHBxUVZIa1RvSVViSGw2U1hJcVVmVmVmQ0Rpa0J0QU1MLWp2ck9QVUJLWm9PeVd6bGhCWDRBYTFJWjZ0MG92UFFqREVkajZKZ0NTY2tkWkkzUjNFM2JYS1Rmem83c1dFdUJjanAyZ1lxZzRmaVU5T0dENXpHb3JYU0ZJVmNST1Bid01KYVNHdmJreEhDUWhZektmWjVyRjhCcGtoUkIxT29LU0poWENOMG4zQ0RkMVlNMkc1azd6WDJxLWxPTVNKTW9zUUowQ1oxZ1g0MnhNaE1XUGwzZw?oc=5",
       "fecha": "2026-12-24T18:28:55+00:00",
-      "puntaje": 12.81,
+      "puntaje": 11.63,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,7 +39,7 @@
       "fuente": "Atlas Global de Riesgo",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQemo4dHkxcTF3U1U2R1k0Z2FJRENZSUxTSmVJckt6eFJtMUZTN0VuUExfNE1fcjgtMlk2VnZlRlVoNkdJYm9admxQZHBZY0hiQjhZUWxoTnpyMUNxUEt6LUNsLV9OS0ItTmVPZjk1SVBuT3h5ZkJQQ2oxWTlVSjhpWHNIQUVfcFo1alZ1Y0E5YlhTTE5JbjhIWEw3bGlFV2l6c3pKQV9Hcw?oc=5",
       "fecha": "2026-12-24T10:56:16+00:00",
-      "puntaje": 11.71,
+      "puntaje": 10.54,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -33,43 +47,29 @@
     },
     {
       "categoria": "Mercados y precios",
-      "titulo": "Café Colombia Hoy 24/12: Sube casi 10% y se Acerca a 300¢",
-      "resumen": "Café Colombia Hoy 24/12: Sube casi 10% y se Acerca a 300¢",
+      "titulo": "Departamentos cafeteros: cuánto café se siembra en Huila, Tolima y otros seis territorios",
+      "resumen": "Departamentos cafeteros: cuánto café se siembra en Huila, Tolima y otros seis territorios",
       "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "Daily Forex",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRldMd1VqUWlpYkl4UXB4c1dyV0NKQzRZVlp0cWtsN3J5UkRPaU9DVV9zQWRpaEVUeHFVclZYamJfQzVUN2tzTExXdlVGNDhYLVdybWZWUnpZMTRLRmdtNlpHZDFjckZQckdqQWwtc2IwenVLQXBKSmsxMGlZa25LelhGT081U1NGdG82SVFJdnZIM2pnMFdEWUZkLXljQ2lwUjR4VU9LRGN4aEU4SktNMl9pRmgzckNxLUVmVndWX3B1WmV2T000czZBTUU?oc=5",
-      "fecha": "2026-12-24T15:25:49+00:00",
-      "puntaje": 7.96,
+      "fuente": "Canal Trece",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ybzVNdl9DakxLYWpiS1VUTThFZ2REMlJqM1BOcldOZXJzWnBOcjM5LURuRjJJLVpOZl9UOHNKYm1RQmtJN0FqYjc4aUdSUEJfZWszanVPUVRMaUtVTU1wNTNEOTB0MHVTZ0VNRVBqVDZxa2w0TjhWWEkwN24?oc=5",
+      "fecha": "2026-12-25T01:28:48+00:00",
+      "puntaje": 9.58,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
-      "categoria": "Sanidad",
-      "titulo": "🔵⚪️ La leptospirosis mantiene en alerta a Ica, donde el Minsa reportó 217 casos entre confirmados y probables, además de cuatro fallecimientos, dos de ellos aún bajo investigación. 📸 Foto: Difusión 📲 Lea la nota completa aquí: https://shorturl.at/vSvWS",
-      "resumen": "🔵⚪️ La leptospirosis mantiene en alerta a Ica, donde el Minsa reportó 217 casos entre confirmados y probables, además de cuatro fallecimientos, dos de ellos aún bajo investigación.",
-      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
-      "fuente": "Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHUFNuVHpkWHlZLU9vb3ZZWVdiNHdzZDFlVXN3ck9pVW5UejNaeGFac3lWMVYyN3NmcUREVVBJQUN1eFhNeEd1ckctenJONm1ZbUE?oc=5",
-      "fecha": "2026-12-23T19:24:34+00:00",
-      "puntaje": 7.4,
+      "categoria": "Clima",
+      "titulo": "Ideam prevé hasta 40 °C en Valledupar y 24 °C en Bogotá para esta Nochebuena",
+      "resumen": "Ideam prevé hasta 40 °C en Valledupar y 24 °C en Bogotá para esta Nochebuena",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Minuto30",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSi1JVzd1TDFpQUtjenlQdFFzcm5qU3IyaXU1ZkRvd3RxWXhVUm5ldkxLakNsYlZQbThrZFFHTmgyNkdmdkxJVUpYS2R0T2hZSl9XSGVPWlU2Y0hJMTN6bTloSXZZSjdRNndHc3ZqenpTNktEbGhobDFWb1FNUldhckYxcGtHQWVZRFdF?oc=5",
+      "fecha": "2026-12-24T20:22:11+00:00",
+      "puntaje": 8.16,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "Maquinaria agrícola para ganaderos del Huila contra la sequía",
-      "resumen": "Maquinaria agrícola para ganaderos del Huila contra la sequía",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "CONtexto ganadero",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObm0tdWMtZm1xX0F2dGN5SFFIMzdoMlo3RlFkU1JEZDFSN09sMlVZNG54VEozVTVMYVcxQmx4VmlQQk9QS0t5SEdjQW82Z0dYSXZCNzhwZXFtQlp0aGpRak9hdnR5OE81ekhIRTVadmQ0cndKNU9YOEVnVHRKWG1GMnpBR0szdWhIcll0S1dCQ1FQX1J5cjFwRWM0aHEyR1pVZXV6UldiUWltbDBDS00xZFRTVldHeW84WHl3bVdoZkJmUGhsbmtQYU1Gby02WlR6OHc?oc=5",
-      "fecha": "2026-12-23T17:52:40+00:00",
-      "puntaje": 5.97,
-      "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     }
