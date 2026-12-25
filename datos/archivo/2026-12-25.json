@@ -1,8 +1,36 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-25T17:40:09.628177+00:00",
+  "generado": "2026-12-25T22:46:20.127196+00:00",
   "edicion": "2026-12-25",
   "noticias": [
+    {
+      "categoria": "Clima",
+      "titulo": "Ideam reporta aumento de nubosidad y lluvias en varios departamentos de la región Caribe",
+      "resumen": "Ideam reporta aumento de nubosidad y lluvias en varios departamentos de la región Caribe",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Diario del Norte",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeWN6My1EU24wZUUycElEZGJub0wtZksteUJoZVppaE1ONDY2Z2x6U21GeTZ4aVk4d1FoX1d4bFp3VGFmSGRjWU1KanMxOTNBeFBuX1h0eXlLVlgtVGEyWXVRWTdjN2tBS1FzcENVTVlZOHZJYWJpN0dYd21VWHBDakdZSGJoWWJWQTNGSjhvTC1LRThPQjJGcXJTSlhCbjhyWFl5aWZQYVZXcEtrWjdmNEw3N1l3WURLd1pONEJvNmk?oc=5",
+      "fecha": "2026-12-25T21:42:21+00:00",
+      "puntaje": 15.7,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Sanidad",
+      "titulo": "Ica: El Niño, plagas y calor reducen entre 20 % y 40 % producción de uvas pisqueras",
+      "resumen": "Ica: El Niño, plagas y calor reducen entre 20 % y 40 % producción de uvas pisqueras",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSTltX01DMWQwYlYtZG41X2dYRllSS21FM1NHMHBhVHQ1cVBoZVFqTmo4VDZYNURzUHdKNEFkYWkxR2t3QmxQOGhIaU9nTzh3YmE1Ynh1R3dSNGJLQndvMS00ZHkyalFldDlsN1FaWGJFUV9CdTlGMzh2M2dJTWg3UTFpbTRmZ2N4cXJzRFdST1pjTk1iZlBMLUVIdVF0ZWlkY0RhWU9KYnVpWXdlUHZ0M2IxbTZGMzdvN3c?oc=5",
+      "fecha": "2026-12-25T18:13:18+00:00",
+      "puntaje": 13.74,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
     {
       "categoria": "Sanidad",
       "titulo": "Ica: fortalecen vigilancia epidemiológica frente al dengue en el hospital Félix Torrealva Gutiérrez",
@@ -11,7 +39,21 @@
       "fuente": "Diario Correo",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTVN4WXc0blIzUVdmekRsSGV4M0R5bEh1cXJ0cXJPaGMxclNQTG4zU0FaMXVFeHhyMk5OUG5DUmFJTjBBMDJTMjZVeS1sM3VzdFdMRTRnMnR6aHJpM3Z4WGdYZ0Z5M1ZKVnpVV3BvMVVhbGozbkhVN3ZKd0xPUjBWeG5rRzdPQ0NBdE8tQUJ6RVE5aFRwUnl5WVZyT2htcEFTZVVEc0sxamRZSWhtRGpYQ1I0djNJRE9ab0d1aEFYNDFzcy0yNldtSFRXaEx5Y0p5VjNoUzkxUndPd2fSAe8BQVVfeXFMTVB4ZU1tX1dvTTZXTEo4bDA0Y25oMlJnOXplX25rZXpGUzB5cTFVclhZOWFuUkFRVUFCTzNfXzJjQWZJR0IyLWxDcmRObmdrY3BxVGR1STM5MWg0Um13VHpMZTRadU9fOXphTDFSbVZNT0d4QnBpRDNTSjlFT2U0WEZhTnBJM0o1Q0ljbHN0aDlUbldsNFFNLVVMZUJNaElSZzNGMW1rcUdqSkdBbjBRdndyMTVwNUVJSUVzRDBvY2gtcVJnWjVEYzB0MjA0Sl9Db1NqWEZ4Mlh3QVhodkRocHBnRjBzaUZtZ1BWem5RM3M?oc=5",
       "fecha": "2026-12-25T12:28:00+00:00",
-      "puntaje": 10.55,
+      "puntaje": 9.14,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Mercados y precios",
+      "titulo": "La próxima frontera de la ganadería colombiana",
+      "resumen": "La próxima frontera de la ganadería colombiana",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "360 Radio",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTk1KcTFNTWZKWU50MDlRRmR6RUdlRkNWODUzVUpFRVlkaUR3aFRldVNLbnplVFFleXczY2wyN0RuMHo3dldnWHBJc2Z6OTAyVzBwbks0aHA4ZFRSY1JERjZ2eXNVaHFXTG5hMGRVMnlHeUxhNi1Ed2xpa1Jyc0puN0JwYlE?oc=5",
+      "fecha": "2026-12-25T17:18:56+00:00",
+      "puntaje": 8.48,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,49 +67,7 @@
       "fuente": "Revista Semana",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNlpTZjU4UDdLeWR5SlBESUx2RHp3R184SFJDSFRGOU1DM3FEOEUtb3FfUk8tcFJrUlZKU1lhdTRSelAtNVIzVXRfOXpDRjRHZTJrVnltRWxmNjFTNU14ajVrSFpIbjNoc3JDSTlGVFBnb3gxYmdJTUZjaEhnQmRpYXBfeXZHVm4tU2NNYTAySU9QVDNPVjYxRTdJVlhqTGxZZEIxOHdKTHJvekd1UlhUYWdBSGtha0Nmb1BCN191SXlMZVl0c290LXdLTTNMRnpjbk05RUhqLXNvN1ZscUpLT0d4RHpEQUVO?oc=5",
       "fecha": "2026-12-25T12:10:19+00:00",
-      "puntaje": 8.47,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Mercados y precios",
-      "titulo": "Precio del café hoy en Colombia: a cómo está la carga y cómo se calcula",
-      "resumen": "Precio del café hoy en Colombia: a cómo está la carga y cómo se calcula",
-      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "Canal Trece",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MSXpTcGhxcmpKZmJLNW1aZzA1NS16VWdYaG54cE1jTEVIWUVINWhjdmJ1bGNXa0I5OVlMWGJIZkJNM0R1NVBFTk1FZlRoVmhnMkxDY2tRd0NHd01aQ1lrOWxEVElhS1VtaHJPV3diLUhUN1lPZUE?oc=5",
-      "fecha": "2026-12-25T01:18:58+00:00",
-      "puntaje": 8.46,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "Ideam alerta por altas temperaturas en Navidad: reportan 11 municipios con registros superiores a 35 °C este 24 de diciembre; advierte por pronóstico",
-      "resumen": "Ideam alerta por altas temperaturas en Navidad: reportan 11 municipios con registros superiores a 35 °C este 24 de diciembre; advierte por pronóstico",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "El Tiempo",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPd1ZxbWJHejFKRkVCbUprQ3ZwQ1VONDZOcFo1UGdrSmFzelFHdXduYzVIc1NCb3ktbG1oV1BUUmctNDUtYWpIQm1BaHFyU1NYQ1NNbUpOMTRPM2toQ0d5UUVJZk8yWWQ5dTI5UExjc3VyclYtN3ZsNjhFOGpjY2lwTDBKSG4zblN2TVRmN2VoNVM5YlhGOVRqSGhMbDFmcVFQWUQzNExuLXZLMWpYUHhiOElXNWFsOVVDTjlrS2dPZXpucElON1pXQzJQZEptcWY4Y0xSS2VabEJIR2tockpfZTI4QU1NbHllcllMYkJ5Xzd0c2tsaTRtd3dVVkdDSVIzWFppaGVkRDBhNkJJTkhPWdIBlgJBVV95cUxOZWRUeGJBVHlNRXJZZmpFYmJWa2pvbFB5RHNkNlRDcmE4QlBKV3hhdWtIaEs1WG03aFc3RDFkeWcwcHBxUVZIa1RvSVViSGw2U1hJcVVmVmVmQ0Rpa0J0QU1MLWp2ck9QVUJLWm9PeVd6bGhCWDRBYTFJWjZ0MG92UFFqREVkajZKZ0NTY2tkWkkzUjNFM2JYS1Rmem83c1dFdUJjanAyZ1lxZzRmaVU5T0dENXpHb3JYU0ZJVmNST1Bid01KYVNHdmJreEhDUWhZektmWjVyRjhCcGtoUkIxT29LU0poWENOMG4zQ0RkMVlNMkc1azd6WDJxLWxPTVNKTW9zUUowQ1oxZ1g0MnhNaE1XUGwzZw?oc=5",
-      "fecha": "2026-12-24T18:28:55+00:00",
-      "puntaje": 7.56,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Sanidad",
-      "titulo": "Alerta por Leptospirosis en la Región Ica con Cuatro Fallecidos y 217 Casos",
-      "resumen": "Alerta por Leptospirosis en la Región Ica con Cuatro Fallecidos y 217 Casos",
-      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
-      "fuente": "Atlas Global de Riesgo",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQemo4dHkxcTF3U1U2R1k0Z2FJRENZSUxTSmVJckt6eFJtMUZTN0VuUExfNE1fcjgtMlk2VnZlRlVoNkdJYm9admxQZHBZY0hiQjhZUWxoTnpyMUNxUEt6LUNsLV9OS0ItTmVPZjk1SVBuT3h5ZkJQQ2oxWTlVSjhpWHNIQUVfcFo1alZ1Y0E5YlhTTE5JbjhIWEw3bGlFV2l6c3pKQV9Hcw?oc=5",
-      "fecha": "2026-12-24T10:56:16+00:00",
-      "puntaje": 6.46,
+      "puntaje": 7.06,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
