@@ -1,6 +1,6 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-25T22:46:20.127196+00:00",
+  "generado": "2026-12-26T02:55:14.658066+00:00",
   "edicion": "2026-12-25",
   "noticias": [
     {
@@ -11,7 +11,7 @@
       "fuente": "Diario del Norte",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeWN6My1EU24wZUUycElEZGJub0wtZksteUJoZVppaE1ONDY2Z2x6U21GeTZ4aVk4d1FoX1d4bFp3VGFmSGRjWU1KanMxOTNBeFBuX1h0eXlLVlgtVGEyWXVRWTdjN2tBS1FzcENVTVlZOHZJYWJpN0dYd21VWHBDakdZSGJoWWJWQTNGSjhvTC1LRThPQjJGcXJTSlhCbjhyWFl5aWZQYVZXcEtrWjdmNEw3N1l3WURLd1pONEJvNmk?oc=5",
       "fecha": "2026-12-25T21:42:21+00:00",
-      "puntaje": 15.7,
+      "puntaje": 14.55,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -19,27 +19,41 @@
     },
     {
       "categoria": "Sanidad",
-      "titulo": "Ica: El Niño, plagas y calor reducen entre 20 % y 40 % producción de uvas pisqueras",
-      "resumen": "Ica: El Niño, plagas y calor reducen entre 20 % y 40 % producción de uvas pisqueras",
-      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
-      "fuente": "Agencia Andina",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSTltX01DMWQwYlYtZG41X2dYRllSS21FM1NHMHBhVHQ1cVBoZVFqTmo4VDZYNURzUHdKNEFkYWkxR2t3QmxQOGhIaU9nTzh3YmE1Ynh1R3dSNGJLQndvMS00ZHkyalFldDlsN1FaWGJFUV9CdTlGMzh2M2dJTWg3UTFpbTRmZ2N4cXJzRFdST1pjTk1iZlBMLUVIdVF0ZWlkY0RhWU9KYnVpWXdlUHZ0M2IxbTZGMzdvN3c?oc=5",
-      "fecha": "2026-12-25T18:13:18+00:00",
-      "puntaje": 13.74,
-      "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Sanidad",
-      "titulo": "Ica: fortalecen vigilancia epidemiológica frente al dengue en el hospital Félix Torrealva Gutiérrez",
-      "resumen": "Ica: fortalecen vigilancia epidemiológica frente al dengue en el hospital Félix Torrealva Gutiérrez",
+      "titulo": "Ica: incautan juguetes que no cumplían las exigencias sanitarias y eran vendidos por campaña navideña",
+      "resumen": "Ica: incautan juguetes que no cumplían las exigencias sanitarias y eran vendidos por campaña navideña",
       "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
       "fuente": "Diario Correo",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTVN4WXc0blIzUVdmekRsSGV4M0R5bEh1cXJ0cXJPaGMxclNQTG4zU0FaMXVFeHhyMk5OUG5DUmFJTjBBMDJTMjZVeS1sM3VzdFdMRTRnMnR6aHJpM3Z4WGdYZ0Z5M1ZKVnpVV3BvMVVhbGozbkhVN3ZKd0xPUjBWeG5rRzdPQ0NBdE8tQUJ6RVE5aFRwUnl5WVZyT2htcEFTZVVEc0sxamRZSWhtRGpYQ1I0djNJRE9ab0d1aEFYNDFzcy0yNldtSFRXaEx5Y0p5VjNoUzkxUndPd2fSAe8BQVVfeXFMTVB4ZU1tX1dvTTZXTEo4bDA0Y25oMlJnOXplX25rZXpGUzB5cTFVclhZOWFuUkFRVUFCTzNfXzJjQWZJR0IyLWxDcmRObmdrY3BxVGR1STM5MWg0Um13VHpMZTRadU9fOXphTDFSbVZNT0d4QnBpRDNTSjlFT2U0WEZhTnBJM0o1Q0ljbHN0aDlUbldsNFFNLVVMZUJNaElSZzNGMW1rcUdqSkdBbjBRdndyMTVwNUVJSUVzRDBvY2gtcVJnWjVEYzB0MjA0Sl9Db1NqWEZ4Mlh3QVhodkRocHBnRjBzaUZtZ1BWem5RM3M?oc=5",
-      "fecha": "2026-12-25T12:28:00+00:00",
-      "puntaje": 9.14,
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTWhVQWMtWXBDdldkMmdRQzdSUHRNQ19tUG0xcTlTRGcyVEMyU2hSdHFXWWQyY2ZnWUVldjFscG1FV1VDNjJORERUX1dCTEpUODViLXcxOGMwNU9MMVNFWElwN1BIQTNTYUt4ck5QRThCZzcxUVVwNVdsdnFFWkgwcDhCVm8yem04T1NfV0g4VlZwdUVieDZVS2I3bHNpUXd0NWFqcnp6LXZrNHNScHpfTmZ3bVRyM1hDNl91bkJMbWdBcm9RMXptU0FDYXh4alc4RmpNTmVXY1JLc0taU1HSAfIBQVVfeXFMUE9NN193ZGg1OEU2cXhnLWhoRExxZEpDSzAwZWtPQmhIX21zdnFnSWhWLThTTUVQZ3diazhNSGoyZHI5TXdIVGgwd0hhUXBxVHlnbFJiZWxZdklwR0tJc0JBTWdHR0M0TV91RmJ6MXo3OXl0UDJRem9scDFPUFNfeGpxOFJrdTlfWlJPVzZaZ19ETG5Jczk2Y1BHd21WSThlQlNYTnZlSVRvbjFEeVR3ZVM0YjJxdEoySDkzUzVHaDVra2JXOFpMbEdtQkQ1bGwtX2wtYmRNRGJWTEN0bkl2Ykg0TUlWY3RkYmNPNjJNb0RneGc?oc=5",
+      "fecha": "2026-12-25T18:59:00+00:00",
+      "puntaje": 9.8,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Sanidad",
+      "titulo": "Recuperan la visión en el mes navideño en Ica: realizan 16 cirugías de cataratas con nuevos equipos",
+      "resumen": "Recuperan la visión en el mes navideño en Ica: realizan 16 cirugías de cataratas con nuevos equipos",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "Diario Correo",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMUxTaEVNamJRU281SVBWSnBkZ1U0VC1SZndfc2k2VDhQaWE3emowTk5SUUpQZHpyb2VwSG1aQzlnS0x4X192QXdIdUF1UjgxV3NQOFItdnl3Z2dHaU15UXktM0ZvSmNTcXdRaGFEVmJTYUJBY1JMMHFWVDlfcWI0VmE5TDlIR2FMMzhvempnWmZNVUtRdmNoLUxIZEtsbkoza2RJXzEzQVcyU240anJncnczQm1QTXBfM0FCNE5RdHkwbE5RSDJhZWVmRTZDUVZ4dnp3cDhraVZ5NzTSAe8BQVVfeXFMTmJTLU9BUmFXa1VnV295Y0ZCWkQ5M3NHQkZfM0NmSVV1TUtzdEJFRVFCRW1lVXItSkZNRFYtRmNaZHoxT0NCUm9MeWszODRMRkwyT3Z6dkp2LWIwalh3a1FLaHNCX3JJM2dELVNpNlR1UEpYTnd3SWRvbGxUU3dkbVV0bDkySGMtdDNneUFYOTZRUnRSWWtrb1dIYkJnWmJwSGZsd1M1NUd0VFlzcXlqYm91YjFzNzBtQXdwS1hGNkFRSUE1V2x6VjJmLVNWYk9WRnp0bm90SjRnOTlGTk5RYWVuZVBGamlXV3hrMEZRbGM?oc=5",
+      "fecha": "2026-12-25T18:35:00+00:00",
+      "puntaje": 9.68,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Agro general",
+      "titulo": "Juan Camilo Restrepo acusa al Gobierno de De La Espriella de pagar un «rescate extorsivo» con el agro colombiano",
+      "resumen": "Juan Camilo Restrepo acusa al Gobierno de De La Espriella de pagar un «rescate extorsivo» con el agro colombiano",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "Diario La Libertad",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdGpLUk1OcVpmdXY3bXdVSVFQM3h1RDBSY0Zvc0Vic1pYc0pPVVYwVUFvaldUOHlPYjhUcXR3Q2pJUGFaTnQ4OGhsVHh3NGx1d1NiMU4talpyMjY4SE16am1VMkl3RHptVzg4eElBSnlydzE0dVN4aDNKS2cwSWQ0QjhaQWQ3bTNtQ1FTejRxQzNyY1dLMFplc3V1RWI1ZXpYV2pVTlUyTk1NSm95SjZLVWhkT0ZwNmJYbFFYT1NxbW8zY0toS0lta1g2SkFzUFBLdzhLWmNaV0duRjRZN0JScU9rUHAtdw?oc=5",
+      "fecha": "2026-12-26T01:39:08+00:00",
+      "puntaje": 9.65,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -52,22 +66,8 @@
       "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
       "fuente": "360 Radio",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTk1KcTFNTWZKWU50MDlRRmR6RUdlRkNWODUzVUpFRVlkaUR3aFRldVNLbnplVFFleXczY2wyN0RuMHo3dldnWHBJc2Z6OTAyVzBwbks0aHA4ZFRSY1JERjZ2eXNVaHFXTG5hMGRVMnlHeUxhNi1Ed2xpa1Jyc0puN0JwYlE?oc=5",
-      "fecha": "2026-12-25T17:18:56+00:00",
-      "puntaje": 8.48,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "¿Sigue la fiesta o se va de paseo? Tenga en cuenta el pronóstico del Ideam para este viernes, 25 de diciembre",
-      "resumen": "¿Sigue la fiesta o se va de paseo? Tenga en cuenta el pronóstico del Ideam para este viernes, 25 de diciembre",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "Revista Semana",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNlpTZjU4UDdLeWR5SlBESUx2RHp3R184SFJDSFRGOU1DM3FEOEUtb3FfUk8tcFJrUlZKU1lhdTRSelAtNVIzVXRfOXpDRjRHZTJrVnltRWxmNjFTNU14ajVrSFpIbjNoc3JDSTlGVFBnb3gxYmdJTUZjaEhnQmRpYXBfeXZHVm4tU2NNYTAySU9QVDNPVjYxRTdJVlhqTGxZZEIxOHdKTHJvekd1UlhUYWdBSGtha0Nmb1BCN191SXlMZVl0c290LXdLTTNMRnpjbk05RUhqLXNvN1ZscUpLT0d4RHpEQUVO?oc=5",
-      "fecha": "2026-12-25T12:10:19+00:00",
-      "puntaje": 7.06,
+      "fecha": "2026-12-26T00:21:49+00:00",
+      "puntaje": 9.29,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
