@@ -1,8 +1,22 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-27T07:04:40.564569+00:00",
+  "generado": "2026-12-27T14:28:46.987197+00:00",
   "edicion": "2026-12-27",
   "noticias": [
+    {
+      "categoria": "Clima",
+      "titulo": "Ideam mantiene alerta naranja en Atlántico, Magdalena y Bolívar por fuertes vientos",
+      "resumen": "Ideam mantiene alerta naranja en Atlántico, Magdalena y Bolívar por fuertes vientos",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Blu Radio",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkZOc2ZaUndRTW5nLXh5SU5vREg3LTh0ZC1KMmdZMTNJTU4xOVB1bF9ObkVKNHVJRHctcEpTVlpnQnNBcGtHd19RWVdPV1lzdHk4NlhCNklhcUV5QVF4cGhYZm0wT1BwNVY4X2MxQ09nM3c1TnR0S2VwSFpKRllZZFNqMFZ2cko2TWczOGZwcXJVcEFSNzBBTEp2UUNtSF9rR0F1WTRialhsX0MtSEs4QW9DRXF6V1JCM29WbVN6MFBWbERsY0FV0gHUAUFVX3lxTE9ILU5QdkRLcEFtOERxQVE2d1lkZ1hDYUItVGVkWm5FdmFmRU53ZDRSTDZDb2U4QmNkWjdBMmt4cUxmaGlnWUlYdnhPOXZyVFFvVHhpMXphM0dFSzA3S0lkY0lLNzRUbnJXZ0liOHl2T3VVb2xFb08wUnlpdWFiTEhGdTBUWDZwWTNKUE1FclhPa21WZHlhTENqbEwyM2xhVG5SVl9JVHBJeHo3Mm1jb0NvckRVcDBsWG90dExFVmRFM08zWHdQU21GUVFsRTFKMlNiSXUz?oc=5",
+      "fecha": "2026-12-27T13:59:30+00:00",
+      "puntaje": 16.86,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
     {
       "categoria": "Agro general",
       "titulo": "Monómeros celebra 59 años impulsando el agro y el desarrollo industrial desde Barranquilla",
@@ -11,7 +25,7 @@
       "fuente": "Notas de Actualidad",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWhnSENicU9Zb1VnSi1NRFJuOURuS0E4NzZGSUFrRzBtdWlLZENSQzk2MTZmSVNDNEtRTEp2QjQxZ1NBWDFwN1hxdHJldENyZWt4YmtCb1VWVE5zNWNzYk9YT1hUTEJEVGZmbHZzTjNtSGdibUdaU1J0eW9xMDlKeV9HMmZkNl9uYlRTajBVUERWY3lOVm4tODJiS2hMc0V2dXQ4NXVYdlllWnh1dEs5UjBQNWI5WnF5NTVXZFdR?oc=5",
       "fecha": "2026-12-26T20:44:12+00:00",
-      "puntaje": 7.13,
+      "puntaje": 5.07,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,35 +39,7 @@
       "fuente": "Facebook",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZ0YwN3A4YlA0TERwd21lOFFXREw3TkFKTUx1a29OZ3o5LTB6X1BnSjlHZGJ3d1lMdmx4X2dhbUJfTnFUa3BQUnFjY3VwUU10d1dVQTFsaW9oVDRNQ1E3UUVfN2E2UWZDNFNCZHptTmc5MktrWkpncnotcWwwU2JNYV9xX0JWRExYRjVKMTZMeUNXX2pSMGZ4bnlvQkFXcHJydEtWSXpGREJoZmhObkpxWlAyOTFjcGNNcldidWJ2eVhscU53RGJMZmdlM2JCeVFIY3FNUDBSSjZKWWp4MWY5TG5BeDFDYkRaSVE?oc=5",
       "fecha": "2026-12-26T06:03:38+00:00",
-      "puntaje": 7.05,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "Ideam reporta aumento de nubosidad y lluvias en varios departamentos de la región Caribe",
-      "resumen": "Ideam reporta aumento de nubosidad y lluvias en varios departamentos de la región Caribe",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "Diario del Norte",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeWN6My1EU24wZUUycElEZGJub0wtZksteUJoZVppaE1ONDY2Z2x6U21GeTZ4aVk4d1FoX1d4bFp3VGFmSGRjWU1KanMxOTNBeFBuX1h0eXlLVlgtVGEyWXVRWTdjN2tBS1FzcENVTVlZOHZJYWJpN0dYd21VWHBDakdZSGJoWWJWQTNGSjhvTC1LRThPQjJGcXJTSlhCbjhyWFl5aWZQYVZXcEtrWjdmNEw3N1l3WURLd1pONEJvNmk?oc=5",
-      "fecha": "2026-12-25T21:42:21+00:00",
-      "puntaje": 6.73,
-      "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "Juan Camilo Restrepo acusa al Gobierno de De La Espriella de pagar un «rescate extorsivo» con el agro colombiano",
-      "resumen": "Juan Camilo Restrepo acusa al Gobierno de De La Espriella de pagar un «rescate extorsivo» con el agro colombiano",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Diario La Libertad",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdGpLUk1OcVpmdXY3bXdVSVFQM3h1RDBSY0Zvc0Vic1pYc0pPVVYwVUFvaldUOHlPYjhUcXR3Q2pJUGFaTnQ4OGhsVHh3NGx1d1NiMU4talpyMjY4SE16am1VMkl3RHptVzg4eElBSnlydzE0dVN4aDNKS2cwSWQ0QjhaQWQ3bTNtQ1FTejRxQzNyY1dLMFplc3V1RWI1ZXpYV2pVTlUyTk1NSm95SjZLVWhkT0ZwNmJYbFFYT1NxbW8zY0toS0lta1g2SkFzUFBLdzhLWmNaV0duRjRZN0JScU9rUHAtdw?oc=5",
-      "fecha": "2026-12-26T01:39:08+00:00",
-      "puntaje": 1.83,
+      "puntaje": 4.99,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
