@@ -1,0 +1,49 @@
+{
+  "servicio": "Agro en 5 · AGRODASIN",
+  "generado": "2026-12-28T06:05:31.748110+00:00",
+  "edicion": "2026-12-28",
+  "noticias": [
+    {
+      "categoria": "Clima",
+      "titulo": "IDEAM prevé lluvias en Boyacá y otras regiones hasta el 27 de diciembre",
+      "resumen": "IDEAM prevé lluvias en Boyacá y otras regiones hasta el 27 de diciembre",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "www.boyacadigital.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2o3eXBEbjN6NmhXSFpJbmZOYjhCdFZwRnd2YVVvXzRqaktoVGFsTmVGVlR0emZKUFpkd0RKY1VzRUtHaEFXeFNVZW9IMzByeXZkTFJlRlZ4Mnh6SnZrUDV6ay0yQmNueW4zX3NjMHZlcThPdFFvYUZ4Q3FmdXNvSjBEQkJKczdTbTZzZ2J6dF9sNEFuN2tqVkI1OF9LT0s1emc?oc=5",
+      "fecha": "2026-12-28T03:02:22+00:00",
+      "puntaje": 14.15,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "Ideam mantiene alerta naranja en Atlántico, Magdalena y Bolívar por fuertes vientos",
+      "resumen": "Ideam mantiene alerta naranja en Atlántico, Magdalena y Bolívar por fuertes vientos",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "hoy diario del magdalena",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNU1UT0lsR2ppa3o3ZXJyaVJOZkk4SWkyZzhFb2QwVGpkZTVoRFpHNWZNSFZnbnhQZWVuUk9CeFI3eVRSVW95TmxHa3k3Vl8wWDZQVlFkVXJGdU52cGlEbnBMa242cmhqQVJ3WlBnOW5OUW9CalJoRE9NUTJPT3phNHEzOFlLaW4zWm9IVHotMDVwbHJqZF8wcE8tdHZ4RFhEUXJGT01mU2RaT3VOV1FjUHVtOHhtc2VjNEpjZDdqOEwwMzktT05BOXNFRjUzbUlnRFc4?oc=5",
+      "fecha": "2026-12-27T14:34:00+00:00",
+      "puntaje": 12.69,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Agro general",
+      "titulo": "Monómeros celebra 59 años impulsando el agro y el desarrollo industrial desde Barranquilla",
+      "resumen": "Monómeros celebra 59 años impulsando el agro y el desarrollo industrial desde Barranquilla",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "Notas de Actualidad",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWhnSENicU9Zb1VnSi1NRFJuOURuS0E4NzZGSUFrRzBtdWlLZENSQzk2MTZmSVNDNEtRTEp2QjQxZ1NBWDFwN1hxdHJldENyZWt4YmtCb1VWVE5zNWNzYk9YT1hUTEJEVGZmbHZzTjNtSGdibUdaU1J0eW9xMDlKeV9HMmZkNl9uYlRTajBVUERWY3lOVm4tODJiS2hMc0V2dXQ4NXVYdlllWnh1dEs5UjBQNWI5WnF5NTVXZFdR?oc=5",
+      "fecha": "2026-12-26T20:44:12+00:00",
+      "puntaje": 0.73,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    }
+  ]
+}
