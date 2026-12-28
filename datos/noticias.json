@@ -1,31 +1,17 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-28T06:05:31.748110+00:00",
+  "generado": "2026-12-28T20:54:11.124859+00:00",
   "edicion": "2026-12-28",
   "noticias": [
     {
-      "categoria": "Clima",
-      "titulo": "IDEAM prevé lluvias en Boyacá y otras regiones hasta el 27 de diciembre",
-      "resumen": "IDEAM prevé lluvias en Boyacá y otras regiones hasta el 27 de diciembre",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "www.boyacadigital.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb2o3eXBEbjN6NmhXSFpJbmZOYjhCdFZwRnd2YVVvXzRqaktoVGFsTmVGVlR0emZKUFpkd0RKY1VzRUtHaEFXeFNVZW9IMzByeXZkTFJlRlZ4Mnh6SnZrUDV6ay0yQmNueW4zX3NjMHZlcThPdFFvYUZ4Q3FmdXNvSjBEQkJKczdTbTZzZ2J6dF9sNEFuN2tqVkI1OF9LT0s1emc?oc=5",
-      "fecha": "2026-12-28T03:02:22+00:00",
-      "puntaje": 14.15,
-      "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "Ideam mantiene alerta naranja en Atlántico, Magdalena y Bolívar por fuertes vientos",
-      "resumen": "Ideam mantiene alerta naranja en Atlántico, Magdalena y Bolívar por fuertes vientos",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "hoy diario del magdalena",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNU1UT0lsR2ppa3o3ZXJyaVJOZkk4SWkyZzhFb2QwVGpkZTVoRFpHNWZNSFZnbnhQZWVuUk9CeFI3eVRSVW95TmxHa3k3Vl8wWDZQVlFkVXJGdU52cGlEbnBMa242cmhqQVJ3WlBnOW5OUW9CalJoRE9NUTJPT3phNHEzOFlLaW4zWm9IVHotMDVwbHJqZF8wcE8tdHZ4RFhEUXJGT01mU2RaT3VOV1FjUHVtOHhtc2VjNEpjZDdqOEwwMzktT05BOXNFRjUzbUlnRFc4?oc=5",
-      "fecha": "2026-12-27T14:34:00+00:00",
-      "puntaje": 12.69,
+      "categoria": "Mercados y precios",
+      "titulo": "Colombia impulsa la agroindustrialización para convertir la Orinoquía y La Mojana en regiones líderes en producción agrícola y ganadera",
+      "resumen": "Colombia impulsa la agroindustrialización para convertir la Orinoquía y La Mojana en regiones líderes en producción agrícola y ganadera",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "Uruguay Al Día",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRWNtZmt6LVBvQ1gxUUl1X3p2dTBnQzJDTXR6ZTQzU2M4WUZwS3RWcVNBYUw4Rm8zVkhBeVZDY1p5YjN4cGI0dFpXM0Y2a3daSURMaWM4bWxlQ3NsUEt2ZDh1b1FtMXcxZ2w2R3BwQi1CSUZxLXdvblhZZzhZdkZROXIwSDhwc0FJZ1UtSTZZaWw1dVFnYVhUUzBtUTVwWVp5Nk02dEotbUg5WFpEZ2MxeEFaR2FSVUYxdWJuSDBKSElHNTA4ZU9zclpNTjlwSjBCMUI0b0hjZG9GaEtnN1NQYlNIVHhFanNiYkhBbkxvNEZnWEdSZ1E4?oc=5",
+      "fecha": "2026-12-28T20:02:00+00:00",
+      "puntaje": 13.76,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -33,13 +19,55 @@
     },
     {
       "categoria": "Agro general",
-      "titulo": "Monómeros celebra 59 años impulsando el agro y el desarrollo industrial desde Barranquilla",
-      "resumen": "Monómeros celebra 59 años impulsando el agro y el desarrollo industrial desde Barranquilla",
+      "titulo": "Instituto Colombiano Agropecuario - Instituto Colombiano Agropecuario",
+      "resumen": "Instituto Colombiano Agropecuario - Instituto Colombiano Agropecuario",
       "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Notas de Actualidad",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTWhnSENicU9Zb1VnSi1NRFJuOURuS0E4NzZGSUFrRzBtdWlLZENSQzk2MTZmSVNDNEtRTEp2QjQxZ1NBWDFwN1hxdHJldENyZWt4YmtCb1VWVE5zNWNzYk9YT1hUTEJEVGZmbHZzTjNtSGdibUdaU1J0eW9xMDlKeV9HMmZkNl9uYlRTajBVUERWY3lOVm4tODJiS2hMc0V2dXQ4NXVYdlllWnh1dEs5UjBQNWI5WnF5NTVXZFdR?oc=5",
-      "fecha": "2026-12-26T20:44:12+00:00",
-      "puntaje": 0.73,
+      "fuente": "Instituto Colombiano Agropecuario - ICA",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN3JPTUE3OGNybm5oNllKUEdhN1hBdWF3ZC1QbXZIdl92OG1nc3hGZFVDbzRwdVJEVmljaTFhWmcyRkd4VXdLb0ZCbmlOTUktd0lBdE5PQzAzSS1SVkRCSXEtN2lzcEtPM0R2WURJUWtFTFVGcHo2QWg4MFY2ZUd2QlRyZw?oc=5",
+      "fecha": "2026-12-28T20:48:47+00:00",
+      "puntaje": 12.97,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Agro general",
+      "titulo": "Caficultores de Riofrío, Trujillo y Bolívar encuentran nuevas formas de producir y vender con apoyo de Valle Agro5",
+      "resumen": "Caficultores de Riofrío, Trujillo y Bolívar encuentran nuevas formas de producir y vender con apoyo de Valle Agro5",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "Gobernación del valle",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUjRwcks2a0hXbWpCeW1RcGttSkhYbk5jOFVCSHljWTgyZ19DUDJyS0hMZjVMVHZHZ1ZCdHdpLVp6U3VlclJObjBrb0VGUldfUWhQUWNLSzZVVmlkSk84WVZfcjJ5d1hRaGE4bWRyNFNvYmZfWjExRVVuaFZDM1N4d3dqemo3dXktWDNwRWZBdE5iX0JIY2xZb2JTT0hVc0psNngyRU04RjF2TWhjU1gtbHdPYlBLUG1fd1dFUTZyeUtsbkIxeS1NWEgyZGgxTE1zbmVKeVR1VWZSNEw1VEhUMnF6Um5Qc3VlUU0td2NaYW9oMFdFN0dpcEViRQ?oc=5",
+      "fecha": "2026-12-28T16:39:00+00:00",
+      "puntaje": 12.82,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "Ideam alerta por crecientes de ríos en Nariño",
+      "resumen": "Ideam alerta por crecientes de ríos en Nariño",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "Diario del Sur",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSVBSVlpMZmVtWkRDWTQ0ZXpabWxYNVVUR3M2NG10emwwUkJKNUxSelJ5a0RKdUxmRTl0MEprczQ5cFY3RWFMblR2TXhKZ3VhMEQzN2ZrYURubG44ZGdYYzk0WFJ1RUpEb0pWcjZVdVlJZzhHcUt0VjZQd25oWVhsQ29PN3E5aVhHSVdGVW93SGNIWnRwUDVTMmpfQTRReW1GN2RUb1Nwcw?oc=5",
+      "fecha": "2026-12-28T13:22:47+00:00",
+      "puntaje": 10.91,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Mercados y precios",
+      "titulo": "Ganado gordo y premios en juego por el mejor lote en el Meta",
+      "resumen": "Ganado gordo y premios en juego por el mejor lote en el Meta",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "CONtexto ganadero",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVWpxUDMyTjNhQmxfbVRZQW80SkJGdDloNTVPYmxkMkxoNk5OZG1TOEt0Y1pEb29jeEVGWnlrSXpxWVdBR0lEaDdTS0JsRHM5dVhTamhBODZ4Vm43QnRRcFowcUN2aVYta25HdVUzWlc1endlTG1GdzlUTjh5RGhodjQtTzJQZHd4MTU4b1NnNFlPVzd4R2wzWjNVdUJ4Y0FsbnlBcA?oc=5",
+      "fecha": "2026-12-28T15:29:11+00:00",
+      "puntaje": 10.5,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
