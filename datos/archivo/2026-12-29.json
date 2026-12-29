@@ -1,33 +1,19 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-29T18:08:43.471738+00:00",
+  "generado": "2026-12-29T23:28:05.547298+00:00",
   "edicion": "2026-12-29",
   "noticias": [
     {
-      "categoria": "Clima",
-      "titulo": "Ideam advierte por temperaturas de hasta 39 °C en el Caribe: Barranquilla llegará a 36 grados y seguirán las lluvias en otras regiones",
-      "resumen": "Ideam advierte por temperaturas de hasta 39 °C en el Caribe: Barranquilla llegará a 36 grados y seguirán las lluvias en otras regiones",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "Diario La Libertad",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxON21ULUFOTHlfNVV3MkJvWEFaMFl6MFlkZm1zaDFUa2JVOGR1cFBOU295LTc3NU9wSW1nY1ZPcEJaNmF4allhbDV6UUZRYnNUUkNQaXZlZVRkNzQ5eUV3akx6S21oQlFBdDJ2WXhybmR4T1FWNFh5NHM4dWJvM0JpM25UR3VFN0ZZUmdRUmxaSEJ3QXhGT25hRzR3c0YtRl9qekI1dXoyUld0RHpKU1paWGl4RWR4bnhMeFhJc210LU9WUnI4bUNlYzM3blVTcjFfNm9tY0xzSmNDYkdQZU1EYm5YOXlKSHpZY0RpR0tNUWNVZ3Rfb2UxYlhRbkJvS1VZMGFr?oc=5",
-      "fecha": "2026-12-29T11:10:02+00:00",
-      "puntaje": 14.06,
+      "categoria": "Sanidad",
+      "titulo": "Arroceros deberán registrar su intención de siembra para 2027 a través de un app del ICA",
+      "resumen": "Arroceros deberán registrar su intención de siembra para 2027 a través de un app del ICA",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "agronegocios",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb1RFLVBWNkpMeUpFOXlxZ0hFaFRmTFpWOVJCaDNDeThRUXJXX0V1YWVkS2x5cDZBTkU3VDhxZFRpQXRxVmNTLXJNM2o5RV9uTXpzbXBEWDI5NmZPZmthOXdBeVliOV9Tb0R2cWt0Skc4V3V6V0Z1RjRsWUtDRlBiRllYTFJROVJIeElaZjlrWXdNbG41ZVdQbjhUanRBVXdPWmgtdjM4MG1iMWc1V3haU09BY0phbDFuSjNpTHpMYWFtc29sSWtxYTY0bW1pTEExLUHSAdIBQVVfeXFMT2JsSGRXR1UxUzVRVmMwcG0zcURYVS1YczNoSHZFQ2NqeDF2V3RGaEVLTUtzUUNHRWFrdmkwT2RvcFh5TE1PZVZ2MU5MN3F2TGluZm5UNXVLd0V0OU1KVkd6RkhMckNkc3dsN2hicXhmM3paelpYbkFUYm1mRVR4Z0h3MzlBcUxDM0Y1MXdRLVdPbFZNVWpDUl9fVHVmRnJVUjI4QWVmYjc5Y0NSVTNJZXVJZmhsTklDaDJGbWhOeFo5ckp4WXEzNEU0alBXSFB3U1N3?oc=5",
+      "fecha": "2026-12-29T17:00:26+00:00",
+      "puntaje": 12.21,
       "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "Lluvias en Año Nuevo: el pronóstico del Ideam para el 30 y 31 de diciembre, región por región y las ciudades más calientes",
-      "resumen": "Lluvias en Año Nuevo: el pronóstico del Ideam para el 30 y 31 de diciembre, región por región y las ciudades más calientes",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "El Tiempo",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPblFFNXRNTi1kUFhEUmg3UHJlc0lTVUZ1TVJpRFlRVGlHQUVVOUhVRExoMkdiWnd3OUEwLUhvT3BmLWVjR1ZGMjJ5TzdBSDZ3cklIWEJIYmR1OVk1Sko1VUhTdjZBLXRYaWFZYWg1OU1PRF9kdXVqSnFMTUlPd08zaUJiVkxhaUJSdnFuVHBENzk2M2pYY1htNTgtRjdTdVhKRW15RllMRHdmTHQyZHpacElUV3d5blJuZGJ0bEpBc3VyYkFhRmUyUGtESV94NTRDMWs1SENBVktmMDAyZGZ5Q1VrOEdmUXFDY2U0NW9TYm1ZVGcwTC1NY0pzZmp6cEhYT3hxOENuOErSAY4CQVVfeXFMTmhVYnRvN3VQWjRCekw4anRXNmpsWU9FZmRjbkJ3NU1taXlDVVFwSVV4NlRTNGlNNnBjUTUtbExPQXNIMGFtSlMtcG9RNUNIcjJ0Umc3MTFSaTA4bEJoRUgteFY2YjdiSG5zSTRKVWRqNVpHRDNXa0wybGlrbkxpZG11NHVMODhWWl9oMkNkNENYbk5iZzctUi1SZ3JiUUt1NFc4S1ZWUTgtRXVkTkR1b0pZMVYwekx1dF9mS245bHRRdDBta21BMmd3anlVMm1aemZkbDVES0RwMUk4bHl1NFJvRTBQNDJYbVFRY0tidTR5emFteVQ4akpKZHcwTHUySnhCRGdSN3ZGeVdvcWNn?oc=5",
-      "fecha": "2026-12-29T14:25:00+00:00",
-      "puntaje": 11.96,
-      "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
@@ -39,7 +25,21 @@
       "fuente": "Instituto Colombiano Agropecuario - ICA",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPbU85RGdLczFMNVBqeXZoSUx6UldIYzFSeFpwX1pWdFc2czh5UDNwTDV4N0ZuMEdna2paSzdHdDdhT1BsNFJtaTJIbE5Ib2R3N2NHRExFc05kVnBsTEoyMWxBaFgxRVBFVmk0RTBCc3dPYUV1YkJV?oc=5",
       "fecha": "2026-12-29T13:44:59+00:00",
-      "puntaje": 11.78,
+      "puntaje": 10.3,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Agro general",
+      "titulo": "MinAgricultura a presidente de la SAC: “Si va a estar en oposición, que lo esté por fuera del gremio”",
+      "resumen": "MinAgricultura a presidente de la SAC: “Si va a estar en oposición, que lo esté por fuera del gremio”",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "La FM",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOThxQV9PQ0xFd25BbTdiQWllMVhFX1RDRmxRS2RTa0Y2TU5JWUVxZEVwcUR0NXRucTNkNjRYS0Q1RXdCbng3S29vai03UDlEQ2xTRWRla2xfSmFDUW5RWHdMNlVkYXZGUWp4YkgtSTM5LTNKM0I1TGZrTFBrMTV2aTExODVub0E2eEd4V0xkWlM3OWFEOW96SE1wRFhNb0c2VWFLQjhkZ9IBpwFBVV95cUxON19jZXdkVUlFMWZ3S2VhV2d0ZzRndU42bm1pMkN1dmVaOVdkTndJeWJWajdnUDNnWHU1T1FNdWFqSzByWURxa1FRSXNXM243UjB3ejNoNE9mODBWc0VoVXRwcjBUMVFRT0puRU9wSHF1eERyVVJRRFVUMy1VLVg4aUNJaXNUbHRKeTJSN3RpRnM0WUlFV0lrZEVxTUZydjlKT0FGTGY5TQ?oc=5",
+      "fecha": "2026-12-29T19:21:07+00:00",
+      "puntaje": 8.86,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -53,7 +53,7 @@
       "fuente": "Instituto Colombiano Agropecuario - ICA",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN3JPTUE3OGNybm5oNllKUEdhN1hBdWF3ZC1QbXZIdl92OG1nc3hGZFVDbzRwdVJEVmljaTFhWmcyRkd4VXdLb0ZCbmlOTUktd0lBdE5PQzAzSS1SVkRCSXEtN2lzcEtPM0R2WURJUWtFTFVGcHo2QWg4MFY2ZUd2QlRyZw?oc=5",
       "fecha": "2026-12-28T20:47:52+00:00",
-      "puntaje": 9.07,
+      "puntaje": 7.59,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -66,8 +66,8 @@
       "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
       "fuente": "Tolima stereo",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdjlJLVJZVEhXQ1lYVE55SVY0bThGbzBiWGs0WUk4dUhadjFIblRUbEk1N0ZJZ3A3b1ZJay1TY1dTNWI0RXRkenB6YmNRRnNFTklfYnpKMEVFcE9Kb2xFRzVRbUJIZWRFUEpqY1ptUHR2VUNKQTN1a19pbU5PVE5RUUtSZ0hjcl8zb1JKbzEyaDNGTzhkR3lGTWpqQTFJc25kc1pWby1JSFdiLTdtdDBpTjhZRjFDOV9EeXpia2FEdDFQQjZlNmJJN0pxZGV4YjRJcG5nd2E5OWc?oc=5",
-      "fecha": "2026-12-29T01:16:11+00:00",
-      "puntaje": 8.31,
+      "fecha": "2026-12-29T00:55:05+00:00",
+      "puntaje": 6.74,
       "herramienta": {
         "texto": "Haz el diagnóstico gratuito de tu proyecto",
         "url": "https://www.agrodasin.org.co/diagnostico/"
