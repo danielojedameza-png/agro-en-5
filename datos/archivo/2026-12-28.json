@@ -1,6 +1,6 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-28T20:54:11.124859+00:00",
+  "generado": "2026-12-29T01:01:33.416071+00:00",
   "edicion": "2026-12-28",
   "noticias": [
     {
@@ -11,7 +11,7 @@
       "fuente": "Uruguay Al Día",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRWNtZmt6LVBvQ1gxUUl1X3p2dTBnQzJDTXR6ZTQzU2M4WUZwS3RWcVNBYUw4Rm8zVkhBeVZDY1p5YjN4cGI0dFpXM0Y2a3daSURMaWM4bWxlQ3NsUEt2ZDh1b1FtMXcxZ2w2R3BwQi1CSUZxLXdvblhZZzhZdkZROXIwSDhwc0FJZ1UtSTZZaWw1dVFnYVhUUzBtUTVwWVp5Nk02dEotbUg5WFpEZ2MxeEFaR2FSVUYxdWJuSDBKSElHNTA4ZU9zclpNTjlwSjBCMUI0b0hjZG9GaEtnN1NQYlNIVHhFanNiYkhBbkxvNEZnWEdSZ1E4?oc=5",
       "fecha": "2026-12-28T20:02:00+00:00",
-      "puntaje": 13.76,
+      "puntaje": 12.61,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -19,55 +19,55 @@
     },
     {
       "categoria": "Agro general",
-      "titulo": "Instituto Colombiano Agropecuario - Instituto Colombiano Agropecuario",
-      "resumen": "Instituto Colombiano Agropecuario - Instituto Colombiano Agropecuario",
+      "titulo": "En Barranquilla Gobierno nacional anunció nuevo acuerdo comercial con Estados Unidos y créditos para la ganadería",
+      "resumen": "En Barranquilla Gobierno nacional anunció nuevo acuerdo comercial con Estados Unidos y créditos para la ganadería",
       "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Instituto Colombiano Agropecuario - ICA",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN3JPTUE3OGNybm5oNllKUEdhN1hBdWF3ZC1QbXZIdl92OG1nc3hGZFVDbzRwdVJEVmljaTFhWmcyRkd4VXdLb0ZCbmlOTUktd0lBdE5PQzAzSS1SVkRCSXEtN2lzcEtPM0R2WURJUWtFTFVGcHo2QWg4MFY2ZUd2QlRyZw?oc=5",
-      "fecha": "2026-12-28T20:48:47+00:00",
-      "puntaje": 12.97,
+      "fuente": "La FM",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONjA1bUJ2RVJJQklBa0RiVDF4MWF6RkFPVFA4OWNiSF9qZUtIYU12S3lhck5SRU8yZkRrX0N6WXRyVy0wVXlqNXVuM3BzUTdUdXYxSzR5M1Y0ZU9DMmRoY2JRMWlBNVY1bUVHU0FEUTZGcmlnRmtnTGU0TWFaR2VMSkY3bGZDak9iTjVjU2dKWEZmekJyd0taa1ZhY1NOQ2h1cTJESEd4LXg0SHlwbUI4NWhadm5udWlkU19pX09qaXpaenE4T1HSAcYBQVVfeXFMTm5UYlB2ZHBZMDJGSkFvMFhteWRINWhhdWQzdXZMOUR3V3AwZHpRQ0x3dXc4b0k4UGlZcy1kVkwxdmdFOEtoUERLV29IdU9nNUE2eG8xZDJHUmdudTZLN3lneFFyY0dhMUZSYTVSSTFuV2dTSmp2Wk1qN0RlMnlIR2tiYVRjdmo5Wm5uelBuQTBHbUVwd3kzS1F4TG9Sek1rVlprVlNRLUNSTHhtc1pZRUMwVFFWTk1oMFVtUl9VY0Q1ZDFEWmtn?oc=5",
+      "fecha": "2026-12-28T22:33:58+00:00",
+      "puntaje": 12.32,
       "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
       }
     },
     {
       "categoria": "Agro general",
-      "titulo": "Caficultores de Riofrío, Trujillo y Bolívar encuentran nuevas formas de producir y vender con apoyo de Valle Agro5",
-      "resumen": "Caficultores de Riofrío, Trujillo y Bolívar encuentran nuevas formas de producir y vender con apoyo de Valle Agro5",
+      "titulo": "Campo colombiano tendrá impulso agroindustrial: Gobierno De la Espriella anunció créditos y nuevas apuestas para el sector ganadero",
+      "resumen": "Campo colombiano tendrá impulso agroindustrial: Gobierno De la Espriella anunció créditos y nuevas apuestas para el sector ganadero",
       "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Gobernación del valle",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUjRwcks2a0hXbWpCeW1RcGttSkhYbk5jOFVCSHljWTgyZ19DUDJyS0hMZjVMVHZHZ1ZCdHdpLVp6U3VlclJObjBrb0VGUldfUWhQUWNLSzZVVmlkSk84WVZfcjJ5d1hRaGE4bWRyNFNvYmZfWjExRVVuaFZDM1N4d3dqemo3dXktWDNwRWZBdE5iX0JIY2xZb2JTT0hVc0psNngyRU04RjF2TWhjU1gtbHdPYlBLUG1fd1dFUTZyeUtsbkIxeS1NWEgyZGgxTE1zbmVKeVR1VWZSNEw1VEhUMnF6Um5Qc3VlUU0td2NaYW9oMFdFN0dpcEViRQ?oc=5",
-      "fecha": "2026-12-28T16:39:00+00:00",
-      "puntaje": 12.82,
+      "fuente": "Infobae",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQZTR2bWRhMGhkYjZzUmNERUhXelVYZjBJWlR3US1sMHRNb2pGdEJXalI4NTlfLTVtdjV0aHRDV3BJQU1iblFfZHpQZklYSTZpWnlVOGxvYUZZelV3VDJRbzl4MjVrbGs3d0xxZWM1ZU5PQ1phTXQ5SktPVGNLMXYwRjc5Z2RRTkVxNUZiakIzaXhGYy1MZkYwTG5TT3ViRVlSZmM5NU9Ra0pQdXZwLWZoaUJqRUwyUzB1N2ozWTkzcjlENWhud2FyRDNickE0Tng5QkFJQjNsdWx1LWZuR1h0aFJYVWdiRk03S0Q2QVB5TlY3b2wyQ3Q5bDBrV3pUZUlVdkViV0x30gGgAkFVX3lxTE1Lc292Um9MQkxmTi1xTkxwZW5jc3BzWkVOLVJRNldGSjNweEVueHdHR181UjVDTlFqU0lrZVoyTUJjZk9QOUJkNzA3MXFIenhqSmtHSFNrR2MzbkJhTm00Q1dReGdybnJaM2hDUmF5RUp3WTdXR21Pd0twLWlLS1RNLU9DakE1bFhnMWFMdDRFV0JFTk9jV3RCT0JteHV6UEctMGlYdm5TekpNdlNNQnVMNUVtQWcyUjFBUWtndjZFdFJvU0U5Z0RSNFhCOWp2MkNDaTh3clE5M1A2T0V0UFYyb2pSaVc4eDctSFpPLUlMNGk2MkcyNjlFNTZ6S3RFb05rTDdFalpVNXB4cDFPSEFOM1dCbFBERkh1MThvVEtmZA?oc=5",
+      "fecha": "2026-12-28T21:50:00+00:00",
+      "puntaje": 12.11,
+      "herramienta": {
+        "texto": "Haz el diagnóstico gratuito de tu proyecto",
+        "url": "https://www.agrodasin.org.co/diagnostico/"
+      }
+    },
+    {
+      "categoria": "Crédito y convocatorias",
+      "titulo": "Arroz en Colombia: Gobierno y gremios acuerdan hoja de ruta para bajar los costos de producción",
+      "resumen": "Arroz en Colombia: Gobierno y gremios acuerdan hoja de ruta para bajar los costos de producción",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Portafolio.co",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQUxpVHRrWDMxNnozYWFwVDZfTnRJcHZyZHFWV3pxUG44anpQZHFuMm1QQ1pDTHlyYV9MWnFuLXlaZzFkODdpRUxwamhjSXJTaUdMcUczWm5hVkJwdHpveklXSjU0MmdxWk54QWJyUlhMY25NNG1zYXgteVBxT1g4TzZlVlRET0tSUUNBZ3VOaWpad1gyeTdacmo2TTNUQ3hDYVR4ZUxLeDdxcUdHRFBuc0lNZkpWUmJJV1hkSmdRYjlZY0dQc2hPQ09JWndLeGxfYjVSOG1HX1_SAd4BQVVfeXFMTXY5M0xQMk1aZEdxQ3RxNWYtU25YY29mSUJEVE56UlRWanVDejFfTThQeGFvYzVCY0JSMV94QXFZNDM2bHpHcE9qSWZQWl9hT3c2WWl1NngtZDRBeGpsTWlERUR5bzRXVFlKVV9rSDc3eUlfWE1NQ090UVBPLWNwbGZIV3JhdnV6QUxTMDZxSE5mVkVUTHBpWGNjeklDRmhnNzhpbmtpWTFNT2xCQ0ctUTJ2cWFMdWFXcVBHa1JvY185LUpuU3pIRjNMRnZEVjBGVXdjT19Va0h4cW1sQVZR?oc=5",
+      "fecha": "2026-12-28T22:37:33+00:00",
+      "puntaje": 11.33,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
-      "categoria": "Clima",
-      "titulo": "Ideam alerta por crecientes de ríos en Nariño",
-      "resumen": "Ideam alerta por crecientes de ríos en Nariño",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "Diario del Sur",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSVBSVlpMZmVtWkRDWTQ0ZXpabWxYNVVUR3M2NG10emwwUkJKNUxSelJ5a0RKdUxmRTl0MEprczQ5cFY3RWFMblR2TXhKZ3VhMEQzN2ZrYURubG44ZGdYYzk0WFJ1RUpEb0pWcjZVdVlJZzhHcUt0VjZQd25oWVhsQ29PN3E5aVhHSVdGVW93SGNIWnRwUDVTMmpfQTRReW1GN2RUb1Nwcw?oc=5",
-      "fecha": "2026-12-28T13:22:47+00:00",
-      "puntaje": 10.91,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Mercados y precios",
-      "titulo": "Ganado gordo y premios en juego por el mejor lote en el Meta",
-      "resumen": "Ganado gordo y premios en juego por el mejor lote en el Meta",
-      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "CONtexto ganadero",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVWpxUDMyTjNhQmxfbVRZQW80SkJGdDloNTVPYmxkMkxoNk5OZG1TOEt0Y1pEb29jeEVGWnlrSXpxWVdBR0lEaDdTS0JsRHM5dVhTamhBODZ4Vm43QnRRcFowcUN2aVYta25HdVUzWlc1endlTG1GdzlUTjh5RGhodjQtTzJQZHd4MTU4b1NnNFlPVzd4R2wzWjNVdUJ4Y0FsbnlBcA?oc=5",
-      "fecha": "2026-12-28T15:29:11+00:00",
-      "puntaje": 10.5,
+      "categoria": "Crédito y convocatorias",
+      "titulo": "De la Espriella propone crear una Red Nacional de Agroindustrialización para transformar el campo colombiano",
+      "resumen": "De la Espriella propone crear una Red Nacional de Agroindustrialización para transformar el campo colombiano",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Diario La Libertad",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTHFkZERHTmxwcGw5MUpuM2d4dEZhdnhndEtVZGdva0RJYWdwMmdaYzA3T2oxTHN6VlFWNWozb2pGVGMxVmJqdGdLM1B0blNjb1dDcFBBVWliXy1ELXB2bENvMkZ0cm1FYkNKUHJtZi1UQU1qWEVzTjBoYU1tVW9MUWhCYWVMLVpvYkZiX3dpcVpzVmJmdVBHZzBCUVBiclcyaTB2T0UyWjF4WEpBYmZTWkhoYXRzdk5qdHY0anlieWhtWEZBNmdnTy1pY3Y1Yk50dG5YOG9lQXpwbnpvVDdlOUVkOA?oc=5",
+      "fecha": "2026-12-28T23:45:37+00:00",
+      "puntaje": 9.65,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
