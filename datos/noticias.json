@@ -1,17 +1,59 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-29T23:28:05.547298+00:00",
-  "edicion": "2026-12-29",
+  "generado": "2026-12-30T06:03:45.241447+00:00",
+  "edicion": "2026-12-30",
   "noticias": [
+    {
+      "categoria": "Clima",
+      "titulo": "¿Cómo estará el clima en Colombia para Año Nuevo? Ideam alerta por lluvias y calor extremo | El Colombiano",
+      "resumen": "¿Cómo estará el clima en Colombia para Año Nuevo? Ideam alerta por lluvias y calor extremo | El Colombiano",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "El Colombiano",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRnhNVlNWTTRHS0s0bmNERHhiaFpxTzNQUFl2NlM2OEx6eDFWektiTUxKTTBETG9IM2dWNWhHa2R3VjVkSndVR0NpdEFNaVpIeEpzTkt2ekdqOVd4V0RLVVBIcC01UXJlbGZXYmhRQmZNNC1FR2NyeENKUGhrMzFFT2F2ZllZUdIBiwFBVV95cUxQZTBKTjZPSzBSNElBeTlTTDNEbTgyeTJXQ3RQTFR3N013Y0F6Uk5WdUE0NVVmNFdtSmdXNnpWYzFSY1J3cjQwMk5ISTVKaFJ3R0R4S0hFdXhlN3R4RERaUnRtQ1VWcldPYjlQVndydjM5azZwakVlRVZFS0N1YzBWa0s1T3lzc2szMHhZ?oc=5",
+      "fecha": "2026-12-29T22:12:03+00:00",
+      "puntaje": 12.82,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "Impacto agrícola e hídrico del fenómeno de El Niño para Quindío y Armenia",
+      "resumen": "Impacto agrícola e hídrico del fenómeno de El Niño para Quindío y Armenia",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "El Quindiano",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT1VVX3l4Tm5Cdkh1bThNRW8zczlxd3E3aS1RUzZmOWRVTHEtSl9Ja0dic19vN1dtWGNtWDRmcUJCZTNlMV9Zd2hoTWhQamQxbEFIUF9saVpCRE11RnRsVGJqUWdxMnFYbFhRY0g3ODBpbERHZnpfVlBQMEtYdkZvXzJxMmJ1SHhZZ1VDeEtyejFUZmpFdkwtclZrMHJ0M3V2TFNIRWhGR3FKM3IteVM0VTB0VQ?oc=5",
+      "fecha": "2026-12-30T03:43:33+00:00",
+      "puntaje": 12.35,
+      "herramienta": {
+        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Agro general",
+      "titulo": "De la Espriella busca abaratar la importación de fertilizantes y maquinaria agrícola en Colombia",
+      "resumen": "De la Espriella busca abaratar la importación de fertilizantes y maquinaria agrícola en Colombia",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "Valora Analitik",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPemcxM0VQY0RxcmNfWGxlLVVQWk9jdG5EMlJMR3RTZWhnUWw4VUJIRWREVGVGNkY3aFlFajNQeGMtbS1ZRVJNTHEydVJuaW1rMC1JNGhXZ28ydlA3Qk43NnUySC1IMkNZVkdTSHA2MlhEUTQzeDdYZjd2UmdCTmxKd2FHcU5NOGNlS1RZOTRWN2FGYUh4Slp4d25kMW8zblpmbEtaUzJpNTBiU1lzT0pxeG9nYTRWLTQtT05WQnlMbHFFSFB3enAw0gHMAUFVX3lxTE1rLVJxXzRvN2FfWmxJRE9rS2FFUGczWk11bXRpWFJFVHE0VzRGUkNfc1NKUW56X0VMcWRHYzdLRGROWk5LcGQyQ1Ezb21vV2FQZ2UzVk1rNE1zdU1OWWFPZWI2dlhJbFFXenNIcjBmdXp5SFRDZGx0dVdrTlVENTE3ckI0SFV3WUhhVU95SzFPaDgtNFlvekFjVHUxX0toUk5XNzZrcmNfc0tlRHE3RGs1ZndCakVLeE05UFRzT21LRnVUdkk4aVVwbWJZeQ?oc=5",
+      "fecha": "2026-12-30T01:40:00+00:00",
+      "puntaje": 10.78,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
     {
       "categoria": "Sanidad",
       "titulo": "Arroceros deberán registrar su intención de siembra para 2027 a través de un app del ICA",
       "resumen": "Arroceros deberán registrar su intención de siembra para 2027 a través de un app del ICA",
       "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
-      "fuente": "agronegocios",
+      "fuente": "Agronegocios",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb1RFLVBWNkpMeUpFOXlxZ0hFaFRmTFpWOVJCaDNDeThRUXJXX0V1YWVkS2x5cDZBTkU3VDhxZFRpQXRxVmNTLXJNM2o5RV9uTXpzbXBEWDI5NmZPZmthOXdBeVliOV9Tb0R2cWt0Skc4V3V6V0Z1RjRsWUtDRlBiRllYTFJROVJIeElaZjlrWXdNbG41ZVdQbjhUanRBVXdPWmgtdjM4MG1iMWc1V3haU09BY0phbDFuSjNpTHpMYWFtc29sSWtxYTY0bW1pTEExLUHSAdIBQVVfeXFMT2JsSGRXR1UxUzVRVmMwcG0zcURYVS1YczNoSHZFQ2NqeDF2V3RGaEVLTUtzUUNHRWFrdmkwT2RvcFh5TE1PZVZ2MU5MN3F2TGluZm5UNXVLd0V0OU1KVkd6RkhMckNkc3dsN2hicXhmM3paelpYbkFUYm1mRVR4Z0h3MzlBcUxDM0Y1MXdRLVdPbFZNVWpDUl9fVHVmRnJVUjI4QWVmYjc5Y0NSVTNJZXVJZmhsTklDaDJGbWhOeFo5ckp4WXEzNEU0alBXSFB3U1N3?oc=5",
       "fecha": "2026-12-29T17:00:26+00:00",
-      "puntaje": 12.21,
+      "puntaje": 10.37,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -19,58 +61,16 @@
     },
     {
       "categoria": "Sanidad",
-      "titulo": "Cultivador de arroz, registre su intención de siembra para el 2027 y contribuya al fortalecimiento y sostenibilidad del cultivo - Instituto Colombiano Agropecuario",
-      "resumen": "Cultivador de arroz, registre su intención de siembra para el 2027 y contribuya al fortalecimiento y sostenibilidad del cultivo - Instituto Colombiano Agropecuario",
+      "titulo": "Ica: diputada Lila Prado exige al Minsa respuestas y acciones urgentes ante el incremento de casos",
+      "resumen": "Ica: diputada Lila Prado exige al Minsa respuestas y acciones urgentes ante el incremento de casos",
       "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
-      "fuente": "Instituto Colombiano Agropecuario - ICA",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPbU85RGdLczFMNVBqeXZoSUx6UldIYzFSeFpwX1pWdFc2czh5UDNwTDV4N0ZuMEdna2paSzdHdDdhT1BsNFJtaTJIbE5Ib2R3N2NHRExFc05kVnBsTEoyMWxBaFgxRVBFVmk0RTBCc3dPYUV1YkJV?oc=5",
-      "fecha": "2026-12-29T13:44:59+00:00",
-      "puntaje": 10.3,
+      "fuente": "Congreso",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ3ZsTl9xeXloWVRVbWdpSElfUkY5eUpOc3F0QVM1bURtTi16TlhnN1F3WEJndHI4WmJnTmdSUTk2bWFJenNaMFZraU9URWlxcC1EYS1GVmR0Q2JCQndQYzUwVlJJckZmQndYNUFlV3NGVlZwUWMyN0tBV193SDhIT1BQOEJrTlM0UDVoTVJzNlZwMXplekJxSDVKbloxM1F4dzNUVnJLZ3Rfanh4MHlkOFZ0MTVyZHVEdVV1eDhsWGhmZlAyX3ZWSzJKdXZfQWVFa0hrNUNEM0R6enI4LVZyRFlHY3FkTGdBNWc?oc=5",
+      "fecha": "2026-12-29T22:29:17+00:00",
+      "puntaje": 9.9,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "MinAgricultura a presidente de la SAC: “Si va a estar en oposición, que lo esté por fuera del gremio”",
-      "resumen": "MinAgricultura a presidente de la SAC: “Si va a estar en oposición, que lo esté por fuera del gremio”",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "La FM",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOThxQV9PQ0xFd25BbTdiQWllMVhFX1RDRmxRS2RTa0Y2TU5JWUVxZEVwcUR0NXRucTNkNjRYS0Q1RXdCbng3S29vai03UDlEQ2xTRWRla2xfSmFDUW5RWHdMNlVkYXZGUWp4YkgtSTM5LTNKM0I1TGZrTFBrMTV2aTExODVub0E2eEd4V0xkWlM3OWFEOW96SE1wRFhNb0c2VWFLQjhkZ9IBpwFBVV95cUxON19jZXdkVUlFMWZ3S2VhV2d0ZzRndU42bm1pMkN1dmVaOVdkTndJeWJWajdnUDNnWHU1T1FNdWFqSzByWURxa1FRSXNXM243UjB3ejNoNE9mODBWc0VoVXRwcjBUMVFRT0puRU9wSHF1eERyVVJRRFVUMy1VLVg4aUNJaXNUbHRKeTJSN3RpRnM0WUlFV0lrZEVxTUZydjlKT0FGTGY5TQ?oc=5",
-      "fecha": "2026-12-29T19:21:07+00:00",
-      "puntaje": 8.86,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "ICA fortalece el sector apícola de Arauca mediante jornadas de Extensión Zoosanitaria y certificación en Buenas Prácticas Apícolas - Instituto Colombiano Agropecuario",
-      "resumen": "ICA fortalece el sector apícola de Arauca mediante jornadas de Extensión Zoosanitaria y certificación en Buenas Prácticas Apícolas - Instituto Colombiano Agropecuario",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Instituto Colombiano Agropecuario - ICA",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN3JPTUE3OGNybm5oNllKUEdhN1hBdWF3ZC1QbXZIdl92OG1nc3hGZFVDbzRwdVJEVmljaTFhWmcyRkd4VXdLb0ZCbmlOTUktd0lBdE5PQzAzSS1SVkRCSXEtN2lzcEtPM0R2WURJUWtFTFVGcHo2QWg4MFY2ZUd2QlRyZw?oc=5",
-      "fecha": "2026-12-28T20:47:52+00:00",
-      "puntaje": 7.59,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "MinAgricultura anuncia créditos para arroceros y fija nueva reunión para definir siembras de 2027",
-      "resumen": "MinAgricultura anuncia créditos para arroceros y fija nueva reunión para definir siembras de 2027",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "Tolima stereo",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdjlJLVJZVEhXQ1lYVE55SVY0bThGbzBiWGs0WUk4dUhadjFIblRUbEk1N0ZJZ3A3b1ZJay1TY1dTNWI0RXRkenB6YmNRRnNFTklfYnpKMEVFcE9Kb2xFRzVRbUJIZWRFUEpqY1ptUHR2VUNKQTN1a19pbU5PVE5RUUtSZ0hjcl8zb1JKbzEyaDNGTzhkR3lGTWpqQTFJc25kc1pWby1JSFdiLTdtdDBpTjhZRjFDOV9EeXpia2FEdDFQQjZlNmJJN0pxZGV4YjRJcG5nd2E5OWc?oc=5",
-      "fecha": "2026-12-29T00:55:05+00:00",
-      "puntaje": 6.74,
-      "herramienta": {
-        "texto": "Haz el diagnóstico gratuito de tu proyecto",
-        "url": "https://www.agrodasin.org.co/diagnostico/"
       }
     }
   ]
