@@ -1,6 +1,6 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-30T06:03:45.241447+00:00",
+  "generado": "2026-12-30T14:07:47.918499+00:00",
   "edicion": "2026-12-30",
   "noticias": [
     {
@@ -11,63 +11,63 @@
       "fuente": "El Colombiano",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRnhNVlNWTTRHS0s0bmNERHhiaFpxTzNQUFl2NlM2OEx6eDFWektiTUxKTTBETG9IM2dWNWhHa2R3VjVkSndVR0NpdEFNaVpIeEpzTkt2ekdqOVd4V0RLVVBIcC01UXJlbGZXYmhRQmZNNC1FR2NyeENKUGhrMzFFT2F2ZllZUdIBiwFBVV95cUxQZTBKTjZPSzBSNElBeTlTTDNEbTgyeTJXQ3RQTFR3N013Y0F6Uk5WdUE0NVVmNFdtSmdXNnpWYzFSY1J3cjQwMk5ISTVKaFJ3R0R4S0hFdXhlN3R4RERaUnRtQ1VWcldPYjlQVndydjM5azZwakVlRVZFS0N1YzBWa0s1T3lzc2szMHhZ?oc=5",
       "fecha": "2026-12-29T22:12:03+00:00",
-      "puntaje": 12.82,
+      "puntaje": 10.58,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
-      "categoria": "Clima",
-      "titulo": "Impacto agrícola e hídrico del fenómeno de El Niño para Quindío y Armenia",
-      "resumen": "Impacto agrícola e hídrico del fenómeno de El Niño para Quindío y Armenia",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "El Quindiano",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT1VVX3l4Tm5Cdkh1bThNRW8zczlxd3E3aS1RUzZmOWRVTHEtSl9Ja0dic19vN1dtWGNtWDRmcUJCZTNlMV9Zd2hoTWhQamQxbEFIUF9saVpCRE11RnRsVGJqUWdxMnFYbFhRY0g3ODBpbERHZnpfVlBQMEtYdkZvXzJxMmJ1SHhZZ1VDeEtyejFUZmpFdkwtclZrMHJ0M3V2TFNIRWhGR3FKM3IteVM0VTB0VQ?oc=5",
-      "fecha": "2026-12-30T03:43:33+00:00",
-      "puntaje": 12.35,
+      "categoria": "Sanidad",
+      "titulo": "La siembra de arroz en Colombia tendrá un registro digital para planificar 2027",
+      "resumen": "La siembra de arroz en Colombia tendrá un registro digital para planificar 2027",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "AgroLatam",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa001SG1FYURIQ3M2LVo0QWI5X0pLanEzVV9vUzNSNk4yZG84V1U2bWcwNmlyYWJ0d1NuTkVlMmR3TzVQYVk0Wkc5Nlo4ZWhIR3dCR1dpOUFxM1N2RWNHTHkweFhzN1BYUGRsczRIYTl0TFVKdWtPUkpFQWM0Ykpmb1N5SWxiRjluWDZBY1Q5anc5X2lCRWQ4d0NER1JBQTJBZDJuTzZvcjAzWEhfenBOUV9xMGJ0R0FEUlBVY0RiZEFEZDZvb1MtNzVB?oc=5",
+      "fecha": "2026-12-30T12:37:16+00:00",
+      "puntaje": 9.58,
       "herramienta": {
-        "texto": "Guías gratis de cosecha de agua y El Niño",
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
       "categoria": "Agro general",
-      "titulo": "De la Espriella busca abaratar la importación de fertilizantes y maquinaria agrícola en Colombia",
-      "resumen": "De la Espriella busca abaratar la importación de fertilizantes y maquinaria agrícola en Colombia",
+      "titulo": "Dignidad Agropecuaria advierte impactos de la Ley de Rescate Económico en los productores colombiano",
+      "resumen": "Dignidad Agropecuaria advierte impactos de la Ley de Rescate Económico en los productores colombiano",
       "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Valora Analitik",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPemcxM0VQY0RxcmNfWGxlLVVQWk9jdG5EMlJMR3RTZWhnUWw4VUJIRWREVGVGNkY3aFlFajNQeGMtbS1ZRVJNTHEydVJuaW1rMC1JNGhXZ28ydlA3Qk43NnUySC1IMkNZVkdTSHA2MlhEUTQzeDdYZjd2UmdCTmxKd2FHcU5NOGNlS1RZOTRWN2FGYUh4Slp4d25kMW8zblpmbEtaUzJpNTBiU1lzT0pxeG9nYTRWLTQtT05WQnlMbHFFSFB3enAw0gHMAUFVX3lxTE1rLVJxXzRvN2FfWmxJRE9rS2FFUGczWk11bXRpWFJFVHE0VzRGUkNfc1NKUW56X0VMcWRHYzdLRGROWk5LcGQyQ1Ezb21vV2FQZ2UzVk1rNE1zdU1OWWFPZWI2dlhJbFFXenNIcjBmdXp5SFRDZGx0dVdrTlVENTE3ckI0SFV3WUhhVU95SzFPaDgtNFlvekFjVHUxX0toUk5XNzZrcmNfc0tlRHE3RGs1ZndCakVLeE05UFRzT21LRnVUdkk4aVVwbWJZeQ?oc=5",
-      "fecha": "2026-12-30T01:40:00+00:00",
-      "puntaje": 10.78,
+      "fuente": "Caracol Radio",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON2ttYzF0VzZyZFIzYWJ5ZFVkWkV6dWFxSWFVZHVTNEZNVWNCSDV3TENlSEN0WUprWE4yM0EzUm5SajNGel9HVlhCLUdWemFScEZOX3VXZU1QUVc1cm9ZWDVkT3BIWUlHZUNKdDRCR1hDY0huMGFLMFFSc0kxa2pnSFZiLTVMWFRGUUNRdllkbU8yVlNNWU93SHhTY2wyV3BrcU1KakRyNU5XbmRTNlJXdC1NREh2UUMtYlpTOGJfNjNOOXhkcXByWGx1WFk5SjJ30gHkAUFVX3lxTE8yc2Ftc0VHQ2ZaNk9qYVBIN3hIT0REbDJVdUFya0hra1JXLVFKdFZjalRZSXhzZkYtV29ONFhrdVJ1YXRETXlDLWZNd1JjalF5eVItZzBmdzB3NGVDZGZTUF9STjI5MldxTjVoYWdob1d0dVBndlBvTVA4TDY1Q0RiVGk1VDhJUm91N2lpS2M1UzNlVlRTVmFWWDJfWWZPNkNWUmpZQ2ZEdGdXSFp0S293RUUxRVhBS3daYnY2QTVxck1WOUlTN2F1eWpjRHh6QjZ3R2x1dldhMjdyTnhKa0drcHQwaQ?oc=5",
+      "fecha": "2026-12-30T11:58:35+00:00",
+      "puntaje": 9.4,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
-      "categoria": "Sanidad",
-      "titulo": "Arroceros deberán registrar su intención de siembra para 2027 a través de un app del ICA",
-      "resumen": "Arroceros deberán registrar su intención de siembra para 2027 a través de un app del ICA",
-      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
-      "fuente": "Agronegocios",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb1RFLVBWNkpMeUpFOXlxZ0hFaFRmTFpWOVJCaDNDeThRUXJXX0V1YWVkS2x5cDZBTkU3VDhxZFRpQXRxVmNTLXJNM2o5RV9uTXpzbXBEWDI5NmZPZmthOXdBeVliOV9Tb0R2cWt0Skc4V3V6V0Z1RjRsWUtDRlBiRllYTFJROVJIeElaZjlrWXdNbG41ZVdQbjhUanRBVXdPWmgtdjM4MG1iMWc1V3haU09BY0phbDFuSjNpTHpMYWFtc29sSWtxYTY0bW1pTEExLUHSAdIBQVVfeXFMT2JsSGRXR1UxUzVRVmMwcG0zcURYVS1YczNoSHZFQ2NqeDF2V3RGaEVLTUtzUUNHRWFrdmkwT2RvcFh5TE1PZVZ2MU5MN3F2TGluZm5UNXVLd0V0OU1KVkd6RkhMckNkc3dsN2hicXhmM3paelpYbkFUYm1mRVR4Z0h3MzlBcUxDM0Y1MXdRLVdPbFZNVWpDUl9fVHVmRnJVUjI4QWVmYjc5Y0NSVTNJZXVJZmhsTklDaDJGbWhOeFo5ckp4WXEzNEU0alBXSFB3U1N3?oc=5",
-      "fecha": "2026-12-29T17:00:26+00:00",
-      "puntaje": 10.37,
+      "categoria": "Política y normas",
+      "titulo": "SAC se pronuncia sobre el cruce entre MinAgricultura y Bedoya: esto explicó el gremio",
+      "resumen": "SAC se pronuncia sobre el cruce entre MinAgricultura y Bedoya: esto explicó el gremio",
+      "por_que": "Puede cambiar requisitos, apoyos o reglas que aplican a tu actividad.",
+      "fuente": "La FM",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORGhLV2o4NnFOeC1mMEEyLUZOeEVSTy1GVUlHNGVHbGVFMEx4cl9WTVhTb3ZqWkg5R1JWZkptLWxyU1pndjduQlA0NTkzYVRmdTZ4RXRHV3lFOWNZaGdwX0M4OUUxa0Zvc1pVTEZKS19UT2Q4M0ZMVGdZc1FLdnQxcmlxcnJNQVZ6eFFJd0xiSG93MnFpMnlvanV3QWlJWjQteEY00gGjAUFVX3lxTE9DQm0tYkN3ekdCRHk3enBZZFZyVE9zaGRfOWxZZy1UcVdFb1NfNHFkdHZVclhuMnhhOXhNTjRMb2lERFd4b1lHeDVIQXRucTl3MThQSy03NVV2QnpSS191SVRuWXdrWmlnVS1mUTVodmk0M29VSHRJZVlPOWVpRzBwZ0hlWmctMGxiYjFUYzVQeFltcmozTE9sdVppY1hKamUyVDA?oc=5",
+      "fecha": "2026-12-30T11:48:32+00:00",
+      "puntaje": 9.36,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
-      "categoria": "Sanidad",
-      "titulo": "Ica: diputada Lila Prado exige al Minsa respuestas y acciones urgentes ante el incremento de casos",
-      "resumen": "Ica: diputada Lila Prado exige al Minsa respuestas y acciones urgentes ante el incremento de casos",
-      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
-      "fuente": "Congreso",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ3ZsTl9xeXloWVRVbWdpSElfUkY5eUpOc3F0QVM1bURtTi16TlhnN1F3WEJndHI4WmJnTmdSUTk2bWFJenNaMFZraU9URWlxcC1EYS1GVmR0Q2JCQndQYzUwVlJJckZmQndYNUFlV3NGVlZwUWMyN0tBV193SDhIT1BQOEJrTlM0UDVoTVJzNlZwMXplekJxSDVKbloxM1F4dzNUVnJLZ3Rfanh4MHlkOFZ0MTVyZHVEdVV1eDhsWGhmZlAyX3ZWSzJKdXZfQWVFa0hrNUNEM0R6enI4LVZyRFlHY3FkTGdBNWc?oc=5",
-      "fecha": "2026-12-29T22:29:17+00:00",
-      "puntaje": 9.9,
+      "categoria": "Mercados y precios",
+      "titulo": "El arroz en Colombia: tradición, economía y alimento esencial en los hogares",
+      "resumen": "El arroz en Colombia: tradición, economía y alimento esencial en los hogares",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "www.diariodelsur.com.co",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajdSOTR3U2tiYVJsMnQxdXpRdW5tTExLaTVSTEVOU1R3UDNVSDFLWUxKeGtUazltY3RvYmY4Z2R3ZVFKN0VobGxUNGl0bmRFdFVxS0N5dXJwYlFFZTR2ekVmNHNmRmpQZFdPY0w3OE9kanJzWGhqbG5Ga291V0h1eVVYX0FfRUh6Zjk2eFlHVi1EOVd2TkNUd1BRTVdqa3lFVnBDZnhwYS10LV9YanVERDB4MmZNUQ?oc=5",
+      "fecha": "2026-12-30T09:40:30+00:00",
+      "puntaje": 8.76,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
