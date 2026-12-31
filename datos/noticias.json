@@ -1,6 +1,6 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-31T17:57:29.302619+00:00",
+  "generado": "2026-12-31T18:38:20.715727+00:00",
   "edicion": "2026-12-31",
   "noticias": [
     {
@@ -11,7 +11,7 @@
       "fuente": "Agronegocios",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdndPbmZOOEtuelQ5R1VJMkRYX3BZTHJjalJLQUlSaE9hY0xKbTRkVFktcEJXY1phTUtwTFVhZ0h3dnlPVUNIUldDX0pKRU1Hc3Rmb1ZlUzBZbVd1MEFHeE9fZW53cjRFcndkX0dMVDBSN3dJUVNMNF9xeFV5WGRBVmE1TVhmWjNKQjhKWFdETjNrZWNoNG9RVG5TVkRuYkdnRXE2TTRidGVXNUVKOG56SVVEZWRhS2xVQzVrRnJNRkFST2k5UDFVWVZHNWrSAcwBQVVfeXFMT2dYcUNJbEtFd0hPelRHS0g1MnB0RlRBQU5STFpBT1VGZ1NrSUhhSTlpYjVSWlVBeHlIaEFHUlVCdTY3M0Q1ZXhpZVd3MGpLOFptYTVHOTl1Y194b1c0bm9neGlId1ZuWVU5RXAzSW1NZEdKcUdPQU9UU25ENGFjTDRBWm1Nb2ZHeWExVHJEQVFSYmZCcWhaNXNKeVc5TUV0bzJ0RG5mNkZSVVZFMEU1Tk1fbVhwYzcyUmJTbDJhaWcwUnhKcW9SVjZaR2Ry?oc=5",
       "fecha": "2026-12-31T14:44:42+00:00",
-      "puntaje": 13.11,
+      "puntaje": 12.92,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,7 +25,35 @@
       "fuente": "Instituto Colombiano Agropecuario - ICA",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0ZGZ5VGRpZ3MzMTBJcHlPVzZhUUgzWnhPalNCLUNob2VKU1J0eDRERjA1VS1yY1lfcVhwN2k4MU9qQ0ZBUXZYTGNKZkhFekdkRGtlREFCbTdWUDN6OGZNWWpFazhmczZIQVVwU183Y040YmlPZGtXbA?oc=5",
       "fecha": "2026-12-30T19:49:37+00:00",
-      "puntaje": 12.85,
+      "puntaje": 12.66,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Crédito y convocatorias",
+      "titulo": "Balance del agro en 2026: un giro decisivo para Colombia",
+      "resumen": "Balance del agro en 2026: un giro decisivo para Colombia",
+      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
+      "fuente": "Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GTFhONkx3OHVHOXR1UEQzVmpBVTFnTTU1VEU0d0pKMWlyZ0x4LUQxN3c3SUJ1dU5KTWFZ?oc=5",
+      "fecha": "2026-12-31T17:25:14+00:00",
+      "puntaje": 9.66,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Agro general",
+      "titulo": "Campo de Cúcuta se fortalece con inversión de $75 millones en la agroindustria",
+      "resumen": "Campo de Cúcuta se fortalece con inversión de $75 millones en la agroindustria",
+      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
+      "fuente": "La Opinión Cúcuta",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZEtWcnJrRjBxSEtpMmtKZnY4Nk9OUW80eWZKWHA0N1l4MTNEVENiaEFPeEtYX2Uyakl6WjcxNmVYVVdKTG1sUlpJdXFsYy1RVnJTT0J3azhaYU1wLWFlOVlyM0x1TjdpbENkdnJRQ1FtU28zVUtRZFoxQnZVT3VTc3hJMmI3WFNFMXBnM3lTeVZmcHg3YWpFcDJDcU1mSnlvbUMxM0JkaWVrUU0?oc=5",
+      "fecha": "2026-12-31T16:51:24+00:00",
+      "puntaje": 9.5,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -39,35 +67,7 @@
       "fuente": "Noticias Caracol",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObmM4T2xMMm55ZzFic3QxN0h6RG44aVRiaTlsU2tVZ3NJdFBaYjhjMER4UFdOVFYzTXdnTHZqaWN2b2FqTGkyc0I5ZWcxWWNXUUpOZDBFZzJodnhYaXdmaEZqRXpjMW1HakpaSmhxZXVzb1BLNExOa1NnQ3IyQlhfV29GdG1pa18tVUZtZHFLdlhhbTJfNDI3V2t1N2VtWFZSZWJYX2o4Vmo0VGlCcWdpb2RZandrNHRiQmY3YlIzc3ZNSlB4QmNFdERzTUJUWnfSAdwBQVVfeXFMTllRZU8xME5jeGtoZVJxTUtlQ0NmY2oteXFQR0dUbnZ3SHp6WlBORHlvV0VuVFlQNWpIQ21LMHR0TmRPcEN0UEdMZHdENEdZWmRKaEYtUUtkQm5vVWJqa1JPNFlHNjFINGk2c3A4SS1YZUpVNk83cjVHZmg3X3EzRUFMOUNoSmhxMjN2N2QwYVo2eDZJVHZfMUxpVkNxQnpySGdQT2EzVlVzLTZiRDhxM2VDQ0J3d3pNWW0xMEctNkx0X0VzWldRRmtxUVlRQWE3SmdPV193MVAyWTZrNg?oc=5",
       "fecha": "2026-12-31T12:45:36+00:00",
-      "puntaje": 8.56,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "Finagro suspende su operación de crédito el 30 de diciembre por un incidente de ciberseguridad: cobra vencimientos el 4 de enero",
-      "resumen": "Finagro suspende su operación de crédito el 30 de diciembre por un incidente de ciberseguridad: cobra vencimientos el 4 de enero",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "Mas Colombia",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xVTRZY2RxazVsY3FlS2VtZGFHQVEtS0NuSXg2STlvRWQxWFY2eWE4R2RwcUdPdmY0UElENEdVeEJqM1duMUtrRDFXWTBLSHl4V1piMzJuZTdCYnFkc3pEcHZhV0VCYnVoQmk4UzJ4eVd2QQ?oc=5",
-      "fecha": "2026-12-30T18:26:45+00:00",
-      "puntaje": 6.47,
-      "herramienta": {
-        "texto": "Haz el diagnóstico gratuito de tu proyecto",
-        "url": "https://www.agrodasin.org.co/diagnostico/"
-      }
-    },
-    {
-      "categoria": "Sanidad",
-      "titulo": "Ica: vacunas contra el dengue se agotaron en menos de 24 horas en el C.S. La Palma y casos superan los 2800",
-      "resumen": "Ica: vacunas contra el dengue se agotaron en menos de 24 horas en el C.S. La Palma y casos superan los 2800",
-      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
-      "fuente": "Diario Correo",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUZvX1RwZUlSWkVQOUpwWDJSSnBpcG0yTWpjUEhTRkRpZEthdzVUT2ZCWWplMF91OXBFVzFGWHdnLWpCcnN1Q1Y5UmxDa1A1NWhyYS1XSDZWTGhlUU43b1VKY2FnMnFRWXplY3gxbDZWRkdhUXJEZlM0MXI3aTVwcWR1Q0VlRlRRaWdORHdaTHg5anJsbTg2TTYteF9hM1lxQ3k5WFl1Y3AyMmtpSF80ekl5azgwalFFQ3FrbG5TNlNaa202aGdMbjRDQUkwSUnSAeMBQVVfeXFMTzNuTkowblRlM0otZWxSMGt4blpQTjFmeUNINlVhNi1GTjczRm4tS0syVkI5T09vSzFZYzdZSTBmeC1OYXcybTFtNlpucFg2T0NmZUF6UWZRQnljZHJYMnFIZXI0TXMwQkJZYWU2ZXJvanpva1Zldm9SZVVSTkRXRWhXcWx6U1BUVGpNY29WV0U3c3BhTU8ySlVhWFUtSl9CeUFLQ1J4RDdzckJUcVJTcXZrbERGNDdXNnpiSm0xc01LY2ZiQS00cTVPektwbkVMYld2NEtSZG5Cbmp6SDdwazVkNEk?oc=5",
-      "fecha": "2026-12-30T20:00:00+00:00",
-      "puntaje": 5.9,
+      "puntaje": 8.37,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
