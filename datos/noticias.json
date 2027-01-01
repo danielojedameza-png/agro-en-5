@@ -1,8 +1,36 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2026-12-31T18:38:20.715727+00:00",
+  "generado": "2027-01-01T00:20:39.084134+00:00",
   "edicion": "2026-12-31",
   "noticias": [
+    {
+      "categoria": "Mercados y precios",
+      "titulo": "El café colombiano cerró un 2026 de contrastes entre precios y producción",
+      "resumen": "El café colombiano cerró un 2026 de contrastes entre precios y producción",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "Agronegocios",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNWVUcldxVEJGVnFRek8tUjRWOWVsbUY4YUhheDBfU0x0LTVpSE45OURDdUdiSEVmbVgxWS1yNzlVVlhBWUhPOUo5NmNZcTZNUDVyVWNPanJ2RTZ5djBpVUdsQVhlR2prYUdwTzJ5YVJ4aEl4NVlqQ25mV2t3cXJieDNBWkEzUENvMml0WXJoYXIzUk4tZFVJVmJhb2NyOVlsbFhPTnViYXVhd1JqSkM5NHVGVEZ1TWY1UWVBVzRzaDZEUV9pVjU5ejlBd9IBywFBVV95cUxOU1FQZWcwc2w3eDdnbGMxdE1nbDBqaEJ6UTVXLU9MbXhkWTk4MF8xRmk2Y1NkLXdYQWJMRDB5M2hnU2lKN2NtT2xuQ2o0WUV2Q1ZOZ1R0d0lLbnd2dUVENGRXWnRYaEUtZFhDdDZFdXk0MEtqdnlqTERWOTdIYjZwQWFPOWZiTkROdkMxOVk2R0FJUlZXenllUU53dXo1Wm9CdHQ2Y1JvUWdObGRwZEduTFdoMFhKZXRYVmYtNWIzRVlkVkswT1pnWWc1RQ?oc=5",
+      "fecha": "2026-12-31T20:26:55+00:00",
+      "puntaje": 13.92,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "No será como muchos imaginaban: Ideam lanza alerta a viajeros por el clima que tendrá Colombia en Año Nuevo e inicio de 2027",
+      "resumen": "No será como muchos imaginaban: Ideam lanza alerta a viajeros por el clima que tendrá Colombia en Año Nuevo e inicio de 2027",
+      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
+      "fuente": "RED+ Noticias",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZTFPdldyNTlmTmZKdnZ5V0xvN1h2RWFMMGZGYTdxRG9NUHU0YlRIeS1vTnAyQ0Fta19OcGV5ank3UDF2VTVNMFo3bW9ZSFVSWEpBVV9lVTdjUUJwaDJTQWdhTE1nNXBjZ2ZMNUJxY2h5Nk9FV2dQSWZZcjhLTklJcFdEc0Y4OVZhSDd1d2J4UmVsWDkzVzRBOVNxMjEwQm1YVld2MlI5cWpyd0tnQ1NnV1JqdDA3dVlWU0Z4M0tvVFU0RENJRG54MWRUTUJUa1hDLXR0QVk1M1dSZFQ4M2h6VU1qSWtMb1N0cW9WVTdHZ0JGa3p5aUc0WExIRGg3cnlacURZ?oc=5",
+      "fecha": "2026-12-31T22:47:20+00:00",
+      "puntaje": 12.57,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
     {
       "categoria": "Clima",
       "titulo": "Ideam prevé lluvias en varias regiones y temperaturas de 40 °C para el inicio de 2027",
@@ -11,7 +39,7 @@
       "fuente": "Agronegocios",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdndPbmZOOEtuelQ5R1VJMkRYX3BZTHJjalJLQUlSaE9hY0xKbTRkVFktcEJXY1phTUtwTFVhZ0h3dnlPVUNIUldDX0pKRU1Hc3Rmb1ZlUzBZbVd1MEFHeE9fZW53cjRFcndkX0dMVDBSN3dJUVNMNF9xeFV5WGRBVmE1TVhmWjNKQjhKWFdETjNrZWNoNG9RVG5TVkRuYkdnRXE2TTRidGVXNUVKOG56SVVEZWRhS2xVQzVrRnJNRkFST2k5UDFVWVZHNWrSAcwBQVVfeXFMT2dYcUNJbEtFd0hPelRHS0g1MnB0RlRBQU5STFpBT1VGZ1NrSUhhSTlpYjVSWlVBeHlIaEFHUlVCdTY3M0Q1ZXhpZVd3MGpLOFptYTVHOTl1Y194b1c0bm9neGlId1ZuWVU5RXAzSW1NZEdKcUdPQU9UU25ENGFjTDRBWm1Nb2ZHeWExVHJEQVFSYmZCcWhaNXNKeVc5TUV0bzJ0RG5mNkZSVVZFMEU1Tk1fbVhwYzcyUmJTbDJhaWcwUnhKcW9SVjZaR2Ry?oc=5",
       "fecha": "2026-12-31T14:44:42+00:00",
-      "puntaje": 12.92,
+      "puntaje": 11.33,
       "herramienta": {
         "texto": "Guías gratis de cosecha de agua y El Niño",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,49 +53,21 @@
       "fuente": "Instituto Colombiano Agropecuario - ICA",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0ZGZ5VGRpZ3MzMTBJcHlPVzZhUUgzWnhPalNCLUNob2VKU1J0eDRERjA1VS1yY1lfcVhwN2k4MU9qQ0ZBUXZYTGNKZkhFekdkRGtlREFCbTdWUDN6OGZNWWpFazhmczZIQVVwU183Y040YmlPZGtXbA?oc=5",
       "fecha": "2026-12-30T19:49:37+00:00",
-      "puntaje": 12.66,
+      "puntaje": 11.08,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
       }
     },
     {
-      "categoria": "Crédito y convocatorias",
-      "titulo": "Balance del agro en 2026: un giro decisivo para Colombia",
-      "resumen": "Balance del agro en 2026: un giro decisivo para Colombia",
-      "por_que": "Revisa requisitos y plazos a tiempo. Pregunta en tu UMATA o secretaría de agricultura.",
-      "fuente": "Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GTFhONkx3OHVHOXR1UEQzVmpBVTFnTTU1VEU0d0pKMWlyZ0x4LUQxN3c3SUJ1dU5KTWFZ?oc=5",
-      "fecha": "2026-12-31T17:25:14+00:00",
-      "puntaje": 9.66,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "Campo de Cúcuta se fortalece con inversión de $75 millones en la agroindustria",
-      "resumen": "Campo de Cúcuta se fortalece con inversión de $75 millones en la agroindustria",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "La Opinión Cúcuta",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZEtWcnJrRjBxSEtpMmtKZnY4Nk9OUW80eWZKWHA0N1l4MTNEVENiaEFPeEtYX2Uyakl6WjcxNmVYVVdKTG1sUlpJdXFsYy1RVnJTT0J3azhaYU1wLWFlOVlyM0x1TjdpbENkdnJRQ1FtU28zVUtRZFoxQnZVT3VTc3hJMmI3WFNFMXBnM3lTeVZmcHg3YWpFcDJDcU1mSnlvbUMxM0JkaWVrUU0?oc=5",
-      "fecha": "2026-12-31T16:51:24+00:00",
-      "puntaje": 9.5,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "¿Lloverá en Año Nuevo? Ideam confirmó pronóstico del clima para hoy, jueves 31 de diciembre",
-      "resumen": "¿Lloverá en Año Nuevo? Ideam confirmó pronóstico del clima para hoy, jueves 31 de diciembre",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "Noticias Caracol",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObmM4T2xMMm55ZzFic3QxN0h6RG44aVRiaTlsU2tVZ3NJdFBaYjhjMER4UFdOVFYzTXdnTHZqaWN2b2FqTGkyc0I5ZWcxWWNXUUpOZDBFZzJodnhYaXdmaEZqRXpjMW1HakpaSmhxZXVzb1BLNExOa1NnQ3IyQlhfV29GdG1pa18tVUZtZHFLdlhhbTJfNDI3V2t1N2VtWFZSZWJYX2o4Vmo0VGlCcWdpb2RZandrNHRiQmY3YlIzc3ZNSlB4QmNFdERzTUJUWnfSAdwBQVVfeXFMTllRZU8xME5jeGtoZVJxTUtlQ0NmY2oteXFQR0dUbnZ3SHp6WlBORHlvV0VuVFlQNWpIQ21LMHR0TmRPcEN0UEdMZHdENEdZWmRKaEYtUUtkQm5vVWJqa1JPNFlHNjFINGk2c3A4SS1YZUpVNk83cjVHZmg3X3EzRUFMOUNoSmhxMjN2N2QwYVo2eDZJVHZfMUxpVkNxQnpySGdQT2EzVlVzLTZiRDhxM2VDQ0J3d3pNWW0xMEctNkx0X0VzWldRRmtxUVlRQWE3SmdPV193MVAyWTZrNg?oc=5",
-      "fecha": "2026-12-31T12:45:36+00:00",
-      "puntaje": 8.37,
+      "categoria": "Mercados y precios",
+      "titulo": "Café en Colombia: la cosecha 2025/26 cayó 14,9 % y el Huila sumó 12 puntos de compra",
+      "resumen": "Café en Colombia: la cosecha 2025/26 cayó 14,9 % y el Huila sumó 12 puntos de compra",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "Canal Trece",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKNnN1OGs3ajhWaXpJNEp1M1M4SUVGYm5YckZqZUxWYXd3d3hNampGVkdBcGk2S2l0V0RXMzliRF9mX0xvNC10aGdoS1ZtZnpJbDJCSlY4bTFlWEhMaUpNbGZUZnBiRzI3RW5oVk5ZVnE?oc=5",
+      "fecha": "2026-12-31T21:44:15+00:00",
+      "puntaje": 9.28,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
