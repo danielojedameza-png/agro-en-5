@@ -1,6 +1,6 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2027-01-01T18:19:10.245236+00:00",
+  "generado": "2027-01-01T22:40:14.945845+00:00",
   "edicion": "2027-01-01",
   "noticias": [
     {
@@ -11,7 +11,7 @@
       "fuente": "El Popular",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX29VNUtoa1J6NTFsdUlqSzBWWUJseW9ZT211dnRnejZmT1lHTU11TnY1ZlhiMng5UlN1TlBkalVscHVBZVhjZ3JBbVVxREM4RHYzeUVPczFtRmhJTmNCaTNpVXl5dGtWNWlIMTRNQXdNeDhxeDNQb1JnZ1YtWXRzbWdFM2VsYkZ3bTJHejhhNnRMOWRMQ0JqRkNkZlladnRSZUR2NEw2c1h1dC1HaDhLZER0Zk4xSjR0RFI0OEZ3Y1RINEFVblFHUERfZm8tdFBMcXFJUWJScThkUUl2OE5oWVdOdm5oWEloc09Z0gHwAUFVX3lxTE05VldITWtGYndZb3JQUHF5b0Z2amFOZnU0a3VULXJ6MUFiZWotN0ZxRnFTdUtxVGI4TWJCb3Y3SlEyNkRQbXJtX3gxc2lGMTZ4OU16RnVybEM3WGxzZ19GcXI4aFRrSWRnU0k5V0JPOUl0U1FhMm5ZbFNqcGFXMUVjMndGUXZOTjBhYWpTYWtDbWFBcHdqVlZsQTNJczlFaEdyVEJBQnNWRXdXZXFhbXpQYnVaZEtQZzl2U3RSQWREVGt2TDgtSXA3Wmk2SjZvZ3BpRzZJb1RNalZULTlWNVhkaVU4OU9tWkplcG95ZFBCYw?oc=5",
       "fecha": "2027-01-01T17:49:13+00:00",
-      "puntaje": 14.86,
+      "puntaje": 13.65,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -19,13 +19,27 @@
     },
     {
       "categoria": "Sanidad",
-      "titulo": "Primer caso de viruela del mono en Chincha, Ica: ¿qué se sabe del paciente y cuántos contagios hay en Perú?",
-      "resumen": "Primer caso de viruela del mono en Chincha, Ica: ¿qué se sabe del paciente y cuántos contagios hay en Perú?",
+      "titulo": "Dengue: diputada por Ica Lila Prado exige al Minsa acciones urgentes ante aumento de casos",
+      "resumen": "Dengue: diputada por Ica Lila Prado exige al Minsa acciones urgentes ante aumento de casos",
       "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
-      "fuente": "Infobae",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQb2EtVEtndGc5RmVTcEhqQWx2ZU1KNzduVFd5VXNTY1ZrVFhfNkhoUTVxMjd4MWJ0X0tubEFPLTh3ZXl1cWVzSGVqNWZta1lFOTFuaVpRYUJ1endGY3JCMFpWZ2xyVzYtZHZoNGhVNFgxSnJOSWh3RUJDd2hlZlhMY0hqakNNM3FMTENwSmh4c1U5a3BHZHM1ZS1QVk5fcXVGbTVISFJJUU93N3Q4Y0l5SEdwQTdSQ1VyVGhuazRSRUU1NU1QUlZGeGZOUlRMWTR2TzlENWJQNWF1Uzl60gH3AUFVX3lxTE1Va05tSTVWTnozTHJyYlNUQ0hpZ0RrTkE3cnVRUG13dEJ6VjdQSEZST0RLYmsyRGtmRnkzYmRQejNsNDBjdzhfUXZYVUkwVWFLa3RxU3NwQ1Jia3BYMUZ2dHF0ZjdsaEJNblpCaWNGdTNFeXVpeElmS0FBS0Uwc21acGlQbVJMcy1fOHlmTlFPWXdWcUJyUWhGMGlER0R6TTRaMUNDREtwakNCaWVmejFLanM3cWUxN09sSGZhcFNGZTcxa25RbUh6RFdoQzkxVkJfNTZuSzlrUl9JYjdmSWpoSEJpclV3OU5jcHo5REFFUk02UTU3RUU?oc=5",
-      "fecha": "2027-01-01T14:16:00+00:00",
-      "puntaje": 10.87,
+      "fuente": "Agencia Andina",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdFdyUmpDdFJPbTVJZGhIMVFrWm9faE9QY0ItUjZNbHpxUXRPTllUdUpaNzVLNmgyQ2Nla2g4SVUwdk9HRXNzOTVXczV2Y3NGTDc5Ulp0MnZtY3g4NFlZRmZ1UVM1UnFIUzFkWS1JZHllbnM2RndtVFc4WE1QdTdicE5ESTdONHM4WlZpVjRTcGg0ZXF2OUVCVzlfcFp5ZENyYjh5VUpFZW5RSW1TdmpDdzdIUll6MzNHQ01TNVBmamdNWlVIWHB1bA?oc=5",
+      "fecha": "2027-01-01T20:27:40+00:00",
+      "puntaje": 11.39,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Mercados y precios",
+      "titulo": "Crisis cafetera en Colombia completa un año de caída y productores anuncian posible paro nacional en 2027",
+      "resumen": "Crisis cafetera en Colombia completa un año de caída y productores anuncian posible paro nacional en 2027",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "Diario La Libertad",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORzFTSHZmbzdWRUNLOUhmNFdiUGE5cUZ3Ym16RlRWX3Vva0FMN0hPWmRqREdXOXJsVDZZSTZxU25WYWllcHV6d1FJRjROeVR3SElNSENMT1dISF9SZXdyYks0OWdUVkZPTndoTDUtV2JxT01IRkFXQUtwb3pjRDBaeXlzTzdYOW85TGEwb2dSSW04b1FmejRrVW92SWNlQzBQX25FLVAwbERQLXhDbW55YmNuQy0tS3ZBZ0FnX25NZ0RTTG5tbXIxZEItNDFjYlNaTi1hbjlXSjUtWkVCTkJv?oc=5",
+      "fecha": "2027-01-01T19:45:14+00:00",
+      "puntaje": 9.19,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -39,21 +53,7 @@
       "fuente": "Agronegocios",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNWVUcldxVEJGVnFRek8tUjRWOWVsbUY4YUhheDBfU0x0LTVpSE45OURDdUdiSEVmbVgxWS1yNzlVVlhBWUhPOUo5NmNZcTZNUDVyVWNPanJ2RTZ5djBpVUdsQVhlR2prYUdwTzJ5YVJ4aEl4NVlqQ25mV2t3cXJieDNBWkEzUENvMml0WXJoYXIzUk4tZFVJVmJhb2NyOVlsbFhPTnViYXVhd1JqSkM5NHVGVEZ1TWY1UWVBVzRzaDZEUV9pVjU5ejlBd9IBywFBVV95cUxOU1FQZWcwc2w3eDdnbGMxdE1nbDBqaEJ6UTVXLU9MbXhkWTk4MF8xRmk2Y1NkLXdYQWJMRDB5M2hnU2lKN2NtT2xuQ2o0WUV2Q1ZOZ1R0d0lLbnd2dUVENGRXWnRYaEUtZFhDdDZFdXk0MEtqdnlqTERWOTdIYjZwQWFPOWZiTkROdkMxOVk2R0FJUlZXenllUU53dXo1Wm9CdHQ2Y1JvUWdObGRwZEduTFdoMFhKZXRYVmYtNWIzRVlkVkswT1pnWWc1RQ?oc=5",
       "fecha": "2026-12-31T20:26:55+00:00",
-      "puntaje": 8.92,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Mercados y precios",
-      "titulo": "La producción de café en Colombia completa doce meses de caídas y abre un pulso entre el gremio y el Gobierno",
-      "resumen": "La producción de café en Colombia completa doce meses de caídas y abre un pulso entre el gremio y el Gobierno",
-      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "IFM Noticias",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVm5GRTV2ak1HdU4wRDRGN0p1LTBQSUJTR0NjUmlFU094M3luMjQ5VEtJMWRaM3VsQjc5RWxVUXpoUkN3U004a0lZaXptdzA3YUhNVjlJdTlTRnFEdGVIZm9sS0hsZHczNlhLR0xJRW56bGpUSDZFekN2REFUMmNyMmhkd3hDV1lLZ25IMEd1RklhVU5Kb05HZVR3cE5sa1F4UzEwaUpkV0RFanNIX1JGVjE2U1lUSG8?oc=5",
-      "fecha": "2027-01-01T13:00:00+00:00",
-      "puntaje": 8.52,
+      "puntaje": 7.72,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -67,7 +67,7 @@
       "fuente": "RED+ Noticias",
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZTFPdldyNTlmTmZKdnZ5V0xvN1h2RWFMMGZGYTdxRG9NUHU0YlRIeS1vTnAyQ0Fta19OcGV5ank3UDF2VTVNMFo3bW9ZSFVSWEpBVV9lVTdjUUJwaDJTQWdhTE1nNXBjZ2ZMNUJxY2h5Nk9FV2dQSWZZcjhLTklJcFdEc0Y4OVZhSDd1d2J4UmVsWDkzVzRBOVNxMjEwQm1YVld2MlI5cWpyd0tnQ1NnV1JqdDA3dVlWU0Z4M0tvVFU0RENJRG54MWRUTUJUa1hDLXR0QVk1M1dSZFQ4M2h6VU1qSWtMb1N0cW9WVTdHZ0JGa3p5aUc0WExIRGg3cnlacURZ?oc=5",
       "fecha": "2026-12-31T22:47:20+00:00",
-      "puntaje": 7.57,
+      "puntaje": 6.37,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
