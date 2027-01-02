@@ -1,0 +1,49 @@
+{
+  "servicio": "Agro en 5 · AGRODASIN",
+  "generado": "2027-01-02T11:20:46.052821+00:00",
+  "edicion": "2027-01-02",
+  "noticias": [
+    {
+      "categoria": "Sanidad",
+      "titulo": "ALERTA ROJA | Minsa confirma primer caso de VIRUELA DE MONO en Ica: conoce el estado del paciente y la situación en Perú",
+      "resumen": "ALERTA ROJA | Minsa confirma primer caso de VIRUELA DE MONO en Ica: conoce el estado del paciente y la situación en Perú",
+      "por_que": "Revisa tus animales o cultivos y reporta casos sospechosos al ICA.",
+      "fuente": "El Popular",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX29VNUtoa1J6NTFsdUlqSzBWWUJseW9ZT211dnRnejZmT1lHTU11TnY1ZlhiMng5UlN1TlBkalVscHVBZVhjZ3JBbVVxREM4RHYzeUVPczFtRmhJTmNCaTNpVXl5dGtWNWlIMTRNQXdNeDhxeDNQb1JnZ1YtWXRzbWdFM2VsYkZ3bTJHejhhNnRMOWRMQ0JqRkNkZlladnRSZUR2NEw2c1h1dC1HaDhLZER0Zk4xSjR0RFI0OEZ3Y1RINEFVblFHUERfZm8tdFBMcXFJUWJScThkUUl2OE5oWVdOdm5oWEloc09Z0gHwAUFVX3lxTE05VldITWtGYndZb3JQUHF5b0Z2amFOZnU0a3VULXJ6MUFiZWotN0ZxRnFTdUtxVGI4TWJCb3Y3SlEyNkRQbXJtX3gxc2lGMTZ4OU16RnVybEM3WGxzZ19GcXI4aFRrSWRnU0k5V0JPOUl0U1FhMm5ZbFNqcGFXMUVjMndGUXZOTjBhYWpTYWtDbWFBcHdqVlZsQTNJczlFaEdyVEJBQnNWRXdXZXFhbXpQYnVaZEtQZzl2U3RSQWREVGt2TDgtSXA3Wmk2SjZvZ3BpRzZJb1RNalZULTlWNVhkaVU4OU9tWkplcG95ZFBCYw?oc=5",
+      "fecha": "2027-01-01T17:49:13+00:00",
+      "puntaje": 10.13,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Mercados y precios",
+      "titulo": "Crisis cafetera en Colombia completa un año de caída y productores anuncian posible paro nacional en 2027",
+      "resumen": "Crisis cafetera en Colombia completa un año de caída y productores anuncian posible paro nacional en 2027",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "Diario La Libertad",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORzFTSHZmbzdWRUNLOUhmNFdiUGE5cUZ3Ym16RlRWX3Vva0FMN0hPWmRqREdXOXJsVDZZSTZxU25WYWllcHV6d1FJRjROeVR3SElNSENMT1dISF9SZXdyYks0OWdUVkZPTndoTDUtV2JxT01IRkFXQUtwb3pjRDBaeXlzTzdYOW85TGEwb2dSSW04b1FmejRrVW92SWNlQzBQX25FLVAwbERQLXhDbW55YmNuQy0tS3ZBZ0FnX25NZ0RTTG5tbXIxZEItNDFjYlNaTi1hbjlXSjUtWkVCTkJv?oc=5",
+      "fecha": "2027-01-01T19:45:14+00:00",
+      "puntaje": 5.67,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    },
+    {
+      "categoria": "Mercados y precios",
+      "titulo": "La producción de café en Colombia completa doce meses de caídas y abre un pulso entre el gremio y el Gobierno",
+      "resumen": "La producción de café en Colombia completa doce meses de caídas y abre un pulso entre el gremio y el Gobierno",
+      "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
+      "fuente": "IFM Noticias",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVm5GRTV2ak1HdU4wRDRGN0p1LTBQSUJTR0NjUmlFU094M3luMjQ5VEtJMWRaM3VsQjc5RWxVUXpoUkN3U004a0lZaXptdzA3YUhNVjlJdTlTRnFEdGVIZm9sS0hsZHczNlhLR0xJRW56bGpUSDZFekN2REFUMmNyMmhkd3hDV1lLZ25IMEd1RklhVU5Kb05HZVR3cE5sa1F4UzEwaUpkV0RFanNIX1JGVjE2U1lUSG8?oc=5",
+      "fecha": "2027-01-01T13:00:00+00:00",
+      "puntaje": 3.79,
+      "herramienta": {
+        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
+        "url": "https://www.agrodasin.org.co/biblioteca/"
+      }
+    }
+  ]
+}

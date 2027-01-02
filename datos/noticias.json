@@ -1,7 +1,7 @@
 {
   "servicio": "Agro en 5 · AGRODASIN",
-  "generado": "2027-01-02T03:21:42.624787+00:00",
-  "edicion": "2027-01-01",
+  "generado": "2027-01-02T11:20:46.052821+00:00",
+  "edicion": "2027-01-02",
   "noticias": [
     {
       "categoria": "Sanidad",
@@ -11,7 +11,7 @@
       "fuente": "El Popular",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX29VNUtoa1J6NTFsdUlqSzBWWUJseW9ZT211dnRnejZmT1lHTU11TnY1ZlhiMng5UlN1TlBkalVscHVBZVhjZ3JBbVVxREM4RHYzeUVPczFtRmhJTmNCaTNpVXl5dGtWNWlIMTRNQXdNeDhxeDNQb1JnZ1YtWXRzbWdFM2VsYkZ3bTJHejhhNnRMOWRMQ0JqRkNkZlladnRSZUR2NEw2c1h1dC1HaDhLZER0Zk4xSjR0RFI0OEZ3Y1RINEFVblFHUERfZm8tdFBMcXFJUWJScThkUUl2OE5oWVdOdm5oWEloc09Z0gHwAUFVX3lxTE05VldITWtGYndZb3JQUHF5b0Z2amFOZnU0a3VULXJ6MUFiZWotN0ZxRnFTdUtxVGI4TWJCb3Y3SlEyNkRQbXJtX3gxc2lGMTZ4OU16RnVybEM3WGxzZ19GcXI4aFRrSWRnU0k5V0JPOUl0U1FhMm5ZbFNqcGFXMUVjMndGUXZOTjBhYWpTYWtDbWFBcHdqVlZsQTNJczlFaEdyVEJBQnNWRXdXZXFhbXpQYnVaZEtQZzl2U3RSQWREVGt2TDgtSXA3Wmk2SjZvZ3BpRzZJb1RNalZULTlWNVhkaVU4OU9tWkplcG95ZFBCYw?oc=5",
       "fecha": "2027-01-01T17:49:13+00:00",
-      "puntaje": 12.35,
+      "puntaje": 10.13,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -25,7 +25,7 @@
       "fuente": "Diario La Libertad",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORzFTSHZmbzdWRUNLOUhmNFdiUGE5cUZ3Ym16RlRWX3Vva0FMN0hPWmRqREdXOXJsVDZZSTZxU25WYWllcHV6d1FJRjROeVR3SElNSENMT1dISF9SZXdyYks0OWdUVkZPTndoTDUtV2JxT01IRkFXQUtwb3pjRDBaeXlzTzdYOW85TGEwb2dSSW04b1FmejRrVW92SWNlQzBQX25FLVAwbERQLXhDbW55YmNuQy0tS3ZBZ0FnX25NZ0RTTG5tbXIxZEItNDFjYlNaTi1hbjlXSjUtWkVCTkJv?oc=5",
       "fecha": "2027-01-01T19:45:14+00:00",
-      "puntaje": 7.89,
+      "puntaje": 5.67,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
@@ -33,41 +33,13 @@
     },
     {
       "categoria": "Mercados y precios",
-      "titulo": "El café colombiano cerró un 2026 de contrastes entre precios y producción",
-      "resumen": "El café colombiano cerró un 2026 de contrastes entre precios y producción",
+      "titulo": "La producción de café en Colombia completa doce meses de caídas y abre un pulso entre el gremio y el Gobierno",
+      "resumen": "La producción de café en Colombia completa doce meses de caídas y abre un pulso entre el gremio y el Gobierno",
       "por_que": "Úsalo para decidir cuándo vender o comprar y negociar mejor con el intermediario.",
-      "fuente": "Agronegocios",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNWVUcldxVEJGVnFRek8tUjRWOWVsbUY4YUhheDBfU0x0LTVpSE45OURDdUdiSEVmbVgxWS1yNzlVVlhBWUhPOUo5NmNZcTZNUDVyVWNPanJ2RTZ5djBpVUdsQVhlR2prYUdwTzJ5YVJ4aEl4NVlqQ25mV2t3cXJieDNBWkEzUENvMml0WXJoYXIzUk4tZFVJVmJhb2NyOVlsbFhPTnViYXVhd1JqSkM5NHVGVEZ1TWY1UWVBVzRzaDZEUV9pVjU5ejlBd9IBywFBVV95cUxOU1FQZWcwc2w3eDdnbGMxdE1nbDBqaEJ6UTVXLU9MbXhkWTk4MF8xRmk2Y1NkLXdYQWJMRDB5M2hnU2lKN2NtT2xuQ2o0WUV2Q1ZOZ1R0d0lLbnd2dUVENGRXWnRYaEUtZFhDdDZFdXk0MEtqdnlqTERWOTdIYjZwQWFPOWZiTkROdkMxOVk2R0FJUlZXenllUU53dXo1Wm9CdHQ2Y1JvUWdObGRwZEduTFdoMFhKZXRYVmYtNWIzRVlkVkswT1pnWWc1RQ?oc=5",
-      "fecha": "2026-12-31T20:26:55+00:00",
-      "puntaje": 6.41,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "No será como muchos imaginaban: Ideam lanza alerta a viajeros por el clima que tendrá Colombia en Año Nuevo e inicio de 2027",
-      "resumen": "No será como muchos imaginaban: Ideam lanza alerta a viajeros por el clima que tendrá Colombia en Año Nuevo e inicio de 2027",
-      "por_que": "Anticipa riego, siembra y manejo de animales antes de que cambie el tiempo.",
-      "fuente": "RED+ Noticias",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZTFPdldyNTlmTmZKdnZ5V0xvN1h2RWFMMGZGYTdxRG9NUHU0YlRIeS1vTnAyQ0Fta19OcGV5ank3UDF2VTVNMFo3bW9ZSFVSWEpBVV9lVTdjUUJwaDJTQWdhTE1nNXBjZ2ZMNUJxY2h5Nk9FV2dQSWZZcjhLTklJcFdEc0Y4OVZhSDd1d2J4UmVsWDkzVzRBOVNxMjEwQm1YVld2MlI5cWpyd0tnQ1NnV1JqdDA3dVlWU0Z4M0tvVFU0RENJRG54MWRUTUJUa1hDLXR0QVk1M1dSZFQ4M2h6VU1qSWtMb1N0cW9WVTdHZ0JGa3p5aUc0WExIRGg3cnlacURZ?oc=5",
-      "fecha": "2026-12-31T22:47:20+00:00",
-      "puntaje": 5.06,
-      "herramienta": {
-        "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
-        "url": "https://www.agrodasin.org.co/biblioteca/"
-      }
-    },
-    {
-      "categoria": "Agro general",
-      "titulo": "Desempleo en Colombia subió al 8,2 % en noviembre impulsado por caída en el sector agrícola",
-      "resumen": "Desempleo en Colombia subió al 8,2 % en noviembre impulsado por caída en el sector agrícola",
-      "por_que": "Te ayuda a entender hacia dónde va el sector este año.",
-      "fuente": "Radio Santa Fe",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONlpnVjJ5bm1YaE0wbm9EdDBPQWtpa0F1TEU1QjI4V0VoUXBUTF9hUWg4U1ZPUDJtNkhTY0pRWldfRVdYUmtKRXB6ZXRtS2N1bENabDZRSFJjemF2Y0VqZW52Z0ZHM2hEU3VULW5VQ1VMVkhsQ0ZLWnhKU0JWU0NucTBldk5HMXRfN3NEdS1CMXFvbmMwNEhINjZhVl9ud1VqOFBWYS16d2c1cldEdGlDUzBnYXJWNHh3SW1xMHZSLWMtb0o4eTZhNg?oc=5",
-      "fecha": "2026-12-31T19:21:33+00:00",
-      "puntaje": 1.11,
+      "fuente": "IFM Noticias",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVm5GRTV2ak1HdU4wRDRGN0p1LTBQSUJTR0NjUmlFU094M3luMjQ5VEtJMWRaM3VsQjc5RWxVUXpoUkN3U004a0lZaXptdzA3YUhNVjlJdTlTRnFEdGVIZm9sS0hsZHczNlhLR0xJRW56bGpUSDZFekN2REFUMmNyMmhkd3hDV1lLZ25IMEd1RklhVU5Kb05HZVR3cE5sa1F4UzEwaUpkV0RFanNIX1JGVjE2U1lUSG8?oc=5",
+      "fecha": "2027-01-01T13:00:00+00:00",
+      "puntaje": 3.79,
       "herramienta": {
         "texto": "Recursos gratuitos en la Biblioteca AGRODASIN",
         "url": "https://www.agrodasin.org.co/biblioteca/"
